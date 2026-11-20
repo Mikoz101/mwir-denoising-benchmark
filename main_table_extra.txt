@@ -1,0 +1,81 @@
+(1) Spearman rank correlation, parameters vs mean aligned gain (16 networks; permutation p, 20,000)
+  mode A: rho -0.371, p 0.1570
+  mode C: rho -0.632, p 0.0092
+
+(2) Raw (unaligned) PSNR gain over identity, 32 configurations: min -0.274 (('NAFNet-F', 'A')), max +0.248 (('HetSRWGAN-F-S', 'C')), median +0.171
+
+(3) BPR5 front end (loso_runs/external_bpr5_fixshift): additional 3x3 median alone +2.613 dB over the BPR5 identity
+  networks: +2.433 .. +3.094 dB
+
+  F-BPR5: network - median alone (BPR5 pipeline)  (n = 32, Holm within this post hoc family)
+  HetSRWGAN-F-S A                     +0.481 p 0.0000 p_holm 0.0016  82/84  *
+  SRGAN gen.-S C                      +0.417 p 0.0000 p_holm 0.0016  77/84  *
+  SRGAN gen. C                        +0.410 p 0.0000 p_holm 0.0016  80/84  *
+  HetSRWGAN-F C                       +0.403 p 0.0000 p_holm 0.0016  79/84  *
+  FFDNet-F A                          +0.369 p 0.0000 p_holm 0.0016  82/84  *
+  SRGAN gen. A                        +0.356 p 0.0000 p_holm 0.0016  76/84  *
+  DnCNN-S A                           +0.353 p 0.0001 p_holm 0.0023  78/84  *
+  HetSRWGAN-F A                       +0.351 p 0.0000 p_holm 0.0016  78/84  *
+  Restormer-F A                       +0.343 p 0.0671 p_holm 1.0000  67/84
+  Restormer-F-S A                     +0.323 p 0.0740 p_holm 1.0000  67/84
+  SRGAN gen.-S A                      +0.314 p 0.0000 p_holm 0.0016  77/84  *
+  FFDNet-F C                          +0.308 p 0.0000 p_holm 0.0016  78/84  *
+  NAFNet-F-S A                        +0.293 p 0.0058 p_holm 0.1160  60/84
+  HetSRWGAN-F-S C                     +0.276 p 0.1497 p_holm 1.0000  74/84
+  Restormer-F-S C                     +0.268 p 0.0228 p_holm 0.4332  62/84
+  SwinIR-S C                          +0.204 p 0.0448 p_holm 0.8073  57/84
+  SwinIR-S A                          +0.183 p 0.3047 p_holm 1.0000  60/84
+  DnCNN-S C                           +0.175 p 0.0001 p_holm 0.0033  68/84  *
+  DnCNN A                             +0.171 p 0.0017 p_holm 0.0357  67/84  *
+  SwinIR-L A                          +0.155 p 0.2995 p_holm 1.0000  54/84
+  Restormer-F C                       +0.139 p 0.1592 p_holm 1.0000  49/84
+  DnCNN C                             +0.130 p 0.1510 p_holm 1.0000  60/84
+  U-Net (N2V arch.) A                 +0.130 p 0.4420 p_holm 1.0000  59/84
+  NAFNet-F-S C                        +0.085 p 0.5270 p_holm 1.0000  56/84
+  RRDBNet A                           +0.084 p 0.6415 p_holm 1.0000  45/84
+  U-Net (N2V arch.) C                 +0.079 p 0.5603 p_holm 1.0000  50/84
+  NAFNet-F C                          +0.037 p 0.9674 p_holm 1.0000  38/84
+  RRDBNet-S C                         +0.015 p 0.9571 p_holm 1.0000  51/84
+  SwinIR-L C                          +0.003 p 0.9875 p_holm 1.0000  43/84
+  RRDBNet C                           -0.024 p 0.7823 p_holm 1.0000  40/84
+  NAFNet-F A                          -0.075 p 0.5103 p_holm 1.0000  36/84
+  RRDBNet-S A                         -0.180 p 0.8699 p_holm 1.0000  47/84
+  significant after Holm: 12/32; positive among them: 12
+  Spearman, main-pipeline gain vs BPR5 gain over 32 configurations: rho +0.453, p 0.0101
+
+(4) BM3D (calib5) mean gain +0.313 dB
+
+  F-BM3D: network - BM3D  (n = 32, Holm within this post hoc family)
+  Restormer-F A                       +0.212 p 0.0107 p_holm 0.2257  59/84
+  DnCNN A                             +0.160 p 0.0002 p_holm 0.0075  61/84  *
+  HetSRWGAN-F-S A                     +0.152 p 0.0015 p_holm 0.0375  63/84  *
+  SwinIR-S A                          +0.148 p 0.0003 p_holm 0.0101  59/84  *
+  SRGAN gen.-S A                      +0.144 p 0.0006 p_holm 0.0162  57/84  *
+  U-Net (N2V arch.) A                 +0.136 p 0.0006 p_holm 0.0162  58/84  *
+  Restormer-F-S A                     +0.133 p 0.0642 p_holm 1.0000  52/84
+  DnCNN-S C                           +0.129 p 0.0000 p_holm 0.0016  64/84  *
+  DnCNN-S A                           +0.123 p 0.0002 p_holm 0.0062  59/84  *
+  DnCNN C                             +0.119 p 0.0016 p_holm 0.0396  54/84  *
+  SwinIR-S C                          +0.109 p 0.0022 p_holm 0.0517  52/84
+  SRGAN gen.-S C                      +0.098 p 0.0005 p_holm 0.0154  57/84  *
+  RRDBNet-S C                         +0.093 p 0.0068 p_holm 0.1496  57/84
+  HetSRWGAN-F C                       +0.089 p 0.0151 p_holm 0.2869  49/84
+  SRGAN gen. A                        +0.083 p 0.0121 p_holm 0.2430  48/84
+  HetSRWGAN-F-S C                     +0.079 p 0.1133 p_holm 1.0000  48/84
+  Restormer-F-S C                     +0.078 p 0.1874 p_holm 1.0000  46/84
+  HetSRWGAN-F A                       +0.074 p 0.0908 p_holm 1.0000  51/84
+  U-Net (N2V arch.) C                 +0.069 p 0.0194 p_holm 0.3492  45/84
+  FFDNet-F C                          +0.065 p 0.0278 p_holm 0.4734  48/84
+  SwinIR-L A                          +0.061 p 0.0718 p_holm 1.0000  50/84
+  NAFNet-F-S A                        +0.022 p 0.8187 p_holm 1.0000  43/84
+  NAFNet-F-S C                        +0.019 p 0.7993 p_holm 1.0000  41/84
+  FFDNet-F A                          +0.019 p 0.5599 p_holm 1.0000  31/84
+  Restormer-F C                       -0.025 p 0.7889 p_holm 1.0000  47/84
+  RRDBNet C                           -0.048 p 0.5465 p_holm 1.0000  26/84
+  RRDBNet A                           -0.049 p 0.6176 p_holm 1.0000  32/84
+  SRGAN gen. C                        -0.095 p 0.2789 p_holm 1.0000  29/84
+  NAFNet-F A                          -0.114 p 0.3018 p_holm 1.0000  28/84
+  SwinIR-L C                          -0.143 p 0.1172 p_holm 1.0000  23/84
+  NAFNet-F C                          -0.164 p 0.3302 p_holm 1.0000  34/84
+  RRDBNet-S A                         -0.287 p 0.2069 p_holm 1.0000  36/84
+  significant after Holm: 9/32; positive among them: 9
