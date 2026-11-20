@@ -1,0 +1,262 @@
+{
+ "info": {
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "torch": "2.5.1",
+  "cuda": "11.8",
+  "frame": "640x512, batch 1"
+ },
+ "rows": [
+  {
+   "model": "cyclegan",
+   "params": 1958785,
+   "gmacs": 52.49695744,
+   "latency_ms": 25.725649999999156,
+   "fps": 38.87170975271889,
+   "peak_mem_mb": 146.74853515625,
+   "dtype": "torch.float32"
+  },
+  {
+   "model": "dncnn",
+   "params": 557057,
+   "gmacs": 182.82971136,
+   "latency_ms": 83.67410000000052,
+   "fps": 11.951129441487794,
+   "peak_mem_mb": 165.95947265625,
+   "dtype": "torch.float32"
+  },
+  {
+   "model": "dncnn_small",
+   "params": 75105,
+   "gmacs": 24.68347904,
+   "latency_ms": 19.924950000000052,
+   "fps": 50.18833171475951,
+   "peak_mem_mb": 84.12451171875,
+   "dtype": "torch.float32"
+  },
+  {
+   "model": "ffdnet",
+   "params": 483521,
+   "gmacs": 158.69149184,
+   "latency_ms": 73.46564999999927,
+   "fps": 13.611803611619987,
+   "peak_mem_mb": 171.60693359375,
+   "dtype": "torch.float32"
+  },
+  {
+   "model": "ffdnet_faithful",
+   "params": 486980,
+   "gmacs": 39.95598848,
+   "latency_ms": 16.962899999999337,
+   "fps": 58.95218388365427,
+   "peak_mem_mb": 52.8828125,
+   "dtype": "torch.float32"
+  },
+  {
+   "model": "hetsrwgan",
+   "params": 662273,
+   "gmacs": 216.46802944,
+   "latency_ms": 118.15570000000086,
+   "fps": 8.463408874899752,
+   "peak_mem_mb": 412.54638671875,
+   "dtype": "torch.float32"
+  },
+  {
+   "model": "hetsrwgan_faithful",
+   "params": 456082,
+   "gmacs": 150.470656,
+   "latency_ms": 298.096499999998,
+   "fps": 3.3546183869988635,
+   "peak_mem_mb": 484.8935546875,
+   "dtype": "torch.float32"
+  },
+  {
+   "model": "hetsrwgan_faithful_small",
+   "params": 63434,
+   "gmacs": 21.04492032,
+   "latency_ms": 85.78280000000049,
+   "fps": 11.657348559384799,
+   "peak_mem_mb": 243.65478515625,
+   "dtype": "torch.float32"
+  },
+  {
+   "model": "hetsrwgan_small",
+   "params": 88065,
+   "gmacs": 28.71001088,
+   "latency_ms": 28.532650000000714,
+   "fps": 35.04756831209071,
+   "peak_mem_mb": 204.0478515625,
+   "dtype": "torch.float32"
+  },
+  {
+   "model": "n2v_unet",
+   "params": 465953,
+   "gmacs": 35.67255552,
+   "latency_ms": 17.691750000000894,
+   "fps": 56.5235208501109,
+   "peak_mem_mb": 254.91162109375,
+   "dtype": "torch.float32"
+  },
+  {
+   "model": "nafnet",
+   "params": 63073,
+   "gmacs": 19.31476992,
+   "latency_ms": 197.22809999999845,
+   "fps": 5.070271426840333,
+   "peak_mem_mb": 323.58642578125,
+   "dtype": "torch.float32"
+  },
+  {
+   "model": "nafnet_faithful",
+   "params": 1969009,
+   "gmacs": 9.956782176,
+   "latency_ms": 31.891849999999167,
+   "fps": 31.3559733913218,
+   "peak_mem_mb": 179.35595703125,
+   "dtype": "torch.float32"
+  },
+  {
+   "model": "nafnet_faithful_small",
+   "params": 290425,
+   "gmacs": 1.705110512,
+   "latency_ms": 11.675000000000324,
+   "fps": 85.65310492505115,
+   "peak_mem_mb": 95.36279296875,
+   "dtype": "torch.float32"
+  },
+  {
+   "model": "nafnet_small",
+   "params": 9777,
+   "gmacs": 2.86261248,
+   "latency_ms": 44.02225000000115,
+   "fps": 22.715785767423835,
+   "peak_mem_mb": 171.8388671875,
+   "dtype": "torch.float32"
+  },
+  {
+   "model": "restormer",
+   "params": 163057,
+   "gmacs": 51.52702464,
+   "latency_ms": 275.2299499999999,
+   "fps": 3.6333255156279334,
+   "peak_mem_mb": 732.44970703125,
+   "dtype": "torch.float32"
+  },
+  {
+   "model": "restormer_faithful",
+   "params": 1725022,
+   "gmacs": 46.13767168,
+   "latency_ms": 139.49570000000122,
+   "fps": 7.168679751418798,
+   "peak_mem_mb": 662.01220703125,
+   "dtype": "torch.float32"
+  },
+  {
+   "model": "restormer_faithful_small",
+   "params": 261341,
+   "gmacs": 6.62859776,
+   "latency_ms": 33.171899999999255,
+   "fps": 30.145997063780563,
+   "peak_mem_mb": 318.80419921875,
+   "dtype": "torch.float32"
+  },
+  {
+   "model": "restormer_small",
+   "params": 52193,
+   "gmacs": 16.252928,
+   "latency_ms": 129.09469999999956,
+   "fps": 7.746251395293559,
+   "peak_mem_mb": 499.2099609375,
+   "dtype": "torch.float32"
+  },
+  {
+   "model": "rrdbnet",
+   "params": 16704321,
+   "gmacs": 366.91771392,
+   "latency_ms": 150.67050000000037,
+   "fps": 6.636999279885561,
+   "peak_mem_mb": 330.8466796875,
+   "dtype": "torch.float32"
+  },
+  {
+   "model": "rrdbnet_small",
+   "params": 1121921,
+   "gmacs": 29.2552704,
+   "latency_ms": 15.705150000002277,
+   "fps": 63.67338102468649,
+   "peak_mem_mb": 182.8515625,
+   "dtype": "torch.float32"
+  },
+  {
+   "model": "srgan",
+   "params": 1233298,
+   "gmacs": 405.14879488,
+   "latency_ms": 202.5562999999977,
+   "fps": 4.9368990251106055,
+   "peak_mem_mb": 418.43701171875,
+   "dtype": "torch.float32"
+  },
+  {
+   "model": "srgan_small",
+   "params": 163530,
+   "gmacs": 53.8443776,
+   "latency_ms": 50.24025000000165,
+   "fps": 19.9043595523503,
+   "peak_mem_mb": 254.9970703125,
+   "dtype": "torch.float32"
+  },
+  {
+   "model": "swinir_large",
+   "params": 7763761,
+   "gmacs": 2538.05985792,
+   "latency_ms": 4479.683749999999,
+   "fps": 0.22323004386191328,
+   "peak_mem_mb": 3466.62451171875,
+   "dtype": "torch.float32"
+  },
+  {
+   "model": "swinir_small",
+   "params": 656641,
+   "gmacs": 213.11520768,
+   "latency_ms": 1396.9859500000011,
+   "fps": 0.7158268127177652,
+   "peak_mem_mb": 1903.09375,
+   "dtype": "torch.float32"
+  },
+  {
+   "model": "esrgan_rrdbnet",
+   "params": 16704321,
+   "gmacs": 366.91771392,
+   "latency_ms": 150.5879499999736,
+   "fps": 6.640637580896581,
+   "peak_mem_mb": 394.6884765625,
+   "dtype": "torch.float32"
+  },
+  {
+   "model": "esrgan_rrdbnet_small",
+   "params": 1121921,
+   "gmacs": 29.2552704,
+   "latency_ms": 15.607849999994983,
+   "fps": 64.07032358718988,
+   "peak_mem_mb": 246.693359375,
+   "dtype": "torch.float32"
+  },
+  {
+   "model": "realesrgan",
+   "params": 16584897,
+   "gmacs": 5430.1556736,
+   "latency_ms": 3026.0447,
+   "fps": 0.3304643847462002,
+   "peak_mem_mb": 1096.56884765625,
+   "dtype": "torch.float32"
+  },
+  {
+   "model": "deal",
+   "params": 571169,
+   "gmacs": 189.43574016,
+   "latency_ms": 142.47044999999048,
+   "fps": 7.018999378468074,
+   "peak_mem_mb": 837.1787109375,
+   "dtype": "torch.float32"
+  }
+ ]
+}

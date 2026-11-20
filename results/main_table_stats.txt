@@ -1,0 +1,137 @@
+Gaps to identity (mean over 84 pairs):
+  DnCNN              A +0.473   C +0.432
+  DnCNN-S            A +0.436   C +0.442
+  U-Net (N2V arch.)  A +0.449   C +0.382
+  RRDBNet            A +0.264   C +0.265
+  RRDBNet-S          A +0.025   C +0.406
+  SRGAN gen.         A +0.396   C +0.218
+  SRGAN gen.-S       A +0.457   C +0.411
+  SwinIR-S           A +0.461   C +0.421
+  SwinIR-L           A +0.374   C +0.169
+  FFDNet-F           A +0.332   C +0.378
+  Restormer-F        A +0.524   C +0.288
+  Restormer-F-S      A +0.446   C +0.390
+  HetSRWGAN-F        A +0.387   C +0.402
+  HetSRWGAN-F-S      A +0.465   C +0.391
+  NAFNet-F           A +0.199   C +0.149
+  NAFNet-F-S         A +0.335   C +0.332
+  tuned blur +0.254   Wiener FFT +0.155
+
+F1: network - tuned Gaussian blur (sigma 0.5, calib5)  (n = 32, Holm)
+  contrast                              mean        p   p_holm  pairs>0
+  Restormer-F A                       +0.270   0.0080   0.1449  59/84
+  DnCNN A                             +0.219   0.0000   0.0016  64/84  *
+  HetSRWGAN-F-S A                     +0.210   0.0001   0.0040  68/84  *
+  SwinIR-S A                          +0.207   0.0000   0.0016  64/84  *
+  SRGAN gen.-S A                      +0.202   0.0002   0.0050  65/84  *
+  U-Net (N2V arch.) A                 +0.194   0.0001   0.0040  62/84  *
+  Restormer-F-S A                     +0.192   0.0469   0.6097  53/84
+  DnCNN-S C                           +0.188   0.0000   0.0016  69/84  *
+  DnCNN-S A                           +0.181   0.0001   0.0029  65/84  *
+  DnCNN C                             +0.177   0.0003   0.0084  58/84  *
+  SwinIR-S C                          +0.167   0.0005   0.0110  54/84  *
+  SRGAN gen.-S C                      +0.157   0.0001   0.0029  59/84  *
+  RRDBNet-S C                         +0.152   0.0008   0.0178  57/84  *
+  HetSRWGAN-F C                       +0.148   0.0098   0.1666  55/84
+  SRGAN gen. A                        +0.142   0.0073   0.1396  57/84
+  HetSRWGAN-F-S C                     +0.137   0.0057   0.1150  53/84
+  Restormer-F-S C                     +0.136   0.1550   1.0000  53/84
+  HetSRWGAN-F A                       +0.133   0.0004   0.0092  51/84  *
+  U-Net (N2V arch.) C                 +0.128   0.0101   0.1666  56/84
+  FFDNet-F C                          +0.124   0.0226   0.3171  55/84
+  SwinIR-L A                          +0.119   0.0166   0.2497  56/84
+  NAFNet-F-S A                        +0.080   0.2526   1.0000  43/84
+  NAFNet-F-S C                        +0.078   0.1682   1.0000  45/84
+  FFDNet-F A                          +0.078   0.3942   1.0000  43/84
+  Restormer-F C                       +0.034   0.5055   1.0000  44/84
+  RRDBNet C                           +0.010   0.8931   1.0000  30/84
+  RRDBNet A                           +0.010   0.9323   1.0000  31/84
+  SRGAN gen. C                        -0.036   0.5556   1.0000  31/84
+  NAFNet-F A                          -0.055   0.5739   1.0000  34/84
+  SwinIR-L C                          -0.085   0.1387   1.0000  25/84
+  NAFNet-F C                          -0.105   0.3249   1.0000  35/84
+  RRDBNet-S A                         -0.229   0.2031   1.0000  37/84
+  significant after Holm: 12/32
+
+F2: mode C - mode A per network  (n = 16, Holm)
+  contrast                              mean        p   p_holm  pairs>0
+  RRDBNet-S                           +0.381   0.0013   0.0162  67/84  *
+  FFDNet-F                            +0.046   0.0362   0.3262  60/84
+  HetSRWGAN-F                         +0.015   0.7448   1.0000  41/84
+  DnCNN-S                             +0.007   0.5141   1.0000  56/84
+  RRDBNet                             +0.001   0.9929   1.0000  43/84
+  NAFNet-F-S                          -0.002   0.9193   1.0000  37/84
+  SwinIR-S                            -0.039   0.0676   0.4059  26/84
+  DnCNN                               -0.042   0.0059   0.0649  14/84
+  SRGAN gen.-S                        -0.046   0.0479   0.3356  25/84
+  NAFNet-F                            -0.050   0.6344   1.0000  46/84
+  Restormer-F-S                       -0.056   0.0395   0.3262  29/84
+  U-Net (N2V arch.)                   -0.066   0.0002   0.0035  15/84  *
+  HetSRWGAN-F-S                       -0.073   0.0074   0.0740  12/84
+  SRGAN gen.                          -0.178   0.0000   0.0008  4/84  *
+  SwinIR-L                            -0.204   0.0000   0.0008  11/84  *
+  Restormer-F                         -0.236   0.0006   0.0084  15/84  *
+  significant after Holm: 5/16
+  pooled C - A over 16 networks: -0.034 dB, p 0.0165, pairs>0 21/84 (not in the Holm family)
+  sensitivity, pooled without RRDBNet-S: -0.062 dB, p 0.0009
+
+F3: network (mode A) - Wiener FFT (calib5)  (n = 16, Holm)
+  contrast                              mean        p   p_holm  pairs>0
+  Restormer-F                         +0.370   0.0028   0.0199  67/84  *
+  DnCNN                               +0.319   0.0000   0.0008  73/84  *
+  HetSRWGAN-F-S                       +0.310   0.0000   0.0008  73/84  *
+  SwinIR-S                            +0.306   0.0000   0.0008  70/84  *
+  SRGAN gen.-S                        +0.302   0.0000   0.0008  67/84  *
+  U-Net (N2V arch.)                   +0.294   0.0000   0.0008  72/84  *
+  Restormer-F-S                       +0.291   0.0087   0.0525  64/84
+  DnCNN-S                             +0.281   0.0000   0.0008  71/84  *
+  SRGAN gen.                          +0.242   0.0002   0.0018  63/84  *
+  HetSRWGAN-F                         +0.233   0.0000   0.0008  64/84  *
+  SwinIR-L                            +0.219   0.0005   0.0044  63/84  *
+  NAFNet-F-S                          +0.180   0.0646   0.2586  56/84
+  FFDNet-F                            +0.178   0.0383   0.1917  56/84
+  RRDBNet                             +0.109   0.1818   0.5454  42/84
+  NAFNet-F                            +0.044   0.7201   1.0000  38/84
+  RRDBNet-S                           -0.129   0.7255   1.0000  47/84
+  significant after Holm: 10/16
+
+TABLE III values: gap to identity, 95% CI (inverted cluster sign-flip), pairs improved
+  DnCNN              A  +0.47 [+0.25, +0.72]  81/84
+  DnCNN              C  +0.43 [+0.22, +0.67]  77/84
+  DnCNN-S            A  +0.44 [+0.23, +0.67]  81/84
+  DnCNN-S            C  +0.44 [+0.25, +0.65]  81/84
+  U-Net (N2V arch.)  A  +0.45 [+0.24, +0.71]  81/84
+  U-Net (N2V arch.)  C  +0.38 [+0.20, +0.57]  76/84
+  RRDBNet            A  +0.26 [+0.10, +0.82]  62/84
+  RRDBNet            C  +0.26 [+0.08, +0.62]  63/84
+  RRDBNet-S          A  +0.03 [-0.34, +0.33]  58/84
+  RRDBNet-S          C  +0.41 [+0.23, +0.59]  77/84
+  SRGAN gen.         A  +0.40 [+0.20, +0.64]  76/84
+  SRGAN gen.         C  +0.22 [+0.05, +0.42]  55/84
+  SRGAN gen.-S       A  +0.46 [+0.24, +0.73]  80/84
+  SRGAN gen.-S       C  +0.41 [+0.23, +0.62]  79/84
+  SwinIR-S           A  +0.46 [+0.26, +0.71]  81/84
+  SwinIR-S           C  +0.42 [+0.24, +0.65]  77/84
+  SwinIR-L           A  +0.37 [+0.20, +0.63]  74/84
+  SwinIR-L           C  +0.17 [-0.01, +0.35]  51/84
+  FFDNet-F           A  +0.33 [+0.12, +0.55]  72/84
+  FFDNet-F           C  +0.38 [+0.19, +0.57]  75/84
+  Restormer-F        A  +0.52 [+0.24, +0.89]  78/84
+  Restormer-F        C  +0.29 [+0.08, +0.47]  64/84
+  Restormer-F-S      A  +0.45 [+0.17, +0.73]  77/84
+  Restormer-F-S      C  +0.39 [+0.13, +0.62]  70/84
+  HetSRWGAN-F        A  +0.39 [+0.22, +0.67]  78/84
+  HetSRWGAN-F        C  +0.40 [+0.20, +0.63]  73/84
+  HetSRWGAN-F-S      A  +0.46 [+0.24, +0.74]  80/84
+  HetSRWGAN-F-S      C  +0.39 [+0.19, +0.64]  71/84
+  NAFNet-F           A  +0.20 [-0.12, +0.50]  50/84
+  NAFNet-F           C  +0.15 [-0.08, +0.41]  52/84
+  NAFNet-F-S         A  +0.33 [+0.11, +0.67]  69/84
+  NAFNet-F-S         C  +0.33 [+0.12, +0.57]  71/84
+  Gaussian blur (sigma 0.5) +0.25 [+0.17, +0.32]  82/84
+  BM3D                     +0.31 [+0.18, +0.47]  84/84
+  Wiener (FFT)             +0.15 [+0.11, +0.22]  84/84
+  Wiener (spatial)         +0.13 [+0.07, +0.20]  75/84
+  Additional 3x3 median    +0.12 [+0.00, +0.35]  54/84
+  NLM                      +0.07 [+0.03, +0.13]  81/84
+  Bilateral                +0.03 [+0.02, +0.05]  69/84
