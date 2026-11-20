@@ -1,0 +1,8 @@
+{"identification":{"main":{"OpenAlex":3719,"arXiv":165},"suppA":{"OpenAlex":1843,"arXiv":210},"suppB":{"OpenAlex":938,"arXiv":156},"total":7031},
+ "duplicates_removed":573,"records_screened":6458,
+ "removed_by_automation":{"metadata_type_language":421,"review_type_to_background":46,"title_rule":3126,"abstract_rule":644},
+ "manually_screened":2221,"excluded_title_abstract":1651,
+ "fulltext_sought":63,"not_retrieved":14,"fulltext_assessed":49,
+ "fulltext_excluded":{"E1_not_DL":8,"E2_not_thermal":5,"E3_other_task":9,"E4_survey":1,"E5_superseded":1},
+ "included_database":532,"other_methods":{"manuscript_reference_list":1,"note":"Rivadeneira VISAPP 2020, to be confirmed"},
+ "surveys_background":58,"rgb_guided_subgroup":45}

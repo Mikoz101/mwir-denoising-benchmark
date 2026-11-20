@@ -1,0 +1,24 @@
+{
+ "search_date": "2026-11-05T21:01:21",
+ "date_window": [
+  "2016-01-01",
+  "2026-11-05"
+ ],
+ "boolean_query": "(\"infrared image\" OR \"infrared images\" OR \"infrared imaging\" OR \"infrared imagery\" OR \"thermal image\" OR \"thermal images\" OR \"thermal imaging\" OR \"thermal imagery\" OR \"thermal infrared\" OR MWIR OR LWIR OR \"mid-wave infrared\" OR \"midwave infrared\" OR \"long-wave infrared\" OR \"longwave infrared\") AND (denoising OR \"noise removal\" OR \"noise reduction\" OR \"super-resolution\" OR \"super resolution\" OR enhancement OR restoration OR \"non-uniformity correction\" OR \"nonuniformity correction\" OR destriping OR \"stripe noise\" OR \"fixed pattern noise\" OR deblurring) AND (\"deep learning\" OR \"neural network\" OR convolutional OR CNN OR GAN OR \"generative adversarial\" OR transformer OR diffusion)",
+ "results": [
+  {
+   "database": "OpenAlex (api.openalex.org)",
+   "field": "title_and_abstract",
+   "filter": "title_and_abstract.search:(\"infrared image\" OR \"infrared images\" OR \"infrared imaging\" OR \"infrared imagery\" OR \"thermal image\" OR \"thermal images\" OR \"thermal imaging\" OR \"thermal imagery\" OR \"thermal infrared\" OR MWIR OR LWIR OR \"mid-wave infrared\" OR \"midwave infrared\" OR \"long-wave infrared\" OR \"longwave infrared\") AND (denoising OR \"noise removal\" OR \"noise reduction\" OR \"super-resolution\" OR \"super resolution\" OR enhancement OR restoration OR \"non-uniformity correction\" OR \"nonuniformity correction\" OR destriping OR \"stripe noise\" OR \"fixed pattern noise\" OR deblurring) AND (\"deep learning\" OR \"neural network\" OR convolutional OR CNN OR GAN OR \"generative adversarial\" OR transformer OR diffusion),from_publication_date:2016-01-01,to_publication_date:2026-11-05",
+   "hits": 3719,
+   "retrieved": 3719
+  },
+  {
+   "database": "arXiv (export.arxiv.org/api)",
+   "field": "abstract (abs:)",
+   "query": "(abs:\"infrared image\" OR abs:\"infrared images\" OR abs:\"infrared imaging\" OR abs:\"infrared imagery\" OR abs:\"thermal image\" OR abs:\"thermal images\" OR abs:\"thermal imaging\" OR abs:\"thermal imagery\" OR abs:\"thermal infrared\" OR abs:MWIR OR abs:LWIR OR abs:\"mid-wave infrared\" OR abs:\"midwave infrared\" OR abs:\"long-wave infrared\" OR abs:\"longwave infrared\") AND (abs:denoising OR abs:\"noise removal\" OR abs:\"noise reduction\" OR abs:\"super-resolution\" OR abs:\"super resolution\" OR abs:enhancement OR abs:restoration OR abs:\"non-uniformity correction\" OR abs:\"nonuniformity correction\" OR abs:destriping OR abs:\"stripe noise\" OR abs:\"fixed pattern noise\" OR abs:deblurring) AND (abs:\"deep learning\" OR abs:\"neural network\" OR abs:convolutional OR abs:CNN OR abs:GAN OR abs:\"generative adversarial\" OR abs:transformer OR abs:diffusion) AND submittedDate:[201601010000 TO 202611052359]",
+   "hits": 165,
+   "retrieved": 165
+  }
+ ]
+}
