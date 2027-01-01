@@ -1,0 +1,17 @@
+
+================================================================================================
+  SEED REPEATS: 3 independent pre-trainings (seed 0 = original), archs dncnn_small, hetsrwgan_small, nafnet_small
+  gap to identity, aligned PSNR (dB), mean over pairs and architectures
+================================================================================================
+  mode     seed 0    seed 1    seed 2     mean  SD(seeds)
+  A         -0.27     -0.35     -0.24    -0.29       0.06
+  C         -0.03     -0.04     +0.02    -0.02       0.03
+  G5        +0.22     +0.17     +0.22    +0.20       0.03
+  F5        -0.28     -0.26     -0.25    -0.26       0.01
+
+  CONTRASTS per seed, and pooled (pair values averaged over seeds and archs, cluster-bootstrap CI)
+  G5-A        +0.48     +0.52     +0.46   pooled +0.49 [+0.18,+0.77]   G5>A in 9/9 arch x seed runs
+  C-A        +0.24     +0.31     +0.26   pooled +0.27 [-0.07,+0.51]   C>A in 9/9 arch x seed runs
+  C-G5       -0.25     -0.21     -0.20   pooled -0.22 [-0.32,-0.12]   C>G5 in 0/9 arch x seed runs
+  F5-G5       -0.49     -0.43     -0.47   pooled -0.46 [-0.66,-0.23]   F5>G5 in 0/9 arch x seed runs
+  C-F5       +0.24     +0.22     +0.27   pooled +0.24 [+0.11,+0.35]   C>F5 in 9/9 arch x seed runs

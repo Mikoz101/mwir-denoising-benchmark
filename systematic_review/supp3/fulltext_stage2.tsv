@@ -1,0 +1,17 @@
+source	k_or_i	decision	note
+scopus	29	E1	blind-pixel detection by multi-scale enhancement + adaptive median filter (classical)
+scopus	67	I	PRAGAN super-resolution of thermal images (task-coupled, SR network proposed)
+ieee/scopus	389/72	I	BCENet visible-infrared collaborative enhancement incl. LR infrared (RGB-guided subgroup)
+scopus	81	E3	cross-spectral fusion
+scopus	160	I	Mars TIR SR, GAN/UNet with visible texture reference (RGB-guided subgroup; MDPI full text)
+scopus	200	E1	MAP multi-frame sub-pixel SR (classical)
+scopus	212	E1	Butterworth/Gaussian narcissus removal (explicitly non-DL)
+scopus	280	E1	Fieldscale locality-aware rescaling (not learned)
+scopus	287	survey	review of shutter-less NUC methods -> background
+scopus	320	I	CMID crossmodal denoising by deep RL, evaluated on infrared datasets (generic method evaluated on thermal IR)
+scopus	356	E3	Real-ESRGAN used off the shelf as detector preprocessing, restoration not evaluated
+scopus	420	E1	blur-kernel estimation + non-blind deblurring (not DL)
+scopus	429	E3	PLS-GAN used for data augmentation in thermographic NDT detection
+scopus	469	not_retrieved	paywalled (Springer MTAP); IR only in keywords
+scopus	473	E1	shallow neural-network NUC coefficients from blackbody calibration
+scopus	476	E1	multicriterial smoothing (classical)

@@ -1,0 +1,31 @@
+{
+ "database": "Scopus (scopus.com advanced search, field TITLE-ABS-KEY, via the site API, Bar-Ilan institutional access)",
+ "search_date": "2026-11-11",
+ "query": "TITLE-ABS-KEY((IR block) AND (TASK OR TASK_broadened) AND (METHOD OR METHOD_broadened)) AND PUBYEAR > 2015 AND PUBYEAR < 2027 (union of main + both supplementary queries)",
+ "hits": 5221,
+ "retrieved": 5221,
+ "note": "offset cap 5000 -> remaining retrieved by per-year sub-queries; union = 5221",
+ "automated_rules_applied_first": {
+  "metadata_type": 192,
+  "reviews_to_background": 61,
+  "title_rule": 2750,
+  "abstract_rule": 106,
+  "remaining": 2112
+ },
+ "dedup_of_remaining_vs_6458_existing": {
+  "duplicates": 1574,
+  "new": 538,
+  "method": "24-bit DOI/title hash, then fuzzy title check on candidates"
+ },
+ "manual_screening_of_538": {
+  "E3": 443,
+  "I": 59,
+  "FT": 15,
+  "DUP": 8,
+  "E1": 11,
+  "survey": 1,
+  "E2": 1
+ },
+ "rgb_guided_among_included": 6,
+ "known_item": "Rivadeneira et al. VISAPP 2020 (k=474) retrieved by Scopus -> moves from 'other methods' to database identification"
+}

@@ -1,0 +1,402 @@
+{
+"43": {
+"family": "CNN/other DL",
+"tasks": "denoising",
+"band": "thermal (band not stated)",
+"real_data": "False",
+"synthetic": "False",
+"NR_metrics": "False",
+"task_eval": "False",
+"code": "False"
+},
+"128": {
+"family": "CNN/other DL",
+"tasks": "super-resolution;contrast/detail/low-light enhancement",
+"band": "thermal (band not stated)",
+"real_data": "True",
+"synthetic": "False",
+"NR_metrics": "False",
+"task_eval": "False",
+"code": "False"
+},
+"2435": {
+"family": "CNN/other DL",
+"tasks": "super-resolution",
+"band": "thermal (band not stated)",
+"real_data": "False",
+"synthetic": "False",
+"NR_metrics": "False",
+"task_eval": "False",
+"code": "False"
+},
+"219": {
+"family": "GAN",
+"tasks": "deblurring/deturbulence",
+"band": "thermal (band not stated)",
+"real_data": "False",
+"synthetic": "False",
+"NR_metrics": "False",
+"task_eval": "False",
+"code": "False"
+},
+"2415": {
+"family": "CNN/other DL",
+"tasks": "contrast/detail/low-light enhancement",
+"band": "LWIR/uncooled",
+"real_data": "False",
+"synthetic": "False",
+"NR_metrics": "False",
+"task_eval": "False",
+"code": "False"
+},
+"1419": {
+"family": "transformer;GAN",
+"tasks": "contrast/detail/low-light enhancement",
+"band": "satellite/airborne TIR",
+"real_data": "False",
+"synthetic": "True",
+"NR_metrics": "False",
+"task_eval": "False",
+"code": "False"
+},
+"5036": {
+"family": "transformer",
+"tasks": "super-resolution",
+"band": "thermal (band not stated)",
+"real_data": "False",
+"synthetic": "False",
+"NR_metrics": "False",
+"task_eval": "False",
+"code": "False"
+},
+"126": {
+"family": "GAN",
+"tasks": "super-resolution;deblurring/deturbulence",
+"band": "thermal (band not stated)",
+"real_data": "True",
+"synthetic": "False",
+"NR_metrics": "False",
+"task_eval": "False",
+"code": "False"
+},
+"1526": {
+"family": "CNN/other DL",
+"tasks": "denoising;contrast/detail/low-light enhancement;other restoration",
+"band": "MWIR",
+"real_data": "False",
+"synthetic": "True",
+"NR_metrics": "False",
+"task_eval": "False",
+"code": "False"
+},
+"1801": {
+"family": "transformer",
+"tasks": "super-resolution;deblurring/deturbulence",
+"band": "thermal (band not stated)",
+"real_data": "False",
+"synthetic": "False",
+"NR_metrics": "False",
+"task_eval": "False",
+"code": "False"
+},
+"4261": {
+"family": "CNN/other DL",
+"tasks": "other restoration",
+"band": "thermal (band not stated)",
+"real_data": "True",
+"synthetic": "True",
+"NR_metrics": "False",
+"task_eval": "False",
+"code": "False"
+},
+"2357": {
+"family": "CNN/other DL",
+"tasks": "super-resolution",
+"band": "thermal (band not stated)",
+"real_data": "False",
+"synthetic": "True",
+"NR_metrics": "False",
+"task_eval": "False",
+"code": "False"
+},
+"2477": {
+"family": "CNN/other DL",
+"tasks": "super-resolution",
+"band": "thermal (band not stated)",
+"real_data": "False",
+"synthetic": "True",
+"NR_metrics": "False",
+"task_eval": "True",
+"code": "False"
+},
+"716": {
+"family": "GAN",
+"tasks": "other restoration",
+"band": "thermal (band not stated)",
+"real_data": "False",
+"synthetic": "False",
+"NR_metrics": "False",
+"task_eval": "False",
+"code": "False"
+},
+"2957": {
+"family": "transformer",
+"tasks": "super-resolution",
+"band": "thermal (band not stated)",
+"real_data": "False",
+"synthetic": "False",
+"NR_metrics": "False",
+"task_eval": "False",
+"code": "False"
+},
+"573": {
+"family": "transformer",
+"tasks": "deblurring/deturbulence;contrast/detail/low-light enhancement",
+"band": "thermal (band not stated)",
+"real_data": "False",
+"synthetic": "False",
+"NR_metrics": "False",
+"task_eval": "False",
+"code": "False"
+},
+"61": {
+"family": "CNN/other DL",
+"tasks": "NUC/destriping/FPN",
+"band": "LWIR/uncooled",
+"real_data": "True",
+"synthetic": "True",
+"NR_metrics": "False",
+"task_eval": "False",
+"code": "False"
+},
+"3357": {
+"family": "diffusion",
+"tasks": "super-resolution",
+"band": "thermal (band not stated)",
+"real_data": "False",
+"synthetic": "True",
+"NR_metrics": "True",
+"task_eval": "False",
+"code": "False"
+},
+"4559": {
+"family": "CNN/other DL",
+"tasks": "contrast/detail/low-light enhancement",
+"band": "LWIR/uncooled",
+"real_data": "True",
+"synthetic": "True",
+"NR_metrics": "False",
+"task_eval": "False",
+"code": "True"
+},
+"1401": {
+"family": "diffusion",
+"tasks": "super-resolution",
+"band": "satellite/airborne TIR",
+"real_data": "True",
+"synthetic": "False",
+"NR_metrics": "False",
+"task_eval": "False",
+"code": "True"
+},
+"2391": {
+"family": "CNN/other DL",
+"tasks": "contrast/detail/low-light enhancement",
+"band": "thermal (band not stated)",
+"real_data": "False",
+"synthetic": "False",
+"NR_metrics": "False",
+"task_eval": "True",
+"code": "False"
+},
+"390": {
+"family": "transformer",
+"tasks": "super-resolution",
+"band": "thermal (band not stated)",
+"real_data": "False",
+"synthetic": "False",
+"NR_metrics": "False",
+"task_eval": "False",
+"code": "False"
+},
+"3700": {
+"family": "diffusion;deep unfolding/model-based",
+"tasks": "super-resolution;denoising;NUC/destriping/FPN;deblurring/deturbulence",
+"band": "thermal (band not stated)",
+"real_data": "True",
+"synthetic": "True",
+"NR_metrics": "False",
+"task_eval": "False",
+"code": "False"
+},
+"2580": {
+"family": "CNN/other DL",
+"tasks": "denoising;contrast/detail/low-light enhancement",
+"band": "thermal (band not stated)",
+"real_data": "True",
+"synthetic": "False",
+"NR_metrics": "False",
+"task_eval": "False",
+"code": "False"
+},
+"2559": {
+"family": "CNN/other DL",
+"tasks": "super-resolution",
+"band": "thermal (band not stated)",
+"real_data": "False",
+"synthetic": "False",
+"NR_metrics": "False",
+"task_eval": "False",
+"code": "False"
+},
+"794": {
+"family": "transformer",
+"tasks": "denoising",
+"band": "thermal (band not stated)",
+"real_data": "False",
+"synthetic": "True",
+"NR_metrics": "False",
+"task_eval": "False",
+"code": "False"
+},
+"2019": {
+"family": "CNN/other DL",
+"tasks": "NUC/destriping/FPN",
+"band": "thermal (band not stated)",
+"real_data": "True",
+"synthetic": "True",
+"NR_metrics": "False",
+"task_eval": "False",
+"code": "True"
+},
+"4812": {
+"family": "CNN/other DL",
+"tasks": "super-resolution",
+"band": "thermal (band not stated)",
+"real_data": "False",
+"synthetic": "False",
+"NR_metrics": "False",
+"task_eval": "False",
+"code": "False"
+},
+"4020": {
+"family": "CNN/other DL",
+"tasks": "enhancement (general)",
+"band": "thermal (band not stated)",
+"real_data": "False",
+"synthetic": "False",
+"NR_metrics": "False",
+"task_eval": "False",
+"code": "True"
+},
+"26": {
+"family": "CNN/other DL",
+"tasks": "super-resolution;denoising;NUC/destriping/FPN",
+"band": "thermal (band not stated)",
+"real_data": "False",
+"synthetic": "False",
+"NR_metrics": "False",
+"task_eval": "False",
+"code": "False"
+},
+"5004": {
+"family": "CNN/other DL",
+"tasks": "deblurring/deturbulence;contrast/detail/low-light enhancement",
+"band": "thermal (band not stated)",
+"real_data": "False",
+"synthetic": "False",
+"NR_metrics": "True",
+"task_eval": "False",
+"code": "False"
+},
+"4224": {
+"family": "CNN/other DL",
+"tasks": "super-resolution",
+"band": "satellite/airborne TIR",
+"real_data": "False",
+"synthetic": "False",
+"NR_metrics": "False",
+"task_eval": "False",
+"code": "False"
+},
+"833": {
+"family": "GAN",
+"tasks": "super-resolution",
+"band": "thermal (band not stated)",
+"real_data": "False",
+"synthetic": "False",
+"NR_metrics": "True",
+"task_eval": "False",
+"code": "False"
+},
+"4985": {
+"family": "CNN/other DL",
+"tasks": "super-resolution",
+"band": "thermal (band not stated)",
+"real_data": "False",
+"synthetic": "False",
+"NR_metrics": "False",
+"task_eval": "False",
+"code": "False"
+},
+"776": {
+"family": "GAN",
+"tasks": "super-resolution",
+"band": "thermal (band not stated)",
+"real_data": "True",
+"synthetic": "True",
+"NR_metrics": "False",
+"task_eval": "False",
+"code": "False"
+},
+"5329": {
+"family": "CNN/other DL",
+"tasks": "enhancement (general)",
+"band": "thermal (band not stated)",
+"real_data": "False",
+"synthetic": "False",
+"NR_metrics": "False",
+"task_eval": "False",
+"code": "True"
+},
+"919": {
+"family": "CNN/other DL",
+"tasks": "denoising;NUC/destriping/FPN",
+"band": "thermal (band not stated)",
+"real_data": "True",
+"synthetic": "True",
+"NR_metrics": "False",
+"task_eval": "False",
+"code": "False"
+},
+"132": {
+"family": "CNN/other DL",
+"tasks": "super-resolution",
+"band": "thermal (band not stated)",
+"real_data": "True",
+"synthetic": "False",
+"NR_metrics": "False",
+"task_eval": "False",
+"code": "False"
+},
+"2869": {
+"family": "CNN/other DL",
+"tasks": "denoising;contrast/detail/low-light enhancement",
+"band": "LWIR/uncooled",
+"real_data": "True",
+"synthetic": "False",
+"NR_metrics": "False",
+"task_eval": "False",
+"code": "False"
+},
+"5226": {
+"family": "CNN/other DL",
+"tasks": "contrast/detail/low-light enhancement",
+"band": "thermal (band not stated)",
+"real_data": "True",
+"synthetic": "False",
+"NR_metrics": "False",
+"task_eval": "True",
+"code": "False"
+}
+}

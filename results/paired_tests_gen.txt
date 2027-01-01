@@ -1,0 +1,35 @@
+PAIRED TESTS, post-hoc families (internal review 2340). Same test as paired_tests.py.
+
+== G1 Diffusion diagnostics, aligned PSNR (dB), single-frame protocol [post hoc]  (n pairs 84, 23 clusters; p = cluster sign-flip, Holm within family; 95% CI = inverted sign-flip test, unadjusted)
+  A c5 FT: one-step - stochastic                   +0.286 [+0.101,+0.583]  p 0.0000  p_holm 0.0010  *  72/84 pairs >0
+  C c5 FT: one-step - stochastic                   +0.185 [+0.047,+0.386]  p 0.0025  p_holm 0.0375  *  66/84 pairs >0
+  A FT (IKEA): deterministic - stochastic          +0.350 [+0.166,+0.662]  p 0.0000  p_holm 0.0010  *  79/84 pairs >0
+  A FT (IKEA): one-step - stochastic               +0.376 [+0.143,+0.768]  p 0.0000  p_holm 0.0010  *  69/84 pairs >0
+  C FT (IKEA): one-step - stochastic               +0.199 [+0.093,+0.461]  p 0.0001  p_holm 0.0025  *  68/84 pairs >0
+  A stochastic: c5 - IKEA                          +0.150 [+0.060,+0.387]  p 0.0149  p_holm 0.1788     57/84 pairs >0
+  C stochastic: c5 - IKEA                          -0.042 [-0.174,+0.210]  p 0.6909  p_holm 1.0000     34/84 pairs >0
+  A c5 stochastic: mean target - single frame      +0.229 [+0.086,+0.458]  p 0.0000  p_holm 0.0010  *  74/84 pairs >0
+  C c5 stochastic: mean target - single frame      -0.066 [-0.231,+0.078]  p 0.3993  p_holm 1.0000     46/84 pairs >0
+  A c5 one-step: mean target - single frame        +0.037 [-0.002,+0.071]  p 0.0540  p_holm 0.5400     55/84 pairs >0
+  C c5 one-step: mean target - single frame        -0.048 [-0.212,+0.050]  p 0.4590  p_holm 1.0000     52/84 pairs >0
+  regression twin: FT - pretrain                   -0.212 [-0.347,-0.088]  p 0.0016  p_holm 0.0256  *  17/84 pairs >0
+  A pretrain one-step - twin pretrain              +0.006 [-0.036,+0.060]  p 0.7477  p_holm 1.0000     29/84 pairs >0
+  C regression twin: FT - pretrain                 +0.088 [+0.014,+0.310]  p 0.0306  p_holm 0.3366     42/84 pairs >0
+  C pretrain one-step - twin pretrain              +0.007 [-0.004,+0.017]  p 0.1510  p_holm 1.0000     43/84 pairs >0
+  C c5 FT one-step - twin FT                       -0.023 [-0.076,+0.096]  p 0.5112  p_holm 1.0000     37/84 pairs >0
+  A c5 FT one-step - twin FT                       +0.117 [+0.064,+0.243]  p 0.0043  p_holm 0.0609     54/84 pairs >0
+  HetSRWGAN A L1 - DiffIR-S A pretrain one-step    +0.044 [-0.045,+0.112]  p 0.2645  p_holm 1.0000     60/84 pairs >0
+  HetSRWGAN A L1 - DiffIR-S A c5 FT one-step       +0.144 [+0.053,+0.256]  p 0.0085  p_holm 0.1105     69/84 pairs >0
+  DifIISR A: c5 - IKEA                             +0.029 [-0.071,+0.158]  p 0.5964  p_holm 1.0000     41/84 pairs >0
+  DifIISR C: c5 - IKEA                             +0.085 [-0.044,+0.315]  p 0.2490  p_holm 1.0000     42/84 pairs >0
+
+== G2 Spurious-structure proxy vs regression twin, modes A and C [post hoc]  (n pairs 84, 23 clusters; p = cluster sign-flip, Holm within family; 95% CI = inverted sign-flip test, unadjusted)
+  DiffIR-S A FT [ - twin A (sp_flow ppm)           +1425.520 [+480.939,+2974.966]  p 0.0000  p_holm 0.0002  *  79/84 pairs >0
+  DiffIR-S A FT 1-step - twin A (sp_flow ppm)      +441.085 [+142.446,+624.931]  p 0.0000  p_holm 0.0002  *  73/84 pairs >0
+  DiffIR-S C FT [ - twin C (sp_flow ppm)           +797.689 [+297.461,+1271.699]  p 0.0000  p_holm 0.0002  *  71/84 pairs >0
+  DiffIR-S C FT 1-step - twin C (sp_flow ppm)      +723.407 [+161.048,+1000.224]  p 0.0000  p_holm 0.0002  *  73/84 pairs >0
+  twin - HetSRWGAN-G A L1 (sp_flow ppm)            +71.876 [+31.877,+128.862]  p 0.0000  p_holm 0.0002  *  52/84 pairs >0
+
+== G3 Real-ESRGAN: effect of fine-tuning on the five clean pairs [post hoc]  (n pairs 84, 23 clusters; p = cluster sign-flip, Holm within family; 95% CI = inverted sign-flip test, unadjusted)
+  Real-ESRGAN A: clean5 - zero-shot                -0.252 [-0.644,-0.109]  p 0.0190  p_holm 0.0277  *  24/84 pairs >0
+  Real-ESRGAN C: clean5 - zero-shot                -0.152 [-0.254,-0.053]  p 0.0138  p_holm 0.0277  *  20/84 pairs >0

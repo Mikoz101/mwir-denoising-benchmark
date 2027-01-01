@@ -1,0 +1,9 @@
+C6 aligned PSNR, identity      : delta vs identity mean +0.000 dB [min +0.000, max +0.000]
+C6 aligned PSNR, gain_0p8      : delta vs identity mean -0.000 dB [min -0.000, max +0.000]
+C6 aligned PSNR, offset_m0p05  : delta vs identity mean +0.012 dB [min -0.431, max +0.135]
+C6 aligned PSNR, gain_offset   : delta vs identity mean -0.000 dB [min -0.000, max +0.000]
+C6 aligned PSNR, eight_bit     : delta vs identity mean -0.001 dB [min -0.011, max +0.013]
+C6 aligned PSNR, shift_0p5px   : delta vs identity mean -0.152 dB [min -1.966, max +0.882]
+C6 aligned PSNR, blur_s0p7     : delta vs identity mean +0.310 dB [min -0.382, max +2.385]
+C6 aligned PSNR, blur_s1p5     : delta vs identity mean -0.394 dB [min -3.402, max +5.165]
+C5 cluster-bootstrap calibration: 23 clusters, 400 null simulations -> false-positive rate 0.077 (nominal 0.05)

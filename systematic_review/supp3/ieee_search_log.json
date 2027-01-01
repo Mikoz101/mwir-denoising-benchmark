@@ -1,0 +1,6 @@
+{"database":"IEEE Xplore (ieeexplore.ieee.org, Command Search via site REST endpoint, field Abstract)",
+ "search_date":"2026-11-10","years":"2016-2026",
+ "query":"IR block AND (TASK OR TASK_broadened) AND (METHOD OR METHOD_broadened); each term as \"Abstract\":term; equivalent to the union of the main and both supplementary queries",
+ "hits":847,"retrieved":847,"check":"6 sub-queries (<=40 terms each) gave the identical union (847), so no term-limit truncation",
+ "dedup_vs_existing_6458":{"duplicates":779,"new":68},
+ "new_screened":"ieee_new_screened.tsv"}

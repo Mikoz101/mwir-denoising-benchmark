@@ -1,0 +1,110 @@
+ident-mean pair/cluster {'blur': (np.float64(0.254), np.float64(0.231)), 'wien': (np.float64(0.155), np.float64(0.126)), 'bm3d': (np.float64(0.313), np.float64(0.234))}
+gain range pair [np.float64(0.03), np.float64(0.15), np.float64(0.17), np.float64(0.2), np.float64(0.22), np.float64(0.26), np.float64(0.26), np.float64(0.29), np.float64(0.33), np.float64(0.33), np.float64(0.33), np.float64(0.37), np.float64(0.38), np.float64(0.38), np.float64(0.39), np.float64(0.39), np.float64(0.39), np.float64(0.4), np.float64(0.4), np.float64(0.41), np.float64(0.41), np.float64(0.42), np.float64(0.43), np.float64(0.44), np.float64(0.44), np.float64(0.45), np.float64(0.45), np.float64(0.46), np.float64(0.46), np.float64(0.46), np.float64(0.47), np.float64(0.52)]
+gain range clus [np.float64(0.04), np.float64(0.13), np.float64(0.18), np.float64(0.18), np.float64(0.25), np.float64(0.26), np.float64(0.29), np.float64(0.32), np.float64(0.33), np.float64(0.33), np.float64(0.34), np.float64(0.35), np.float64(0.36), np.float64(0.39), np.float64(0.41), np.float64(0.41), np.float64(0.41), np.float64(0.42), np.float64(0.42), np.float64(0.42), np.float64(0.43), np.float64(0.43), np.float64(0.43), np.float64(0.44), np.float64(0.44), np.float64(0.44), np.float64(0.46), np.float64(0.46), np.float64(0.48), np.float64(0.48), np.float64(0.48), np.float64(0.55)]
+F1
+DnCNN A              pair +0.219 pH 0.0016* | clus +0.231 pH 0.0016* | med +0.098
+DnCNN C              pair +0.177 pH 0.0084* | clus +0.190 pH 0.0241* | med +0.100
+DnCNN-S A            pair +0.181 pH 0.0029* | clus +0.210 pH 0.0030* | med +0.080
+DnCNN-S C            pair +0.188 pH 0.0016* | clus +0.199 pH 0.0016* | med +0.088
+U-Net (N2V arch.) A  pair +0.194 pH 0.0040* | clus +0.228 pH 0.0067* | med +0.080
+U-Net (N2V arch.) C  pair +0.128 pH 0.1666  | clus +0.124 pH 0.1198  | med +0.056
+RRDBNet A            pair +0.010 pH 1.0000  | clus +0.198 pH 1.0000  | med -0.047
+RRDBNet C            pair +0.010 pH 1.0000  | clus +0.096 pH 1.0000  | med -0.057
+RRDBNet-S A          pair -0.229 pH 1.0000  | clus -0.187 pH 1.0000  | med -0.024
+RRDBNet-S C          pair +0.152 pH 0.0178* | clus +0.156 pH 0.0341* | med +0.065
+SRGAN gen. A         pair +0.142 pH 0.1396  | clus +0.189 pH 0.1020  | med +0.035
+SRGAN gen. C         pair -0.036 pH 1.0000  | clus +0.024 pH 1.0000  | med -0.067
+SRGAN gen.-S A       pair +0.202 pH 0.0050* | clus +0.244 pH 0.0087* | med +0.084
+SRGAN gen.-S C       pair +0.157 pH 0.0029* | clus +0.194 pH 0.0043* | med +0.072
+SwinIR-S A           pair +0.207 pH 0.0016* | clus +0.249 pH 0.0043* | med +0.098
+SwinIR-S C           pair +0.167 pH 0.0110* | clus +0.174 pH 0.0420* | med +0.071
+SwinIR-L A           pair +0.119 pH 0.2497  | clus +0.193 pH 0.1408  | med +0.050
+SwinIR-L C           pair -0.085 pH 1.0000  | clus -0.048 pH 1.0000  | med -0.100
+FFDNet-F A           pair +0.078 pH 1.0000  | clus +0.062 pH 1.0000  | med +0.001
+FFDNet-F C           pair +0.124 pH 0.3171  | clus +0.113 pH 0.3143  | med +0.046
+Restormer-F A        pair +0.270 pH 0.1449  | clus +0.314 pH 0.2782  | med +0.105
+Restormer-F C        pair +0.034 pH 1.0000  | clus +0.018 pH 1.0000  | med +0.031
+Restormer-F-S A      pair +0.192 pH 0.6097  | clus +0.211 pH 1.0000  | med +0.050
+Restormer-F-S C      pair +0.136 pH 1.0000  | clus +0.090 pH 1.0000  | med +0.070
+HetSRWGAN-F A        pair +0.133 pH 0.0092* | clus +0.205 pH 0.0168* | med +0.045
+HetSRWGAN-F C        pair +0.148 pH 0.1666  | clus +0.175 pH 0.1026  | med +0.075
+HetSRWGAN-F-S A      pair +0.210 pH 0.0040* | clus +0.250 pH 0.0067* | med +0.099
+HetSRWGAN-F-S C      pair +0.137 pH 0.1150  | clus +0.175 pH 0.1071  | med +0.062
+NAFNet-F A           pair -0.055 pH 1.0000  | clus -0.050 pH 1.0000  | med -0.104
+NAFNet-F C           pair -0.105 pH 1.0000  | clus -0.103 pH 1.0000  | med -0.073
+NAFNet-F-S A         pair +0.080 pH 1.0000  | clus +0.117 pH 1.0000  | med +0.003
+NAFNet-F-S C         pair +0.078 pH 1.0000  | clus +0.097 pH 1.0000  | med +0.013
+sig pair 12 cluster 12 both 12
+F2
+DnCNN                pair -0.042 pH 0.0649  | clus -0.040 pH 0.2119  | med -0.034
+DnCNN-S              pair +0.007 pH 1.0000  | clus -0.011 pH 1.0000  | med +0.013
+U-Net (N2V arch.)    pair -0.066 pH 0.0035* | clus -0.104 pH 0.0045* | med -0.035
+RRDBNet              pair +0.001 pH 1.0000  | clus -0.101 pH 1.0000  | med +0.002
+RRDBNet-S            pair +0.381 pH 0.0162* | clus +0.343 pH 0.0021* | med +0.065
+SRGAN gen.           pair -0.178 pH 0.0008* | clus -0.165 pH 0.0008* | med -0.117
+SRGAN gen.-S         pair -0.046 pH 0.3356  | clus -0.051 pH 1.0000  | med -0.027
+SwinIR-S             pair -0.039 pH 0.4059  | clus -0.075 pH 0.0180* | med -0.041
+SwinIR-L             pair -0.204 pH 0.0008* | clus -0.242 pH 0.0008* | med -0.196
+FFDNet-F             pair +0.046 pH 0.3262  | clus +0.051 pH 1.0000  | med +0.037
+Restormer-F          pair -0.236 pH 0.0084* | clus -0.296 pH 0.0180* | med -0.105
+Restormer-F-S        pair -0.056 pH 0.3262  | clus -0.121 pH 0.0230* | med -0.065
+HetSRWGAN-F          pair +0.015 pH 1.0000  | clus -0.031 pH 1.0000  | med -0.002
+HetSRWGAN-F-S        pair -0.073 pH 0.0740  | clus -0.075 pH 0.2468  | med -0.043
+NAFNet-F             pair -0.050 pH 1.0000  | clus -0.053 pH 1.0000  | med +0.021
+NAFNet-F-S           pair -0.002 pH 1.0000  | clus -0.020 pH 1.0000  | med -0.005
+sig pair 5 cluster 7 both 5
+F3
+DnCNN                pair +0.319 pH 0.0008* | clus +0.337 pH 0.0008* | med +0.150
+DnCNN-S              pair +0.281 pH 0.0008* | clus +0.316 pH 0.0008* | med +0.155
+U-Net (N2V arch.)    pair +0.294 pH 0.0008* | clus +0.333 pH 0.0008* | med +0.135
+RRDBNet              pair +0.109 pH 0.5454  | clus +0.303 pH 1.0000  | med +0.005
+RRDBNet-S            pair -0.129 pH 1.0000  | clus -0.081 pH 1.0000  | med +0.028
+SRGAN gen.           pair +0.242 pH 0.0018* | clus +0.295 pH 0.0040* | med +0.080
+SRGAN gen.-S         pair +0.302 pH 0.0008* | clus +0.350 pH 0.0008* | med +0.166
+SwinIR-S             pair +0.306 pH 0.0008* | clus +0.355 pH 0.0008* | med +0.172
+SwinIR-L             pair +0.219 pH 0.0044* | clus +0.299 pH 0.0116* | med +0.114
+FFDNet-F             pair +0.178 pH 0.1917  | clus +0.168 pH 0.3697  | med +0.060
+Restormer-F          pair +0.370 pH 0.0199* | clus +0.420 pH 0.0311* | med +0.179
+Restormer-F-S        pair +0.291 pH 0.0525  | clus +0.317 pH 0.1503  | med +0.128
+HetSRWGAN-F          pair +0.233 pH 0.0008* | clus +0.311 pH 0.0008* | med +0.131
+HetSRWGAN-F-S        pair +0.310 pH 0.0008* | clus +0.356 pH 0.0008* | med +0.165
+NAFNet-F             pair +0.044 pH 1.0000  | clus +0.056 pH 1.0000  | med -0.029
+NAFNet-F-S           pair +0.180 pH 0.2586  | clus +0.223 pH 1.0000  | med +0.077
+sig pair 10 cluster 10 both 10
+F1 BM3D
+DnCNN A              pair +0.160 pH 0.0075* | clus +0.228 pH 0.0124* | med +0.065
+DnCNN C              pair +0.119 pH 0.0396* | clus +0.187 pH 0.1236  | med +0.046
+DnCNN-S A            pair +0.123 pH 0.0062* | clus +0.207 pH 0.0180* | med +0.048
+DnCNN-S C            pair +0.129 pH 0.0016* | clus +0.196 pH 0.0016* | med +0.069
+U-Net (N2V arch.) A  pair +0.136 pH 0.0162* | clus +0.225 pH 0.0364* | med +0.039
+U-Net (N2V arch.) C  pair +0.069 pH 0.3492  | clus +0.121 pH 0.7624  | med +0.021
+RRDBNet A            pair -0.049 pH 1.0000  | clus +0.195 pH 1.0000  | med -0.044
+RRDBNet C            pair -0.048 pH 1.0000  | clus +0.093 pH 1.0000  | med -0.043
+RRDBNet-S A          pair -0.287 pH 1.0000  | clus -0.190 pH 1.0000  | med -0.039
+RRDBNet-S C          pair +0.093 pH 0.1496  | clus +0.153 pH 0.6174  | med +0.050
+SRGAN gen. A         pair +0.083 pH 0.2430  | clus +0.186 pH 0.6174  | med +0.021
+SRGAN gen. C         pair -0.095 pH 1.0000  | clus +0.021 pH 1.0000  | med -0.057
+SRGAN gen.-S A       pair +0.144 pH 0.0162* | clus +0.241 pH 0.0333* | med +0.062
+SRGAN gen.-S C       pair +0.098 pH 0.0154* | clus +0.191 pH 0.0572  | med +0.047
+SwinIR-S A           pair +0.148 pH 0.0101* | clus +0.246 pH 0.0333* | med +0.064
+SwinIR-S C           pair +0.109 pH 0.0517  | clus +0.171 pH 0.1955  | med +0.037
+SwinIR-L A           pair +0.061 pH 1.0000  | clus +0.190 pH 0.7029  | med +0.035
+SwinIR-L C           pair -0.143 pH 1.0000  | clus -0.051 pH 1.0000  | med -0.134
+FFDNet-F A           pair +0.019 pH 1.0000  | clus +0.059 pH 1.0000  | med -0.042
+FFDNet-F C           pair +0.065 pH 0.4734  | clus +0.110 pH 1.0000  | med +0.019
+Restormer-F A        pair +0.212 pH 0.2257  | clus +0.311 pH 0.7131  | med +0.068
+Restormer-F C        pair -0.025 pH 1.0000  | clus +0.015 pH 1.0000  | med +0.013
+Restormer-F-S A      pair +0.133 pH 1.0000  | clus +0.208 pH 1.0000  | med +0.050
+Restormer-F-S C      pair +0.078 pH 1.0000  | clus +0.087 pH 1.0000  | med +0.028
+HetSRWGAN-F A        pair +0.074 pH 1.0000  | clus +0.202 pH 0.5588  | med +0.039
+HetSRWGAN-F C        pair +0.089 pH 0.2869  | clus +0.172 pH 0.6174  | med +0.022
+HetSRWGAN-F-S A      pair +0.152 pH 0.0375* | clus +0.247 pH 0.0625  | med +0.058
+HetSRWGAN-F-S C      pair +0.079 pH 1.0000  | clus +0.172 pH 1.0000  | med +0.021
+NAFNet-F A           pair -0.114 pH 1.0000  | clus -0.053 pH 1.0000  | med -0.123
+NAFNet-F C           pair -0.164 pH 1.0000  | clus -0.106 pH 1.0000  | med -0.079
+NAFNet-F-S A         pair +0.022 pH 1.0000  | clus +0.114 pH 1.0000  | med +0.007
+NAFNet-F-S C         pair +0.019 pH 1.0000  | clus +0.094 pH 1.0000  | med -0.007
+sig pair 9 cluster 6 both 6
+pooled -0.034063564043730885 0.01654917254137293 -0.06181491302664317 0.1015949202539873
+drop salon (F1)
+[('DnCNNA', np.float64(0.15), 0.003), ('DnCNN-SA', np.float64(0.14), 0.003), ('DnCNN-SC', np.float64(0.14), 0.002), ('U-Net (N2V arch.)A', np.float64(0.15), 0.014), ('SRGAN gen.-SA', np.float64(0.15), 0.017), ('SRGAN gen.-SC', np.float64(0.14), 0.006), ('SwinIR-SA', np.float64(0.16), 0.004), ('HetSRWGAN-FA', np.float64(0.11), 0.042), ('HetSRWGAN-F-SA', np.float64(0.14), 0.013)]

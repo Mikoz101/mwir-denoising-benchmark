@@ -1,0 +1,25 @@
+{
+ "search_date": "2026-11-05T22:43:52",
+ "date_window": [
+  "2016-01-01",
+  "2026-11-05"
+ ],
+ "purpose": "supplementary search B, protocol amendment 2",
+ "boolean_query": "(\"infrared image\" OR \"infrared images\" OR \"infrared imaging\" OR \"infrared imagery\" OR \"thermal image\" OR \"thermal images\" OR \"thermal imaging\" OR \"thermal imagery\" OR \"thermal infrared\" OR MWIR OR LWIR OR \"mid-wave infrared\" OR \"midwave infrared\" OR \"long-wave infrared\" OR \"longwave infrared\") AND (restore OR restored OR restoring OR degradation OR degradations OR degraded OR \"image quality\" OR \"high-quality\" OR denoise OR denoised OR denoiser OR \"noise suppression\" OR \"super-resolve\" OR \"super-resolved\" OR upsampling OR deblur OR dehazing OR stripe OR striping OR nonuniformity OR \"non-uniformity\" OR \"fixed-pattern\" OR artifacts OR \"detail enhancement\" OR \"contrast enhancement\") AND (\"deep learning\" OR \"neural network\" OR convolutional OR CNN OR GAN OR \"generative adversarial\" OR transformer OR diffusion OR network OR networks OR adversarial OR \"learning-based\" OR \"self-supervised\" OR unsupervised OR \"data-driven\" OR learned OR Mamba OR \"state space\" OR \"machine learning\") NOT (denoising OR \"noise removal\" OR \"noise reduction\" OR \"super-resolution\" OR \"super resolution\" OR enhancement OR restoration OR \"non-uniformity correction\" OR \"nonuniformity correction\" OR destriping OR \"stripe noise\" OR \"fixed pattern noise\" OR deblurring)",
+ "results": [
+  {
+   "database": "OpenAlex (api.openalex.org)",
+   "field": "title_and_abstract",
+   "filter": "title_and_abstract.search:(\"infrared image\" OR \"infrared images\" OR \"infrared imaging\" OR \"infrared imagery\" OR \"thermal image\" OR \"thermal images\" OR \"thermal imaging\" OR \"thermal imagery\" OR \"thermal infrared\" OR MWIR OR LWIR OR \"mid-wave infrared\" OR \"midwave infrared\" OR \"long-wave infrared\" OR \"longwave infrared\") AND (restore OR restored OR restoring OR degradation OR degradations OR degraded OR \"image quality\" OR \"high-quality\" OR denoise OR denoised OR denoiser OR \"noise suppression\" OR \"super-resolve\" OR \"super-resolved\" OR upsampling OR deblur OR dehazing OR stripe OR striping OR nonuniformity OR \"non-uniformity\" OR \"fixed-pattern\" OR artifacts OR \"detail enhancement\" OR \"contrast enhancement\") AND (\"deep learning\" OR \"neural network\" OR convolutional OR CNN OR GAN OR \"generative adversarial\" OR transformer OR diffusion OR network OR networks OR adversarial OR \"learning-based\" OR \"self-supervised\" OR unsupervised OR \"data-driven\" OR learned OR Mamba OR \"state space\" OR \"machine learning\") NOT (denoising OR \"noise removal\" OR \"noise reduction\" OR \"super-resolution\" OR \"super resolution\" OR enhancement OR restoration OR \"non-uniformity correction\" OR \"nonuniformity correction\" OR destriping OR \"stripe noise\" OR \"fixed pattern noise\" OR deblurring),from_publication_date:2016-01-01,to_publication_date:2026-11-05",
+   "hits": 938,
+   "retrieved": 938
+  },
+  {
+   "database": "arXiv (export.arxiv.org/api)",
+   "field": "abstract (abs:)",
+   "query": "(abs:\"infrared image\" OR abs:\"infrared images\" OR abs:\"infrared imaging\" OR abs:\"infrared imagery\" OR abs:\"thermal image\" OR abs:\"thermal images\" OR abs:\"thermal imaging\" OR abs:\"thermal imagery\" OR abs:\"thermal infrared\" OR abs:MWIR OR abs:LWIR OR abs:\"mid-wave infrared\" OR abs:\"midwave infrared\" OR abs:\"long-wave infrared\" OR abs:\"longwave infrared\") AND (abs:restore OR abs:restored OR abs:restoring OR abs:degradation OR abs:degradations OR abs:degraded OR abs:\"image quality\" OR abs:\"high-quality\" OR abs:denoise OR abs:denoised OR abs:denoiser OR abs:\"noise suppression\" OR abs:\"super-resolve\" OR abs:\"super-resolved\" OR abs:upsampling OR abs:deblur OR abs:dehazing OR abs:stripe OR abs:striping OR abs:nonuniformity OR abs:\"non-uniformity\" OR abs:\"fixed-pattern\" OR abs:artifacts OR abs:\"detail enhancement\" OR abs:\"contrast enhancement\") AND (abs:\"deep learning\" OR abs:\"neural network\" OR abs:convolutional OR abs:CNN OR abs:GAN OR abs:\"generative adversarial\" OR abs:transformer OR abs:diffusion OR abs:network OR abs:networks OR abs:adversarial OR abs:\"learning-based\" OR abs:\"self-supervised\" OR abs:unsupervised OR abs:\"data-driven\" OR abs:learned OR abs:Mamba OR abs:\"state space\" OR abs:\"machine learning\") AND submittedDate:[201601010000 TO 202611052359]",
+   "hits": 156,
+   "retrieved": 156
+  }
+ ]
+}

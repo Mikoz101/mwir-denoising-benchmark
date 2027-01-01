@@ -1,0 +1,69 @@
+i	an	year	doi	dec	title
+4	10026645	2022	10.1049/icp.2022.3220	I	Infrared non-uniformity correction model via deep convolutional neural network
+18	11415474	2025	10.1109/ICFEEIE66944.2025.00079	E3	Infrared Thermal Image Defect Detection Method Based on Improved GAN
+56	11486680	2025	10.1109/CAC67268.2025.11486680	I	Multi-scale cross-domain collaborative denoising on infrared images of cathode material sintering furnace based on SFAM-Net
+91	11414828	2025	10.1109/IAECST68792.2025.11414828	E3	Colorization Method for In-Vehicle Infrared Thermal Images Based on Conditional Generative Adversarial Networks
+130	11648420	2026	10.1109/GCON69192.2026.11648420	E3	Contour-Guided Spatial Attention Based Lightweight CNN for Breast Cancer Detection Using Thermal Imaging
+181	11732424	2026	10.23919/ECCSCPS00101.2026.00018	E3	Adaptive WGAST: Weakly-Supervised Generative Framework for High-Resolution Land Surface Temperature Reconstruction
+195	11291211	2025	10.1109/CVIP67348.2025.11291211	E3	Infrared Small-Scale Human Target DETR Recognition Algorithm for Complex Environments
+222	11448564	2026	10.1109/JSEN.2026.3672306	E3	Cost-Effective Digilog Chirp Thermal Wave Imaging System for Composite Subsurface Evaluation
+244	11512548	2025	10.1109/ICST66402.2025.11512548	E3	Temperature Distribution Estimation for Electrical Connections from an Angle Using a Thermal Camera
+291	11150309	2025	10.1109/YAC66630.2025.11150309	E3	IFMO-YOLOv11: An Infrared Moving Small Object Detection Model Based on YOLOv11
+299	11477854	2026	10.1109/TGRS.2026.3682081	E3	TAPTrack: An Efficient Temporal-Aware Prompt Tracker for Infrared Anti-UAV Tracking
+313	8675735	2019	10.1109/ACCESS.2019.2907813	E1	A Novel Infrared Focal Plane Non-Uniformity Correction Method Based on Co-Occurrence Filter and Adaptive Learning Rate
+339	11433661	2026	10.1109/ACCESS.2026.3673666	E1	Mid-Wave Infrared Spectral Imaging for Gas Detection Based on Dictionary Learning and Sparse Reconstruction
+354	11664223	2026	10.1109/JSTARS.2026.3726272	E2	Interpretable Landsat-to-Hyperspectral Dual Super-Resolution Without Large Matrix Inversion
+356	10658439	2024	10.1109/CVPR52733.2024.02543	E3	Event-Based Visible and Infrared Fusion via Multi-Task Collaboration
+358	7961840	2017	10.1109/FG.2017.129	E3	On Matching Visible to Passive Infrared Face Images Using Image Synthesis & Denoising
+365	11095793	2025	10.1109/TGRS.2025.3592121	E2	Reconnecting the 30-Year Timeline (1992-2023): Constructing a Consistent Global 500-m NTL Dataset Using Super-Resolution Reconstruction
+370	8639403	2018	10.1109/AVSS.2018.8639403	E3	Multispectral Matching using Conditional Generative Appearance Modeling
+373	11388563	2025	10.1109/ICTC66702.2025.11388563	I	Enhancing Lightweight IRSR Models via Knowledge Distillation with Structural and Spectral Losses
+383	11180081	2025	10.1109/TGRS.2025.3614192	E3	Temperature-Aware Dynamic Fusion Network for Few-Shot Segmentation of Infrared Images
+389	11500524	2026	10.1109/TGRS.2026.3688625	FT	Multimodality Image Enhancement for Full-Time AAV Perception via Degradation Decoupling and Collaborative Learning
+438	11505796	2026	10.1109/TPAMI.2026.3689388	E3	ThermalGaussian++: Improving Alignment and Resolution for ThermalGaussian
+445	11172677	2025	10.1109/TGRS.2025.3611503	I	TEFormer: Thermal Infrared Image Enhancement by Preserving Spatial Consistency and Details
+462	11204820	2025	10.1109/JSTARS.2025.3622117	E3	KDAD: Knowledge Distillation-Based Anomaly Detection for Thermal Infrared Hyperspectral Image
+464	11248860	2026	10.1109/LRA.2025.3632718	E3	Guiding Robotic Cloth Grasping in Darkness: Infrared Semantic Segmentation and Grasping Position Selection
+465	11775898	2026	10.1109/TIFS.2026.3750747	E3	SSNet: Spectral Supplementation Network for Multispectral Pedestrian Detection
+470	11447311	2026	10.1109/TGRS.2026.3675795	E3	Small Target Detection in UAV Remote Sensing Images Based on Adaptive Cross-Modal Feature Fusion and Attention Mechanism
+480	8698670	2018	10.1109/VCIP.2018.8698670	E3	Dual-Layer Lossless Coding for Infrared Video
+487	11548681	2026	10.1109/JSTARS.2026.3699762	E3	Thermal-Physics Inspired Cross-Modal Alignment for AAV-Based RGB-T Salient Object Detection
+490	11377924	2025	10.1109/ROBIO66223.2025.11377924	I	Why Not DeepSeek for Any-Scale Thermal Super-Resolution?
+491	10495059	2024	10.1109/TGRS.2024.3386735	E3	Learning Cross-Modality High-Resolution Representation for Thermal Small-Object Detection
+493	11610310	2026	10.1109/DDCLS71227.2026.11610310	E3	Nighttime Vehicle Detection and Depth Estimation Based on Infrared Thermal Cameras
+513	11542964	2026	10.1109/ISPP69262.2026.11542964	E3	Cross-Modal Person Re-Identification Based on Attention Interaction and Multi-Branch Feature Expansion
+520	11623683	2026	10.1109/LRA.2026.3717187	E4	Snowy Scenes: A Multimodal Multitask Dataset Toward Snow-Tonomous Vehicles
+521	11351912	2025	10.1109/EEPS68057.2025.11351912	E3	Crossfusion: Adaptive Multimodal Fusion Method Based on Different Scenarios in Power Systems
+522	10688271	2024	10.1109/ICME57554.2024.10688271	E3	Exploiting Vision-Language Model for Visible-Infrared Person Re-identification via Textual Modality Alignment
+525	8401549	2018	10.1109/IWBF.2018.8401549	E4	[Front cover]
+532	10034641	2022	10.1109/DICTA56598.2022.10034641	E3	Multi-Domain Thermal Object Detection Using Generative Adversarial Networks
+565	11336305	2025	10.1109/ICCES67310.2025.11336305	E3	Machine Intelligence-Driven Hotspot Mitigation in Photovoltaic Systems using ANN-Based Thermal Fault Classification
+591	11338207	2025	10.1109/ICICSP66564.2025.11338207	E3	GAN-Enhanced Visual Transformer Approach for Thermal Sitting Posture Classification
+613	11478787	2026	10.1109/LRA.2026.3682982	E3	EZ-Therm: Effective Zero-Shot Thermal Depth Completion by Adapting Diffusion Priors
+669	11487281	2025	10.1109/CAC67268.2025.11487281	E3	Gamma-Noise Synergistically Optimized Diffusion Model for Enhanced Infrared-Visible Image Fusion
+677	11479652	2026	10.1109/JSEN.2026.3681236	E3	LCMTrack: Low-Rank Gated Adaptation and Cross Modal Attention Fusion for Multiscale Spatiotemporal RGB-T Tracking
+693	11225980	2025	10.1109/MIPR67560.2025.00089	E3	Emissivity-Guided Thermal Image Encoding: A Robust Multitask Learning Approach for Object Detection
+697	11487235	2025	10.1109/CAC67268.2025.11487235	E3	3D Object Detection Based on Infrared Image and Point Cloud Fusion using Improved-PV-RCNN++
+708	11577151	2026	10.1109/ACCESS.2026.3706896	E3	Invariant-Based Channel Attention for Robust Visible-Infrared Fusion Under Sensor Degradation
+710	10713288	2025	10.1109/TNNLS.2024.3454811	E3	Denoiser Learning for Infrared and Visible Image Fusion
+719	11550078	2026	10.1109/ACCESS.2026.3699562	E3	Dense Facial Landmark Detection in Thermal Infrared With Cross-Dataset Generalization Testing and Failure Detection
+735	11457723	2026	10.1109/TMM.2026.3678810	E3	NIINet: Toward Real-World Nighttime Deraining via Infrared Image Guidance
+744	11296877	2026	10.1109/TCSVT.2025.3642770	E3	Self-Rectification Historical Consistency Learning for Coupled Noisy Visible-Infrared Person Re-Identification
+748	10012641	2023	10.1109/JSEN.2023.3234091	E3	Visible-Infrared Dual-Sensor Fusion for Single-Object Tracking
+754	11783295	2026	10.1109/JSEN.2026.3749006	E3	DRFusion: An Infrared and Visible Image Fusion Network Based on Cascaded Dehazing Module
+761	11361173	2026	10.1109/TGRS.2026.3657181	E2	Improving the Accuracy and Spatial Coverage of Remote Sensing Reflectance From VIIRS Under Strong Sunglint
+764	11345331	2026	10.1109/TGRS.2026.3652584	E3	3-D Thermal City Reconstruction via Thermal Mapping With RGB-Mesh Guidance
+766	11495899	2026	10.1109/ETAE69474.2026.11495899	E3	ES-YOLO: An Edge-Guided and Scale-Aware Model for Infrared Substation Equipment Detection
+771	11679057	2026	10.1109/JSEN.2026.3728852	E3	Real-Time Thermal Infrared Object Tracking via Efficient Consistency-Reasoning Correlation Filters
+781	8752366	2020	10.1109/TCSVT.2019.2926164	E3	Salient Features for Moving Object Detection in Adverse Weather Conditions During Night Time
+786	11568563	2026	10.1109/TETCI.2026.3696530	E3	MMA-UNet: A Multi-Modal Asymmetric UNet Architecture for Infrared and Visible Image Fusion
+791	10645696	2025	10.1109/TNNLS.2024.3443455	E3	TFDet: Target-Aware Fusion for RGB-T Pedestrian Detection
+802	11755298	2026	10.1109/ICoIAS71675.2026.11755298	E3	Leafcutter-Inspired Tri-Modal Hazard-State Reconfiguration and Escape-Corridor Planning with Local Fire Suppression
+803	11476634	2026	10.1109/SoutheastCon63549.2026.11476634	E4	AI-Assisted Annotation for Multimodal Maritime Small-Object Detection: IMSEL Dataset and YOLO Baselines
+804	9862962	2022	10.1109/LGRS.2022.3200209	E1	On-Orbit Spatial Quality Evaluation of SDGSAT-1 Thermal Infrared Spectrometer
+805	9607795	2021	10.1109/ICCVW54120.2021.00039	E3	Infrared dataset generation for people detection through superimposition of different camera sensors
+820	11162688	2025	10.1109/LGRS.2025.3609487	E3	Double-Bridge Jump Connection U-Net for Infrared Small-Target Detection
+821	11149881	2025	10.1109/YAC66630.2025.11149881	E3	Fall Detection by Pose Estimation with Thermal Infrared Images for Elderly in Daily Life
+840	8798188	2019	10.1109/ICUAS.2019.8798188	E3	A UAV Resolution and Waveband Aware Path Planning for Onion Irrigation Treatments Inference
+843	9184995	2021	10.1109/TMM.2020.3020695	E3	Latent Representation Learning Model for Multi-Band Images Fusion via Low-Rank and Sparse Embedding
+846	7760464	2016	10.1109/EUSIPCO.2016.7760464	E2	Multivariate classification of fourier transform infrared hyperspectral images of skin cancer cells

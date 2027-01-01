@@ -1,0 +1,51 @@
+================================================================================
+  EXTERNAL TEST: 84 pairs, 23 clusters.  gap to identity, aligned PSNR (dB), mean over 5 architectures
+================================================================================
+  identity aligned PSNR (mean over pairs) 23.06   identity aligned SSIM 0.660
+
+  method              mean   95% CI (cluster bootstrap)      pairs>identity
+  zero-shot A        -0.18   [-0.45, +0.31]              29/84
+  FT-L1 A            +0.16   [+0.03, +0.35]              54/84
+  FT-VGG A           +0.31   [+0.16, +0.46]              68/84
+  zero-shot C        +0.03   [-0.05, +0.15]              45/84
+  FT-L1 C            +0.12   [-0.01, +0.27]              51/84
+  FT-VGG C           +0.31   [+0.16, +0.44]              71/84
+  zero-shot G5       +0.27   [+0.11, +0.48]              62/84
+  FT-L1 G5           +0.20   [+0.06, +0.39]              58/84
+  FT-VGG G5          +0.34   [+0.20, +0.47]              74/84
+  zero-shot F5       -0.22   [-0.32, -0.10]              15/84
+  zero-shot G3       +0.32   [+0.13, +0.47]              70/84
+  zero-shot G2       +0.30   [+0.17, +0.41]              82/84
+  zero-shot R        +0.20   [+0.10, +0.28]              84/84
+  FT-L1 R            +0.05   [-0.11, +0.26]              46/84
+  FT-VGG R           +0.23   [+0.10, +0.32]              68/84
+
+  CONTRASTS (same architectures, cluster-bootstrap 95% CI)
+  zero-shot C - zero-shot A     +0.21   [-0.18, +0.46]   pairs 57/84   clusters 17/23
+  zero-shot G5 - zero-shot A     +0.44   [+0.12, +0.70]   pairs 69/84   clusters 19/23
+  zero-shot G2 - zero-shot G5    +0.03   [-0.17, +0.14]   pairs 48/84   clusters 16/23
+  zero-shot R - zero-shot A     +0.37   [-0.16, +0.71]   pairs 65/84   clusters 19/23
+  zero-shot R - zero-shot C     +0.16   [+0.03, +0.25]   pairs 66/84   clusters 20/23
+  zero-shot R - zero-shot G2    -0.10   [-0.14, -0.06]   pairs 8/84   clusters 4/23
+  FT-L1 R - zero-shot R     -0.15   [-0.35, +0.08]   pairs 36/84   clusters 10/23
+  FT-VGG R - zero-shot R     +0.04   [-0.02, +0.11]   pairs 56/84   clusters 14/23
+  FT-VGG A - zero-shot A     +0.49   [+0.08, +0.79]   pairs 68/84   clusters 20/23
+  FT-L1 A - zero-shot A     +0.34   [-0.02, +0.53]   pairs 65/84   clusters 18/23
+  FT-VGG C - zero-shot C     +0.28   [+0.19, +0.36]   pairs 77/84   clusters 21/23
+  FT-L1 C - FT-L1 A         -0.04   [-0.10, +0.01]   pairs 29/84   clusters 8/23
+  FT-L1 R - FT-L1 A         -0.12   [-0.18, -0.04]   pairs 22/84   clusters 6/23
+  FT-VGG C - FT-VGG A        -0.00   [-0.04, +0.02]   pairs 42/84   clusters 9/23
+  FT-VGG R - FT-VGG A        -0.08   [-0.16, -0.04]   pairs 24/84   clusters 6/23
+  FT-VGG R - FT-VGG C        -0.08   [-0.14, -0.04]   pairs 18/84   clusters 4/23
+
+  SENSITIVITY: pairs with registration response >= median (0.861); 42 pairs
+  zero-shot A        -0.65   [-1.09, -0.20]
+  zero-shot C        -0.07   [-0.24, +0.05]
+  zero-shot R        +0.26   [+0.12, +0.34]
+  FT-VGG A           +0.26   [-0.04, +0.37]
+  FT-VGG R           +0.24   [-0.01, +0.33]
+
+  By cluster size: mean gap of zero-shot R / FT-VGG A for the 16-frame vs the longer references
+  zero-shot A     16-frame refs (55): -0.38   100/300-frame refs (29): +0.22
+  zero-shot R     16-frame refs (55): +0.18   100/300-frame refs (29): +0.23
+  FT-VGG A        16-frame refs (55): +0.22   100/300-frame refs (29): +0.48

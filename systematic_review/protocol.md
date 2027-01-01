@@ -138,7 +138,7 @@ Disagreement resolution (by discussion):
    counted under "other methods".
  - Most Scopus-only includes are Chinese-language journals (Infrared and Laser Engineering, Laser & Optoelectronics Progress, Proc. CSEE ...)
    and SPIE proceedings that OpenAlex did not match with the query terms.
- - TODO: first-author verification of a random 10 % sample of the 538 Scopus decisions (as in Stage 1); full text for the 16 records.
+ - Planned: first-author verification of a random 10 % sample of the 538 Scopus decisions (as in Stage 1) and full text for the 16 records; both done on 2026-11-11 (next items).
  - Verification of the Scopus screening (2026-11-11): blinded random 10 % sample (n = 54, seed 20261111, supp3/scopus_check_BLIND.csv)
    screened by the first author. Agreement 52/54 (96.3 %), Cohen's kappa 0.90 (I/E/FT); include-or-full-text vs exclude 98.1 %, kappa 0.95.
    Both disagreements were first-author FT: k=412 (multi-image thermal SR CNN) -> INCLUDED (abstract sufficient);

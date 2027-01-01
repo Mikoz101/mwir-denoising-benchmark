@@ -83,7 +83,8 @@ def main():
     zs = sorted({Path(f).stem.split("__")[0] for f in glob.glob(str(M / "*__zeroshot.json"))})
     rows = []
     for a_, b_ in [("G5", "A"), ("C", "A"), ("C", "G5"), ("F5", "G5"), ("R", "A")]:
-        d, n = mean_over([f"{a}__{a_}__zeroshot" for a in zs], [f"{a}__{b_}__zeroshot" for a in zs]); rows.append((f"zero-shot: {a_} - {b_} ({n} archs)", d))
+        archs = small if (a_, b_) == ("C", "A") else zs   # C - A over the five ablation architectures, as reported in VI-B (fix 2026-11-20; was all 19 zero-shot archs)
+        d, n = mean_over([f"{a}__{a_}__zeroshot" for a in archs], [f"{a}__{b_}__zeroshot" for a in archs]); rows.append((f"zero-shot: {a_} - {b_} ({n} archs)", d))
     family("Pre-training noise mode without fine-tuning", rows, L, R)
     # 3b. PRE-SPECIFIED main configuration (review M3): one entry per architecture = the paper protocol fixed in v1
     #     (pre-training mode A, L1 fine-tuning on the 5 pairs seq1-4+scd01, trained 2026-04, before the external set existed)

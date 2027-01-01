@@ -1,0 +1,539 @@
+k	scopus_id	dec	rgb_guided	title
+0	105047024090	E3	0	
+1	105054649378	E3	0	
+2	105054455178	E3	0	
+3	105055054316	E3	0	
+4	105053012824	E3	0	
+5	105053508869	E3	0	
+6	105054088651	I	0	Hybrid action space reinforcement learning method for infrared image enhancement
+7	105053572559	E3	0	
+8	105050686912	E3	0	
+9	105052861568	E3	0	
+10	105023438995	E3	0	
+11	105049490573	E3	0	
+12	105050406338	E3	0	
+13	105048450798	E3	0	
+14	105046555270	E3	0	
+15	105047257490	E3	0	
+16	105053594122	E3	0	
+17	105045913483	E3	0	
+18	105043352363	E3	0	
+19	105041892259	I	0	Thermal Imaging Detection of Power Equipment Based on Super-resolution Reconstruction and Improved YOLOv11
+20	105044171586	E3	0	
+21	105036357599	E3	0	
+22	105038357954	E3	0	
+23	105043023256	E3	0	
+24	105046273028	E3	0	
+25	105044183381	E3	0	
+26	105033218734	E3	0	
+27	105044106249	E3	0	
+28	105042369856	E3	0	
+29	105042345966	FT	0	Infrared dynamic blind element detection and replacement algorithm based on multi-scale image enhancement
+30	105041001420	E3	0	
+31	105038735167	E3	0	
+32	105030927588	E3	0	
+33	105033024607	E3	0	
+34	105037051458	E3	0	
+35	105042115737	E3	0	
+36	105036249226	E3	0	
+37	105033657405	E3	0	
+38	105035633901	E3	0	
+39	105031787729	E3	0	
+40	105029671690	E3	0	Facial thermal dysregulation detection: a hybrid approach to image denoising
+41	105037083321	E3	0	
+42	105035143025	E3	0	
+43	105042315269	E3	0	
+44	105037012176	E3	0	
+45	105031887776	E3	0	
+46	105034846536	I	0	Infrared Image Enhancement and Denoising Method Based on Multi-Scale High-Frequency Enhanced Convolutional Autoencoder
+47	105034081865	E3	0	
+48	105027175557	E3	0	
+49	105032346108	I	0	Super-resolution Reconstruction of Thermal Imaging of Power Equipment Based on Dual Information Attention Mechanism
+50	105029599051	E3	0	
+51	105013096043	E3	0	
+52	105015552602	E3	0	
+53	105040132913	E3	0	
+54	105029164547	E3	0	
+55	105029910630	E3	0	
+56	105035912566	E3	0	
+57	105023069290	E3	0	
+58	105028260006	E3	0	
+59	105035070044	E3	0	
+60	105044200036	E3	0	
+61	105023955094	E3	0	
+62	105051537910	I	0	DNE-ACENet: A nighttime low-temperature infrared image enhancement network
+63	105035668749	E3	0	
+64	105027942159	E3	0	
+65	105020592164	I	0	Infrared image nonuniformity correction via dual-stream attention and hybrid domain convolution
+66	105043154662	I	1	PCM2Net: Physics-Constrained Manifold Mamba Network for Optics-Guided Thermal UAV Image Super-Resolution
+67	105054906071	FT	0	Motor Temperature Detection System Based on Multi-Scale Feature Screening and Thermal Image Reconstruction
+68	105050464112	E3	0	
+69	105027933567	E3	0	Cross-Modal Generative Adversarial Networks for IR-Guided Mosaicked Image Restoration
+70	105052825261	E3	0	
+71	105043752292	I	0	Wavelet-Domain CNN for Wave Texture Enhancement in Infrared Sea Surface Images
+72	105037548998	DUP(IEEE new 389)	0	
+73	105049561821	E3	0	
+74	105030888871	E3	0	
+75	105035210872	E3	0	
+76	105046620936	E3	0	
+77	105027337479	E3	0	
+78	105032202969	E3	0	
+79	105019755006	E3	0	Mamba-Based Progressive-Recovery Framework for Multimodal Low Light Image Enhancement
+80	105028587133	E3	0	
+81	105048639671	FT	0	Cross-Spectral Deep Fusion Model for Robust LowLight and Thermal Image Enhancement in Smart Security Systems
+82	105050167111	E3	0	
+83	105022218349	E3	0	
+84	105049711066	E3	0	
+85	105044753895	E3	0	
+86	105047329391	E3	0	
+87	105041729477	E3	0	
+88	105035567023	E3	0	
+89	105044919064	E3	0	
+90	105027571026	I	0	Resolution enhancement via an unfolding network with a deblocking module and DCN for infrared small block-based compressive imaging
+91	105029499658	E3	0	
+92	105048319598	I	0	High-frequency Guided Gated Residual based Cross-Scale Correction Network
+93	105036226619	E3	0	
+94	105022015212	E3	0	
+95	105019738425	E3	0	
+96	105035373853	E3	0	
+97	105027470321	E3	0	
+98	105043509062	E3	0	
+99	105028628475	E3	0	
+100	105038673024	E3	0	
+101	105012457896	E3	0	
+102	105037862500	E3	0	
+103	105029638172	E3	0	
+104	105031249687	E3	0	
+105	105037522030	E3	0	
+106	105029954180	E3	0	
+107	105046089579	E3	0	
+108	105028429479	E3	0	
+109	105052258947	E3	0	
+110	105034832006	E3	0	
+111	105041743300	E3	0	
+112	105051082099	E3	0	
+113	105038055876	E3	0	
+114	105040658000	E3	0	
+115	105040632994	E3	0	
+116	105048332506	E3	0	
+117	105042592421	E3	0	
+118	105027578591	E3	0	
+119	105051657783	E3	0	
+120	105038513113	E3	0	
+121	105045976878	E3	0	
+122	105024813569	E3	0	
+123	105052666175	E3	0	
+124	105038157380	E3	0	
+125	105051759853	E3	0	
+126	105047163065	E3	0	
+127	105054234325	E3	0	
+128	105028017689	E3	0	
+129	105049657790	E3	0	
+130	105026563321	E1	0	ADC noise reduction method for infrared imaging systems
+131	105011344090	E3	0	
+132	105016085751	I	0	Lightweight infrared image super-resolution reconstruction network with contrast-driven self-modulation aggregation
+133	105024909069	I	0	Perception-Driven Thermal Image Enhancement Based on Global-Local Features
+134	105015975999	E3	0	
+135	105019207342	E3	0	
+136	105015073162	E3	0	
+137	105010912666	E3	0	
+138	105023507420	E3	0	
+139	105025783842	E3	0	
+140	105028636196	E3	0	
+141	105015604215	E3	0	
+142	105017680495	E3	0	
+143	105023315226	E3	0	
+144	105031670525	DUP(existing 4441)	0	Infrared image super-resolution reconstruction based on visible image guidance and recursive fusion
+145	105025445032	E3	0	
+146	105016458976	E3	0	
+147	105009625905	E3	0	
+148	105021471655	E3	0	
+149	105023088526	E3	0	
+150	105024887868	E3	0	
+151	105025975846	E3	0	
+152	105018225236	E3	0	
+153	105019962689	E3	0	
+154	105007901203	E3	0	
+155	105014316061	E3	0	
+156	105015141919	E3	0	
+157	105008349814	E3	0	
+158	105003579186	E3	0	
+159	105027989509	E3	0	
+160	105010224233	FT	0	Super Resolution Reconstruction of Mars Thermal Infrared Remote Sensing Images Integrating Multi-Source Data
+161	105011717472	E3	0	
+162	85209893765	I	0	Joint Super-Resolution and Nonuniformity Correction Model for Infrared Light Field Images Based on Frequency Correlation Learning
+163	105003157393	E3	0	
+164	105028001810	E3	0	
+165	105007412519	E3	0	
+166	105005746931	I	0	Lightweight infrared image super-resolution reconstruction based on gradient guidance
+167	105019788100	E3	0	
+168	85217426441	E3	0	
+169	85218144897	E3	0	
+170	105003755263	E3	0	
+171	105002282078	E3	0	
+172	105002736133	E3	0	
+173	105014423847	E3	0	
+174	105014463086	E3	0	
+175	105000651577	E3	0	
+176	105002801871	I	0	Real-time super-resolution for infrared dynamic object video based on airborne platform
+177	105001229814	E3	0	Study on the Distribution Patterns of Temperature Fields and Thermal Image Feature Enhancement in Tunnel Lining Cracks and Leakage
+178	105007755344	E3	0	
+179	105001073937	E3	0	
+180	85212556697	E3	0	
+181	105014325965	I	0	Infrared image enhancement algorithm based on multi-scale feature extraction and fusion
+182	105014321828	E3	0	
+183	85219032564	E3	0	
+184	85210125002	E3	0	
+185	85211016483	E3	0	
+186	85215845531	E3	0	
+187	85215538998	I	0	Super-resolution reconstruction method for infrared images of power equipment considering local texture features and global temperature distribution
+188	105013146187	I	0	DPGAN: Detail-Fidelity and Perception-Optimized Generative Adversarial Network for Infrared Image Super-Resolution
+189	105001802647	I	0	Thermal Image Super-Resolution Using Real-ESRGAN for Human Detection
+190	105041169816	DUP(IEEE new 56)	0	
+191	105009346951	E3	0	
+192	105031764319	E3	0	
+193	105017061748	DUP(IEEE new 445)	0	
+194	85198902030	E3	0	
+195	105002679477	E3	0	
+196	105023489498	E3	0	
+197	105023985832	E3	0	
+198	105021492275	E3	0	
+199	105020971447	I	0	AnyTSR++: Prompt-Oriented Any-Scale Thermal Super-Resolution for Unmanned Aerial Vehicle
+200	105009542767	FT	0	A super-resolution method for ZY-1 02E thermal infrared bidirectional sub-pixel shifted sampling mode
+201	105001848766	E3	0	
+202	105026243465	E3	0	
+203	105018796526	E3	0	
+204	85216086329	E3	0	
+205	105018914561	E3	0	Improving Object Detection in Thermal Images Captured During Adverse Weather Conditions Using Enhancement Techniques
+206	105033627809	E3	0	
+207	105026618407	E3	0	
+208	105034377862	E3	0	
+209	105022899518	E3	0	
+210	105011978023	E3	0	
+211	85217004448	E3	0	
+212	105019960939	FT	0	Combined Use of Butterworth and Gaussian Functions in Cooled Infrared System
+213	105001074299	E3	0	
+214	86000361707	E3	0	
+215	105041346267	E3	0	
+216	85207782161	E3	0	
+217	105033875344	E3	0	
+218	105016093139	E3	0	
+219	105009269189	E3	0	
+220	85211979531	E3	0	
+221	105033145861	E3	0	
+222	105003635431	E3	0	
+223	105035836469	E3	0	
+224	105041008389	E3	0	
+225	105015152001	E3	0	
+226	105041109858	E3	0	
+227	105009869909	E3	0	
+228	86000207796	E3	0	
+229	105032443727	E3	0	
+230	105040724860	E3	0	
+231	105036689351	E3	0	
+232	105035189045	E3	0	
+233	105010622797	E3	0	
+234	105035384287	E3	0	
+235	105037941127	E3	0	
+236	105025279425	E3	0	
+237	105007419136	E3	0	
+238	105010213275	E3	0	
+239	105002440707	E3	0	
+240	105000191940	E3	0	
+241	105019747623	E3	0	
+242	105010234249	E3	0	
+243	105012173232	E3	0	
+244	105010300430	E3	0	
+245	105001257675	E3	0	
+246	105000354420	E3	0	
+247	105031398840	E3	0	
+248	105001544778	E3	0	
+249	85207822580	E3	0	
+250	105020373887	E3	0	
+251	105009535615	E3	0	
+252	105033221494	E3	0	
+253	105002432352	E3	0	
+254	85217382188	E3	0	
+255	85208240281	E3	0	
+256	85212866064	E3	0	
+257	85208248443	E3	0	
+258	85209649119	E3	0	
+259	85208748102	E3	0	
+260	85213213617	E3	0	
+261	85211778574	E3	0	
+262	85211801753	E3	0	
+263	85212878025	E3	0	
+264	85212198644	E1	0	Infrared Non-uniformity Correction Method Based on Scene-adaptive Directional Guided Filtering
+265	85212821948	E3	0	
+266	85208392429	E3	0	
+267	105029352793	I	0	Infrared Image Denoising Based on A Generative Adversarial Network Improved by Subspace Projection
+268	85207743717	E3	0	
+269	85211055292	E3	0	
+270	85204167654	E3	0	
+271	105020041308	E3	0	
+272	85201271609	I	0	IRLF-SRNet: A super-resolution network based on local-global feature enhance-refine for camera-array based infrared light field images
+273	85205785458	E3	0	
+274	85203876794	E3	0	
+275	85201498092	I	1	LVTSR: learning visible image texture network for infrared polarization super-resolution imaging
+276	85204399124	E3	0	
+277	85203280280	E3	0	
+278	85203296983	E3	0	
+279	105035519299	E3	0	
+280	85194855729	FT	0	Fieldscale: Locality-Aware Field-Based Adaptive Rescaling for Thermal Infrared Image
+281	85181884874	E3	0	
+282	85196975559	I	0	A Denoising Method for Complex Background Noise of Infrared Imaging Guidance System Based on Deep Learning and Dual-domain Fusion
+283	105015955794	E3	0	
+284	85186942771	E3	0	
+285	85192333778	E3	0	
+286	85192721955	I	0	Deep learning-based infrared imaging degradation model identification and super-resolution reconstruction
+287	85196191068	FT	0	Shutter-less Non-uniformity Correction Methods in Uncooled Infrared Imagery
+288	85191577710	I	0	Gradient-aware channel attention network for infrared small target image denoising before detection
+289	85193511174	E3	0	
+290	85204007615	DUP(existing 2522)	0	Lightweight Infrared Image Enhancement Network Based on Adversarial Generation
+291	85187513410	E3	0	
+292	85191097367	E3	0	
+293	85188807708	E3	0	
+294	85186751468	E3	0	
+295	85185830358	DUP(existing 237)	0	Super-resolution reconstruction of thermal imaging of power equipment based on improved edge-attentive generative adversarial networks
+296	85187509820	survey	0	
+297	85187504251	I	0	Infrared image super-resolution based on spatially variant blur kernel calibration
+298	85186141897	E3	0	
+299	85182566140	E3	0	
+300	85189164446	I	0	Image Stripe Noise Removal Method Using Haar Wavelet-Based MPRNet Architecture
+301	85191353458	I	1	A Generative Model for Guided Thermal Image Super-Resolution
+302	85196208565	E3	0	
+303	85205290516	I	0	IRSTDID-800: A Benchmark Analysis of Infrared Small Target Detection-Oriented Image Destriping
+304	85206188413	E3	0	
+305	85200696624	E3	0	
+306	85194841676	E3	0	
+307	85205826122	E3	0	
+308	85182353878	E3	0	
+309	85183011476	E3	0	
+310	85204789072	E3	0	
+311	85199507782	E3	0	
+312	105024341198	E3	0	
+313	85175968806	E3	0	
+314	85185546028	E3	0	
+315	105033358097	E3	0	
+316	85216653602	E3	0	
+317	85208418117	E3	0	
+318	85194846685	E3	0	
+319	85200804600	E3	0	
+320	85181868956	FT	0	CMID: Crossmodal Image Denoising via Pixel-Wise Deep Reinforcement Learning
+321	85199576332	E3	0	
+322	85216766989	E3	0	
+323	105000542244	E3	0	
+324	85184798181	E3	0	
+325	85211612314	E3	0	
+326	85190171523	E3	0	
+327	105033529485	E3	0	
+328	85199091819	E3	0	
+329	85218184243	E3	0	
+330	85195196472	E3	0	
+331	105007159953	E3	0	
+332	85211204845	E3	0	
+333	85184800078	E3	0	
+334	85176789602	E3	0	
+335	85179129428	E3	0	
+336	85182719118	E3	0	
+337	85150929688	E3	0	
+338	85174847979	E3	0	
+339	85178479056	E3	0	
+340	85177591538	E3	0	
+341	85181983483	E3	0	
+342	105029429902	DUP(existing 3030)	0	Infrared Image Enhancement Algorithm Based on Improved Generative Adversarial Network
+343	85170429539	E3	0	
+344	85164022428	E3	0	
+345	85172901262	E3	0	
+346	85189822347	I	0	Study on quality enhancement for infrared night vision based on attention U-Net network
+347	85171181513	E3	0	
+348	85171457807	E3	0	
+349	85162087380	E3	0	
+350	85166232509	E3	0	
+351	85159840216	E3	0	
+352	85159710329	E3	0	
+353	85164113805	E3	0	
+354	85171548087	E3	0	
+355	85136213483	I	0	Air infrared small target local dehazing based on multiple-factor fusion cascade network
+356	85162899258	FT	0	Infrared small target detection based on the combination of single image super-resolution reconstruction and YOLOX
+357	85142330181	E3	0	
+358	105002251983	E3	0	
+359	85149367517	E3	0	
+360	85147114029	E3	0	
+361	85178125714	E3	0	
+362	85168637513	E3	0	
+363	85190159385	I	1	Object Detection in Very Low-Resolution Thermal Images through a Guided-Based Super-Resolution Approach
+364	85171773394	I	0	Efficient infrared super-resolution
+365	85146942414	E3	0	
+366	85180748855	E3	0	
+367	85172929330	E3	0	
+368	85166344360	I	1	RGB-Guided Resolution Enhancement of IR Images
+369	85167655277	E3	0	
+370	85179762328	E3	0	
+371	85171476079	E3	0	
+372	85139879061	E3	0	
+373	85148582691	E3	0	
+374	85171193273	E3	0	
+375	85176442802	E3	0	
+376	85168745262	E3	0	
+377	85184848173	E3	0	
+378	85178510588	E3	0	
+379	85168296750	E3	0	
+380	85160395304	E3	0	
+381	85181982026	E3	0	
+382	85146122879	E3	0	
+383	85170821508	E3	0	
+384	85171988843	E3	0	
+385	85159762096	E3	0	
+386	85169785270	E3	0	
+387	85177556829	E3	0	
+388	85186118196	E3	0	
+389	85207212314	E3	0	
+390	85144838348	E3	0	
+391	85143984160	I	0	Multi-drop attention residual infrared image denoising network based on guided filtering
+392	85133620453	E3	0	
+393	85137690948	E3	0	
+394	85140622125	I	0	Infrared images destriping method based on wavelet dilated residual U-Net
+395	85129204945	E3	0	Multimodal super-resolution reconstruction of infrared and visible images via deep learning
+396	85146977703	E3	0	
+397	85135326952	E1	0	Super-Resolution Image Reconstruction of Distributed Infrared Array Camera
+398	85138206988	I	0	Parallel multifeature extracting network for infrared image enhancement
+399	85136342143	E3	0	
+400	85177224650	E3	0	
+401	85130835309	I	0	Super-resolution Reconstruction of Electric Equipment's Thermal Imaging Based on Generative Adversarial Network With Edge-attention
+402	85123741311	E3	0	
+403	85117401789	E3	0	
+404	85126683820	E3	0	
+405	85189043498	E3	0	
+406	85126118922	E3	0	
+407	85174648071	DUP(IEEE new 4)	0	INFRARED NON-UNIFORMITY CORRECTION MODEL VIA DEEP CONVOLUTIONAL NEURAL NETWORK
+408	85146632902	I	0	An Improved Super-Resolution Algorithm for Infrared Images Based on Deep Learning
+409	85152235486	E3	0	
+410	85120847886	I	1	Toward Unaligned Guided Thermal Super-Resolution
+411	85144550946	E3	0	
+412	85182921042	I	0	Multi-Image Super-Resolution for Thermal Images
+413	85146723454	E3	0	
+414	85143596978	E3	0	
+415	85146490419	E3	0	
+416	85130186387	E3	0	
+417	85120699333	E1	0	Efficient infrared imaging-blur kernel estimation with multi-scale feature learning for online learning video source
+418	85139506651	E3	0	
+419	85139844380	E3	0	
+420	85122561253	FT	0	Fast Motion-Deblurring of IR Images
+421	85137557367	E3	0	
+422	85149771546	E3	0	
+423	85132713317	I	0	Local Motion and Contrast Priors Driven Deep Network for Infrared Small Target Superresolution
+424	85105847453	E3	0	
+425	85127461493	E3	0	
+426	85081280824	E3	0	
+427	85122893660	E3	0	
+428	85121793135	E3	0	
+429	85118996844	FT	0	Defect Enhancement and Image Noise Reduction Analysis Using Partial Least Square-Generative Adversarial Networks (PLS-GANs) in Thermographic Nondestructive Evaluation
+430	85121643831	E3	0	
+431	85120891276	E3	0	
+432	85118717106	I	0	Super-Resolution Identification Method of Electrical Equipment Fault Based on Multi-Scale Cooperation Model
+433	85123432432	E3	0	
+434	85120688598	E3	0	
+435	85113709466	E3	0	
+436	85115759068	I	0	An Improved SRGAN Infrared Image Super-Resolution Reconstruction Algorithm
+437	85108973391	E2	0	Infrared star image denoising using regions with deep reinforcement learning
+438	85116300876	I	0	Edge detection cascaded with simplified WDSR of IR super resolution
+439	85116422575	E3	0	
+440	105020776965	I	0	Infrared image enhancement using dense residual network with multi-scale coupling
+441	85109202084	E3	0	
+442	85118894234	E3	0	
+443	85104467432	E3	0	
+444	85100496566	E3	0	
+445	85099786668	E3	0	
+446	85112061583	I	0	Generative Adversarial Network-Based Edge-Preserving Superresolution Reconstruction of Infrared Images
+447	85103348833	E1	0	Non-uniformity correction algorithm based on improved neural network
+448	85097879212	E3	0	
+449	85122372040	I	0	Super-resolution of wide-field infrared and low light level images using convolutional networks
+450	85099723352	E3	0	
+451	85126210469	E3	0	
+452	85139308451	E1	0	Enhancement Technique of Infrared Images
+453	85099282984	I	0	Super-Resolution Based on Residual Learning and Optimized Phase Stretch Transform
+454	85121576832	E3	0	
+455	85108831740	E3	0	
+456	85127425909	E3	0	
+457	85126980638	E3	0	
+458	85108712858	E3	0	
+459	85099276701	E3	0	
+460	85100114794	E3	0	
+461	85116388662	E3	0	
+462	85097332033	E3	0	
+463	85092441080	E3	0	
+464	85090428314	E3	0	
+465	85089177285	E3	0	
+466	85088598841	I	0	Motion Defocus Infrared Image Restoration Based on Multi Scale Generative Adversarial Network
+467	85085352355	E3	0	
+468	85084478789	E3	0	
+469	85065238074	FT	0	Super-resolution Reconstruction Using Multiconnection Deep Residual Network Combined an Improved Loss Function for Single-frame Image
+470	85053372281	E3	0	
+471	85083007049	E3	0	
+472	85095589579	E3	0	
+473	85083880402	FT	0	Infrared Image Nonuniformity Correction Method Adapted to Adjustment of Integration Time
+474	85083575797	I	0	Thermal image super-resolution: A novel architecture and dataset
+475	85093649074	E3	0	
+476	85085732200	FT	0	The combined denoising of images on the optical and thermal range onboard the UAV
+477	85120946020	E3	0	
+478	85106539978	E3	0	
+479	85083314675	E3	0	
+480	85079352427	I	0	Research on infrared super-resolution based on criterion of subjectivity and objectivity joint evaluation
+481	85069919124	E3	0	
+482	85080886227	E3	0	
+483	85066282792	E3	0	
+484	85069265976	E3	0	
+485	85068240662	I	0	Infrared Aerothermal Nonuniform Correction via Deep Multiscale Residual Network
+486	85067810368	E3	0	
+487	85068565787	E3	0	
+488	85056989417	E3	0	
+489	85059460559	I	0	Infrared super-resolution imaging using multi-scale saliency and deep wavelet residuals
+490	85064404219	I	0	Cascade residual learning method for infrared image nonuniformity correction
+491	85056997765	E3	0	
+492	85073633253	I	0	Learning Spatiotemporal Features for Single Image Stripe Noise Removal
+493	85058195640	E1	0	Spatiotemporal Adaptive Nonuniformity Correction Based on BTV Regularization
+494	85072335716	E3	0	
+495	85069632524	E3	0	
+496	85070791818	E3	0	
+497	85059073252	E3	0	
+498	85057609054	E3	0	
+499	85055852872	E3	0	
+500	85053920498	E3	0	
+501	85046747714	E3	0	
+502	85057826748	I	0	Single frame infrared image super-resolution algorithm based on generative adversarial nets
+503	85011271339	E3	0	
+504	85014471432	E3	0	
+505	85000956460	E3	0	
+506	85006247388	E3	0	
+507	85002198154	E3	0	
+508	84994012260	E3	0	
+509	84989951794	E3	0	
+510	84978044466	E3	0	
+511	84945395397	E3	0	
+512	84964690615	E3	0	
+513	84949894875	E1	0	Fast multisensor infrared image super-resolution scheme with multiple regression models
+514	84969509136	E1	0	Single infrared stripe nonuniformity correction algorithm based on adaptive diffusion models
+515	84962092173	E3	0	
+516	84957014807	E3	0	
+517	84950235578	E1	0	Noise suppression and details enhancement for infrared image via novel prior
+518	85034081638	I	0	Deep context injection for super-resolution
+519	84949921016	E1	0	Multiscale and Multitopic Sparse Representation for Multisensor Infrared Image Superresolution
+520	84984697731	E3	0	
+521	84966430673	E3	0	
+522	85019975043	E3	0	
+523	85035317920	E3	0	
+524	85029587835	E3	0	
+525	85021736901	E3	0	Infrared variation reduction by simultaneous background suppression and target contrast enhancement for deep convolutional neural network-based automatic target recognition
+526	85017497433	E3	0	
+527	85012049706	E3	0	
+528	85032271310	E3	0	
+529	85021961796	E3	0	
+530	85021981441	E3	0	
+531	85038955365	E3	0	
+532	85065413238	E3	0	
+533	85049128647	E3	0	
+534	85063789425	E3	0	
+535	85058222192	E3	0	
+536	85056517539	E3	0	
+537	85052630447	E3	0	

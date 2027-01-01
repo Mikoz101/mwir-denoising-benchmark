@@ -1,0 +1,56 @@
+
+##### pipeline median3
+  esrgan_rrdbnet__P__paperGAN        +0.294  (72/84 > input)
+  esrgan_rrdbnet__A__aligned         +0.216  (64/84 > input)
+  esrgan_rrdbnet__C__aligned         +0.298  (72/84 > input)
+  rrdbnet__A__paperL1                +0.192  (56/84 > input)
+  rrdbnet__A__paperVGG               +0.359  (68/84 > input)
+  rrdbnet__C__paperL1                +0.323  (68/84 > input)
+  rrdbnet__C__paperVGG               +0.409  (80/84 > input)
+  esrgan_rrdbnet_small__P__paperGAN  +0.037  (44/84 > input)
+  esrgan_rrdbnet_small__A__aligned   -0.012  (43/84 > input)
+  esrgan_rrdbnet_small__C__aligned   -0.005  (49/84 > input)
+  rrdbnet_small__A__paperL1          +0.210  (65/84 > input)
+  rrdbnet_small__A__paperVGG         +0.381  (77/84 > input)
+  rrdbnet_small__C__paperL1          +0.331  (78/84 > input)
+  rrdbnet_small__C__paperVGG         +0.408  (80/84 > input)
+
+== [median3] ESRGAN aligned vs paper ESRGAN and vs no-discriminator twin [post hoc]  (n pairs 84, 23 clusters; p = cluster sign-flip, Holm within family; 95% CI = inverted sign-flip test, unadjusted)
+  rrdbnet: aligned C - paper ESRGAN (C)            +0.004 [-0.076,+0.131]  p 0.9423  p_holm 1.0000     34/84 pairs >0
+  rrdbnet A: ESRGAN aligned - paperL1 (same generator) +0.024 [-0.394,+0.197]  p 0.7166  p_holm 1.0000     46/84 pairs >0
+  rrdbnet A: ESRGAN aligned - paperVGG (same generator) -0.143 [-0.235,-0.051]  p 0.0205  p_holm 0.1233     21/84 pairs >0
+  rrdbnet C: ESRGAN aligned - paperL1 (same generator) -0.025 [-0.374,+0.126]  p 0.6371  p_holm 1.0000     44/84 pairs >0
+  rrdbnet C: ESRGAN aligned - paperVGG (same generator) -0.111 [-0.188,-0.037]  p 0.0097  p_holm 0.0682     19/84 pairs >0
+  rrdbnet_small: aligned C - paper ESRGAN (C)      -0.042 [-0.210,+0.089]  p 0.9244  p_holm 1.0000     42/84 pairs >0
+  rrdbnet_small A: ESRGAN aligned - paperL1 (same generator) -0.222 [-0.354,-0.106]  p 0.0000  p_holm 0.0005  *  17/84 pairs >0
+  rrdbnet_small A: ESRGAN aligned - paperVGG (same generator) -0.393 [-0.560,-0.145]  p 0.0005  p_holm 0.0044  *  11/84 pairs >0
+  rrdbnet_small C: ESRGAN aligned - paperL1 (same generator) -0.336 [-0.494,-0.015]  p 0.0363  p_holm 0.1815     15/84 pairs >0
+  rrdbnet_small C: ESRGAN aligned - paperVGG (same generator) -0.413 [-0.592,-0.220]  p 0.0000  p_holm 0.0005  *  9/84 pairs >0
+
+##### pipeline BPR5
+  esrgan_rrdbnet__P__paperGAN        +1.809  (73/84 > input)
+  esrgan_rrdbnet__A__aligned         +1.972  (73/84 > input)
+  esrgan_rrdbnet__C__aligned         +2.016  (74/84 > input)
+  rrdbnet__A__paperL1                +2.242  (75/84 > input)
+  rrdbnet__A__paperVGG               +2.400  (79/84 > input)
+  rrdbnet__C__paperL1                +2.218  (77/84 > input)
+  rrdbnet__C__paperVGG               +2.231  (80/84 > input)
+  esrgan_rrdbnet_small__P__paperGAN  +1.988  (73/84 > input)
+  esrgan_rrdbnet_small__A__aligned   +2.193  (72/84 > input)
+  esrgan_rrdbnet_small__C__aligned   +2.011  (72/84 > input)
+  rrdbnet_small__A__paperL1          +2.262  (76/84 > input)
+  rrdbnet_small__A__paperVGG         +2.176  (79/84 > input)
+  rrdbnet_small__C__paperL1          +2.049  (75/84 > input)
+  rrdbnet_small__C__paperVGG         +2.178  (79/84 > input)
+
+== [BPR5] ESRGAN aligned vs paper ESRGAN and vs no-discriminator twin [post hoc]  (n pairs 84, 23 clusters; p = cluster sign-flip, Holm within family; 95% CI = inverted sign-flip test, unadjusted)
+  rrdbnet: aligned C - paper ESRGAN (C)            +0.207 [+0.019,+0.506]  p 0.0167  p_holm 0.1503     51/84 pairs >0
+  rrdbnet A: ESRGAN aligned - paperL1 (same generator) -0.270 [-0.850,-0.034]  p 0.0470  p_holm 0.3408     30/84 pairs >0
+  rrdbnet A: ESRGAN aligned - paperVGG (same generator) -0.428 [-0.733,-0.150]  p 0.0074  p_holm 0.0740     14/84 pairs >0
+  rrdbnet C: ESRGAN aligned - paperL1 (same generator) -0.202 [-0.594,-0.003]  p 0.0557  p_holm 0.3408     30/84 pairs >0
+  rrdbnet C: ESRGAN aligned - paperVGG (same generator) -0.215 [-0.466,-0.008]  p 0.0426  p_holm 0.3408     25/84 pairs >0
+  rrdbnet_small: aligned C - paper ESRGAN (C)      +0.022 [-0.075,+0.204]  p 0.6708  p_holm 1.0000     48/84 pairs >0
+  rrdbnet_small A: ESRGAN aligned - paperL1 (same generator) -0.069 [-0.427,+0.225]  p 0.5879  p_holm 1.0000     35/84 pairs >0
+  rrdbnet_small A: ESRGAN aligned - paperVGG (same generator) +0.017 [-0.185,+0.355]  p 0.8417  p_holm 1.0000     41/84 pairs >0
+  rrdbnet_small C: ESRGAN aligned - paperL1 (same generator) -0.039 [-0.748,+0.383]  p 0.9107  p_holm 1.0000     32/84 pairs >0
+  rrdbnet_small C: ESRGAN aligned - paperVGG (same generator) -0.167 [-0.339,+0.061]  p 0.1722  p_holm 0.8610     25/84 pairs >0

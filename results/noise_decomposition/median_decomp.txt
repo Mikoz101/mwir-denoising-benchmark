@@ -1,0 +1,17 @@
+NOISE DECOMPOSITION OF THE NETWORK INPUT (3x3 median on 180K frames AND on the reference), std in % of range
+
+(A) injection: recovered vs TARGET (= fixed-only stack through the same median), median over pairs
+  temporal-only (negative control)   recovered temporal 1.03, row 0.03, col 0.02, pixel_hf 0.40, smooth 0.12
+  temporal-only (negative control)   target    temporal 0.00, row 0.00, col 0.00, pixel_hf 0.00, smooth 0.00
+  measured-like                      recovered temporal 1.05, row 0.27, col 0.26, pixel_hf 0.56, smooth 0.25
+  measured-like                      target    temporal 0.00, row 0.27, col 0.26, pixel_hf 0.65, smooth 0.24
+  modeC-like                         recovered temporal 1.21, row 1.68, col 1.65, pixel_hf 1.07, smooth 1.13
+  modeC-like                         target    temporal 0.00, row 1.68, col 1.66, pixel_hf 1.30, smooth 1.14
+
+(B) real data, clean5 (n=5), median over pairs
+  median_both  temporal 1.66, row 0.14, col 0.10, pixel_hf 0.67, smooth 2.07
+  no_median    temporal 1.71, row 0.15, col 0.12, pixel_hf 1.41, smooth 2.19
+
+(B) real data, external (n=84), median over pairs
+  median_both  temporal 2.13, row 0.42, col 0.40, pixel_hf 2.91, smooth 4.19
+  no_median    temporal 3.81, row 0.52, col 0.55, pixel_hf 7.52, smooth 5.52

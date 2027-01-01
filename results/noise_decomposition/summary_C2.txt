@@ -1,0 +1,1 @@
+C2 DiffBIR uncertainty (12 pairs): rho_std_err +0.442  rho_grad_err +0.347  rho_std_grad +0.516  partial_std_err_given_grad +0.321  blk_rho_std_err +0.733  blk_rho_grad_err +0.725  blk_partial +0.346

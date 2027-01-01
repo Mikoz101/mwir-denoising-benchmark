@@ -1,0 +1,162 @@
+C8 Gaussian-blur baseline: sigma tuned on clean5 = 0.5; on 84 pairs: gap +0.254 [+0.188, +0.311], improved 82/84
+C8 per sigma on 84 pairs: s0.4 +0.119  s0.5 +0.254  s0.6 +0.312  s0.7 +0.310  s0.8 +0.272  s0.9 +0.210  s1.0 +0.131  s1.2 -0.063
+C4 clean6_incl_ikea seq1           edge150 1.663 edge180 1.619 ratio 1.03  hf150 0.0129 hf180 0.0111  resp 1.02
+C4 clean6_incl_ikea seq2           edge150 1.692 edge180 1.616 ratio 1.05  hf150 0.0136 hf180 0.0128  resp 0.97
+C4 clean6_incl_ikea seq3           edge150 1.433 edge180 1.375 ratio 1.04  hf150 0.0249 hf180 0.0233  resp 0.74
+C4 clean6_incl_ikea seq4           edge150 1.329 edge180 1.313 ratio 1.01  hf150 0.0179 hf180 0.0174  resp 1.03
+C4 clean6_incl_ikea scd01          edge150 1.413 edge180 1.304 ratio 1.08  hf150 0.0235 hf180 0.0226  resp 1.01
+C4 clean6_incl_ikea ikea           edge150 0.892 edge180 0.820 ratio 1.09  hf150 0.0066 hf180 0.0063  resp 1.02
+C4 external         bicycle        edge150 2.632 edge180 2.548 ratio 1.03  hf150 0.0164 hf180 0.0193  resp 0.71
+C4 external         car_22         edge150 3.001 edge180 2.633 ratio 1.14  hf150 0.0925 hf180 0.0706  resp 0.85
+C4 external         carton         edge150 2.198 edge180 2.172 ratio 1.01  hf150 0.0267 hf180 0.0251  resp 0.86
+C4 external         chair          edge150 2.783 edge180 2.625 ratio 1.06  hf150 0.0161 hf180 0.0090  resp 0.92
+C4 external         coldvent       edge150 2.485 edge180 2.025 ratio 1.23  hf150 0.0425 hf180 0.0334  resp 0.35
+C4 external         court_10       edge150 3.248 edge180 2.436 ratio 1.33  hf150 0.1201 hf180 0.0650  resp 0.86
+C4 external         flower1        edge150 2.040 edge180 1.910 ratio 1.07  hf150 0.0271 hf180 0.0262  resp 0.88
+C4 external         flower2        edge150 2.441 edge180 2.176 ratio 1.12  hf150 0.0353 hf180 0.0311  resp 0.93
+C4 external         fruits         edge150 1.916 edge180 1.689 ratio 1.13  hf150 0.2744 hf180 0.2918  resp 0.62
+C4 external         house_1        edge150 2.796 edge180 2.136 ratio 1.31  hf150 0.0820 hf180 0.0455  resp 0.82
+C4 external         house_11       edge150 2.690 edge180 2.095 ratio 1.28  hf150 0.0630 hf180 0.0430  resp 0.90
+C4 external         house_12       edge150 3.047 edge180 2.314 ratio 1.32  hf150 0.1062 hf180 0.0749  resp 0.82
+C4 external         house_13       edge150 2.127 edge180 1.592 ratio 1.34  hf150 0.0390 hf180 0.0345  resp 0.94
+C4 external         house_14       edge150 2.694 edge180 2.147 ratio 1.25  hf150 0.0416 hf180 0.0335  resp 0.99
+C4 external         house_15       edge150 2.213 edge180 1.729 ratio 1.28  hf150 0.0454 hf180 0.0346  resp 0.97
+C4 external         house_16       edge150 2.819 edge180 2.197 ratio 1.28  hf150 0.0553 hf180 0.0404  resp 1.01
+C4 external         house_17       edge150 2.852 edge180 2.465 ratio 1.16  hf150 0.0611 hf180 0.0414  resp 0.72
+C4 external         house_18       edge150 2.460 edge180 1.963 ratio 1.25  hf150 0.0443 hf180 0.0394  resp 0.91
+C4 external         house_19       edge150 3.008 edge180 2.286 ratio 1.32  hf150 0.0600 hf180 0.0459  resp 0.93
+C4 external         house_2        edge150 2.989 edge180 2.405 ratio 1.24  hf150 0.0551 hf180 0.0371  resp 0.44
+C4 external         house_20       edge150 2.996 edge180 2.508 ratio 1.19  hf150 0.0620 hf180 0.0671  resp 0.83
+C4 external         house_23       edge150 2.618 edge180 2.048 ratio 1.28  hf150 0.0747 hf180 0.0415  resp 0.93
+C4 external         house_24       edge150 1.502 edge180 1.189 ratio 1.26  hf150 0.1395 hf180 0.1500  resp 0.68
+C4 external         house_3        edge150 2.366 edge180 1.838 ratio 1.29  hf150 0.0409 hf180 0.0329  resp 0.92
+C4 external         house_4        edge150 3.732 edge180 3.569 ratio 1.05  hf150 0.0912 hf180 0.0554  resp 0.96
+C4 external         house_5        edge150 1.761 edge180 1.363 ratio 1.29  hf150 0.0525 hf180 0.0492  resp 0.88
+C4 external         house_6        edge150 2.019 edge180 1.628 ratio 1.24  hf150 0.0386 hf180 0.0360  resp 0.96
+C4 external         house_7        edge150 2.494 edge180 2.028 ratio 1.23  hf150 0.0682 hf180 0.0359  resp 0.83
+C4 external         house_8        edge150 2.527 edge180 2.068 ratio 1.22  hf150 0.0737 hf180 0.0456  resp 0.92
+C4 external         kitchen        edge150 0.935 edge180 0.926 ratio 1.01  hf150 0.1041 hf180 0.1183  resp 0.42
+C4 external         kitchen_2      edge150 0.721 edge180 0.844 ratio 0.85  hf150 0.0832 hf180 0.1073  resp 0.43
+C4 external         korkinet       edge150 2.477 edge180 2.355 ratio 1.05  hf150 0.0232 hf180 0.0191  resp 0.76
+C4 external         ledder         edge150 1.767 edge180 1.632 ratio 1.08  hf150 0.0259 hf180 0.0264  resp 0.84
+C4 external         outside_1      edge150 2.714 edge180 2.213 ratio 1.23  hf150 0.0510 hf180 0.0422  resp 0.88
+C4 external         outside_10     edge150 3.227 edge180 3.249 ratio 0.99  hf150 0.0541 hf180 0.0381  resp 1.00
+C4 external         outside_11     edge150 3.412 edge180 2.879 ratio 1.19  hf150 0.0853 hf180 0.0531  resp 0.69
+C4 external         outside_12     edge150 2.996 edge180 2.563 ratio 1.17  hf150 0.0592 hf180 0.0471  resp 0.98
+C4 external         outside_13     edge150 3.338 edge180 2.790 ratio 1.20  hf150 0.0772 hf180 0.0517  resp 0.74
+C4 external         outside_14     edge150 3.015 edge180 2.668 ratio 1.13  hf150 0.0650 hf180 0.0483  resp 0.83
+C4 external         outside_15     edge150 3.011 edge180 2.764 ratio 1.09  hf150 0.0572 hf180 0.0435  resp 0.60
+C4 external         outside_16     edge150 3.258 edge180 2.859 ratio 1.14  hf150 0.0794 hf180 0.0489  resp 0.68
+C4 external         outside_17     edge150 2.221 edge180 1.410 ratio 1.58  hf150 0.0624 hf180 0.0186  resp 0.73
+C4 external         outside_18     edge150 2.316 edge180 1.258 ratio 1.84  hf150 0.0906 hf180 0.0318  resp 0.49
+C4 external         outside_19     edge150 2.420 edge180 2.003 ratio 1.21  hf150 0.0599 hf180 0.0475  resp 0.87
+C4 external         outside_2      edge150 2.688 edge180 2.243 ratio 1.20  hf150 0.0528 hf180 0.0408  resp 0.77
+C4 external         outside_20     edge150 2.319 edge180 2.181 ratio 1.06  hf150 0.0437 hf180 0.0397  resp 0.91
+C4 external         outside_3      edge150 2.783 edge180 2.432 ratio 1.14  hf150 0.0432 hf180 0.0374  resp 0.42
+C4 external         outside_4      edge150 2.726 edge180 1.648 ratio 1.65  hf150 0.0614 hf180 0.0606  resp 0.27
+C4 external         outside_5      edge150 3.094 edge180 2.435 ratio 1.27  hf150 0.0777 hf180 0.0131  resp 0.29
+C4 external         outside_6      edge150 2.890 edge180 2.275 ratio 1.27  hf150 0.0622 hf180 0.0343  resp 0.71
+C4 external         outside_7      edge150 2.828 edge180 2.497 ratio 1.13  hf150 0.0855 hf180 0.0511  resp 0.78
+C4 external         outside_8      edge150 3.293 edge180 3.276 ratio 1.01  hf150 0.0384 hf180 0.0306  resp 0.87
+C4 external         outside_9      edge150 3.462 edge180 3.535 ratio 0.98  hf150 0.0391 hf180 0.0313  resp 0.99
+C4 external         rogum          edge150 1.947 edge180 1.555 ratio 1.25  hf150 0.0475 hf180 0.0215  resp 0.77
+C4 external         salon_2        edge150 0.773 edge180 1.213 ratio 0.64  hf150 0.2390 hf180 0.2068  resp 0.28
+C4 external         sandles        edge150 2.423 edge180 2.229 ratio 1.09  hf150 0.0265 hf180 0.0223  resp 0.83
+C4 external         stool          edge150 2.732 edge180 2.445 ratio 1.12  hf150 0.0219 hf180 0.0155  resp 0.88
+C4 external         stool2         edge150 2.851 edge180 2.464 ratio 1.16  hf150 0.0282 hf180 0.0281  resp 0.71
+C4 external         stuff          edge150 1.718 edge180 1.491 ratio 1.15  hf150 0.0343 hf180 0.0461  resp 0.71
+C4 external         tree_21        edge150 3.850 edge180 3.770 ratio 1.02  hf150 0.1358 hf180 0.0686  resp 0.97
+C4 external         view_100       edge150 2.783 edge180 2.228 ratio 1.25  hf150 0.0472 hf180 0.0140  resp 0.96
+C4 external         view_101       edge150 2.050 edge180 1.958 ratio 1.05  hf150 0.0380 hf180 0.0130  resp 0.97
+C4 external         view_103       edge150 2.872 edge180 2.643 ratio 1.09  hf150 0.0529 hf180 0.0187  resp 0.85
+C4 external         view_104       edge150 2.950 edge180 2.803 ratio 1.05  hf150 0.2181 hf180 0.0239  resp 0.64
+C4 external         view_105       edge150 3.141 edge180 2.747 ratio 1.14  hf150 0.1864 hf180 0.0212  resp 0.77
+C4 external         view_106       edge150 2.655 edge180 2.427 ratio 1.09  hf150 0.0238 hf180 0.0165  resp 0.97
+C4 external         view_107       edge150 2.891 edge180 2.781 ratio 1.04  hf150 0.0220 hf180 0.0211  resp 0.70
+C4 external         view_108       edge150 2.811 edge180 2.568 ratio 1.09  hf150 0.0244 hf180 0.0222  resp 1.06
+C4 external         view_109       edge150 2.528 edge180 2.071 ratio 1.22  hf150 0.0370 hf180 0.0391  resp 0.99
+C4 external         view_110       edge150 1.819 edge180 1.442 ratio 1.26  hf150 0.2086 hf180 0.0351  resp 1.21
+C4 external         view_111       edge150 1.653 edge180 1.506 ratio 1.10  hf150 0.2959 hf180 0.0461  resp 1.10
+C4 external         view_113       edge150 1.791 edge180 1.487 ratio 1.20  hf150 0.3722 hf180 0.0789  resp 1.02
+C4 external         view_114       edge150 2.490 edge180 2.097 ratio 1.19  hf150 0.2179 hf180 0.0497  resp 0.93
+C4 external         view_115       edge150 2.612 edge180 2.039 ratio 1.28  hf150 0.2326 hf180 0.0502  resp 0.99
+C4 external         view_116       edge150 2.649 edge180 2.419 ratio 1.10  hf150 0.1826 hf180 0.0409  resp 1.10
+C4 external         view_118       edge150 2.378 edge180 2.311 ratio 1.03  hf150 0.2409 hf180 0.0472  resp 0.93
+C4 external         view_119       edge150 2.569 edge180 2.436 ratio 1.05  hf150 0.1686 hf180 0.0465  resp 0.99
+C4 external         view_120       edge150 2.829 edge180 2.289 ratio 1.24  hf150 0.2312 hf180 0.0629  resp 0.82
+C4 external         view_122       edge150 2.396 edge180 1.846 ratio 1.30  hf150 0.2070 hf180 0.0415  resp 1.00
+C4 external         view_123       edge150 2.083 edge180 1.603 ratio 1.30  hf150 0.1822 hf180 0.0395  resp 1.14
+C4 external         view_124       edge150 1.509 edge180 1.303 ratio 1.16  hf150 0.2722 hf180 0.0511  resp 0.33
+C4 external         view_125       edge150 1.329 edge180 1.052 ratio 1.26  hf150 0.2299 hf180 0.0466  resp 0.91
+C4 external         view_126       edge150 2.155 edge180 1.848 ratio 1.17  hf150 0.2623 hf180 0.0504  resp 0.78
+C4 external         wheel          edge150 1.659 edge180 1.190 ratio 1.39  hf150 0.0383 hf180 0.0374  resp 0.69
+C4 external edge ratio 150/180: median 1.18 [p5 1.01, p95 1.34]
+C3 court_10       n150 100  mean180_full +1.89  hetsrwgan_full +0.62  mean180_first16 +1.45  hetsrwgan_first16 +0.43  mean180_spread16 +1.92  hetsrwgan_spread16 +0.61
+C3 house_11       n150 100  mean180_full +0.78  hetsrwgan_full +0.28  mean180_first16 +0.77  hetsrwgan_first16 +0.28  mean180_spread16 +0.77  hetsrwgan_spread16 +0.28
+C3 house_17       n150 100  mean180_full +1.34  hetsrwgan_full +0.18  mean180_first16 +1.16  hetsrwgan_first16 +0.15  mean180_spread16 +1.34  hetsrwgan_spread16 +0.18
+C3 kitchen        n150 100  mean180_full -0.67  hetsrwgan_full +0.22  mean180_first16 -0.67  hetsrwgan_first16 +0.22  mean180_spread16 -0.66  hetsrwgan_spread16 +0.22
+C3 kitchen_2      n150 100  mean180_full -0.07  hetsrwgan_full +2.27  mean180_first16 -0.07  hetsrwgan_first16 +2.25  mean180_spread16 -0.07  hetsrwgan_spread16 +2.24
+C3 salon_2        n150 100  mean180_full -0.22  hetsrwgan_full +3.31  mean180_first16 -0.22  hetsrwgan_first16 +3.25  mean180_spread16 -0.22  hetsrwgan_spread16 +3.29
+C3 view_100       n150 100  mean180_full +0.38  hetsrwgan_full +0.06  mean180_first16 +0.37  hetsrwgan_first16 +0.05  mean180_spread16 +0.39  hetsrwgan_spread16 +0.05
+C3 view_101       n150 100  mean180_full +3.44  hetsrwgan_full +0.12  mean180_first16 +2.44  hetsrwgan_first16 +0.11  mean180_spread16 +3.45  hetsrwgan_spread16 +0.12
+C3 view_103       n150 100  mean180_full +1.27  hetsrwgan_full +0.07  mean180_first16 +0.99  hetsrwgan_first16 +0.06  mean180_spread16 +1.23  hetsrwgan_spread16 +0.06
+C3 view_104       n150 100  mean180_full +0.69  hetsrwgan_full +0.04  mean180_first16 +0.87  hetsrwgan_first16 +0.05  mean180_spread16 +0.69  hetsrwgan_spread16 +0.04
+C3 view_105       n150 100  mean180_full +0.46  hetsrwgan_full +0.06  mean180_first16 +0.40  hetsrwgan_first16 +0.06  mean180_spread16 +0.46  hetsrwgan_spread16 +0.06
+C3 view_106       n150 100  mean180_full +0.40  hetsrwgan_full +0.15  mean180_first16 +0.45  hetsrwgan_first16 +0.19  mean180_spread16 +0.42  hetsrwgan_spread16 +0.14
+C3 view_107       n150 100  mean180_full +0.01  hetsrwgan_full +0.03  mean180_first16 +0.02  hetsrwgan_first16 +0.03  mean180_spread16 +0.01  hetsrwgan_spread16 +0.03
+C3 view_108       n150 100  mean180_full +3.67  hetsrwgan_full +0.40  mean180_first16 +3.58  hetsrwgan_first16 +0.40  mean180_spread16 +3.69  hetsrwgan_spread16 +0.42
+C3 view_109       n150 100  mean180_full +0.66  hetsrwgan_full +1.31  mean180_first16 +0.64  hetsrwgan_first16 +1.40  mean180_spread16 +0.67  hetsrwgan_spread16 +1.29
+C3 view_110       n150 100  mean180_full +0.09  hetsrwgan_full +0.80  mean180_first16 +0.12  hetsrwgan_first16 +0.77  mean180_spread16 +0.09  hetsrwgan_spread16 +0.81
+C3 view_111       n150 100  mean180_full +0.20  hetsrwgan_full +0.61  mean180_first16 +0.16  hetsrwgan_first16 +0.58  mean180_spread16 +0.21  hetsrwgan_spread16 +0.61
+C3 view_113       n150 100  mean180_full +0.17  hetsrwgan_full +0.88  mean180_first16 +0.06  hetsrwgan_first16 +0.94  mean180_spread16 +0.17  hetsrwgan_spread16 +0.91
+C3 view_114       n150 100  mean180_full +0.61  hetsrwgan_full +0.60  mean180_first16 +0.72  hetsrwgan_first16 +0.78  mean180_spread16 +0.68  hetsrwgan_spread16 +0.68
+C3 view_115       n150 100  mean180_full +1.25  hetsrwgan_full +0.47  mean180_first16 +1.33  hetsrwgan_first16 +0.51  mean180_spread16 +1.23  hetsrwgan_spread16 +0.46
+C3 view_116       n150 100  mean180_full +1.54  hetsrwgan_full +0.46  mean180_first16 +1.42  hetsrwgan_first16 +0.41  mean180_spread16 +1.51  hetsrwgan_spread16 +0.44
+C3 view_118       n150 100  mean180_full +0.59  hetsrwgan_full +0.34  mean180_first16 +0.64  hetsrwgan_first16 +0.32  mean180_spread16 +0.59  hetsrwgan_spread16 +0.35
+C3 view_119       n150 100  mean180_full +0.26  hetsrwgan_full +0.47  mean180_first16 +0.20  hetsrwgan_first16 +0.36  mean180_spread16 +0.24  hetsrwgan_spread16 +0.47
+C3 view_120       n150 100  mean180_full +0.40  hetsrwgan_full +0.97  mean180_first16 +0.39  hetsrwgan_first16 +0.96  mean180_spread16 +0.39  hetsrwgan_spread16 +0.97
+C3 view_122       n150 300  mean180_full +1.10  hetsrwgan_full +0.23  mean180_first16 +0.70  hetsrwgan_first16 +0.18  mean180_spread16 +1.07  hetsrwgan_spread16 +0.22
+C3 view_123       n150 300  mean180_full +1.76  hetsrwgan_full +0.16  mean180_first16 +1.58  hetsrwgan_first16 +0.15  mean180_spread16 +1.73  hetsrwgan_spread16 +0.15
+C3 view_124       n150 300  mean180_full +0.06  hetsrwgan_full +0.21  mean180_first16 +0.09  hetsrwgan_first16 +0.18  mean180_spread16 +0.06  hetsrwgan_spread16 +0.21
+C3 view_125       n150 300  mean180_full +0.46  hetsrwgan_full +0.61  mean180_first16 +0.46  hetsrwgan_first16 +0.58  mean180_spread16 +0.46  hetsrwgan_spread16 +0.61
+C3 view_126       n150 300  mean180_full +1.42  hetsrwgan_full +0.55  mean180_first16 +0.71  hetsrwgan_first16 +0.26  mean180_spread16 +1.40  hetsrwgan_spread16 +0.54
+C3 mean mean180_full           +0.825
+C3 mean hetsrwgan_full         +0.568
+C3 mean mean180_first16        +0.716
+C3 mean hetsrwgan_first16      +0.550
+C3 mean mean180_spread16       +0.824
+C3 mean hetsrwgan_spread16     +0.568
+C1 bicycle        input180 4.39  ref_mean150 5.60  single150 6.22  single150_median3 5.41  ref_mean_plus_noise 9.45  ref_mean_blur1 6.57
+C1 chair          input180 5.33  ref_mean150 6.83  single150 8.11  single150_median3 5.76  ref_mean_plus_noise 10.32  ref_mean_blur1 6.78
+C1 flower1        input180 4.16  ref_mean150 6.56  single150 7.06  single150_median3 5.69  ref_mean_plus_noise 8.97  ref_mean_blur1 6.95
+C1 house_1        input180 3.10  ref_mean150 5.47  single150 6.18  single150_median3 4.23  ref_mean_plus_noise 7.55  ref_mean_blur1 5.99
+C1 house_13       input180 3.66  ref_mean150 4.53  single150 5.72  single150_median3 5.13  ref_mean_plus_noise 7.89  ref_mean_blur1 6.43
+C1 house_16       input180 3.51  ref_mean150 5.30  single150 6.07  single150_median3 4.94  ref_mean_plus_noise 7.84  ref_mean_blur1 6.41
+C1 house_19       input180 3.31  ref_mean150 5.93  single150 6.48  single150_median3 4.22  ref_mean_plus_noise 8.67  ref_mean_blur1 5.91
+C1 house_23       input180 3.79  ref_mean150 3.79  single150 4.42  single150_median3 4.85  ref_mean_plus_noise 6.62  ref_mean_blur1 5.46
+C1 house_4        input180 4.02  ref_mean150 5.42  single150 6.00  single150_median3 5.43  ref_mean_plus_noise 8.66  ref_mean_blur1 6.62
+C1 house_7        input180 3.83  ref_mean150 3.67  single150 4.50  single150_median3 4.38  ref_mean_plus_noise 6.95  ref_mean_blur1 5.67
+C1 kitchen_2      input180 3.75  ref_mean150 12.97  single150 15.80  single150_median3 5.54  ref_mean_plus_noise 13.29  ref_mean_blur1 7.86
+C1 outside_1      input180 3.87  ref_mean150 6.15  single150 7.42  single150_median3 5.61  ref_mean_plus_noise 10.03  ref_mean_blur1 6.91
+C1 outside_12     input180 3.92  ref_mean150 4.89  single150 5.54  single150_median3 5.17  ref_mean_plus_noise 8.77  ref_mean_blur1 6.53
+C1 outside_15     input180 4.65  ref_mean150 5.29  single150 5.62  single150_median3 5.98  ref_mean_plus_noise 8.75  ref_mean_blur1 6.93
+C1 outside_18     input180 4.68  ref_mean150 5.30  single150 4.93  single150_median3 4.35  ref_mean_plus_noise 5.96  ref_mean_blur1 4.76
+C1 outside_20     input180 4.14  ref_mean150 7.22  single150 8.17  single150_median3 5.67  ref_mean_plus_noise 9.67  ref_mean_blur1 6.90
+C1 outside_5      input180 4.18  ref_mean150 5.17  single150 4.71  single150_median3 4.05  ref_mean_plus_noise 9.02  ref_mean_blur1 4.30
+C1 outside_8      input180 3.58  ref_mean150 3.74  single150 3.63  single150_median3 5.09  ref_mean_plus_noise 8.68  ref_mean_blur1 6.12
+C1 salon_2        input180 4.74  ref_mean150 12.99  single150 16.76  single150_median3 4.64  ref_mean_plus_noise 13.74  ref_mean_blur1 6.99
+C1 stool2         input180 3.60  ref_mean150 5.78  single150 6.25  single150_median3 5.20  ref_mean_plus_noise 8.41  ref_mean_blur1 6.48
+C1 view_100       input180 4.15  ref_mean150 5.23  single150 5.35  single150_median3 4.43  ref_mean_plus_noise 9.23  ref_mean_blur1 4.45
+C1 view_104       input180 4.24  ref_mean150 5.89  single150 6.02  single150_median3 4.34  ref_mean_plus_noise 9.51  ref_mean_blur1 4.16
+C1 view_107       input180 4.10  ref_mean150 4.91  single150 5.05  single150_median3 5.20  ref_mean_plus_noise 8.22  ref_mean_blur1 6.52
+C1 view_110       input180 4.00  ref_mean150 12.49  single150 12.55  single150_median3 4.40  ref_mean_plus_noise 11.64  ref_mean_blur1 5.05
+C1 view_114       input180 4.18  ref_mean150 12.72  single150 12.58  single150_median3 4.14  ref_mean_plus_noise 12.00  ref_mean_blur1 4.97
+C1 view_118       input180 4.33  ref_mean150 12.63  single150 10.83  single150_median3 4.50  ref_mean_plus_noise 12.04  ref_mean_blur1 5.20
+C1 view_122       input180 3.71  ref_mean150 12.30  single150 11.87  single150_median3 4.31  ref_mean_plus_noise 11.59  ref_mean_blur1 4.80
+C1 view_125       input180 3.72  ref_mean150 13.43  single150 13.36  single150_median3 4.38  ref_mean_plus_noise 13.21  ref_mean_blur1 5.39
+C1 mean NIQE input180               4.02
+C1 mean NIQE ref_mean150            7.22
+C1 mean NIQE single150              7.76
+C1 mean NIQE single150_median3      4.89
+C1 mean NIQE ref_mean_plus_noise    9.52
+C1 mean NIQE ref_mean_blur1         5.97

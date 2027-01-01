@@ -1,0 +1,16 @@
+Charting verification (40 random included studies; first author blind vs. sr_chart.py keyword coding of abstracts), 2026-11-11
+family : exact set 31/40, any overlap 39/40, mean Jaccard 0.88; per label kappa CNN 0.66, GAN 0.83, transformer 0.92, diffusion 1.00
+tasks  : exact set 26/40, any overlap 37/40, mean Jaccard 0.79; kappa SR 0.95, denoising 0.84, NUC/destriping 1.00, deblurring 0.77,
+         contrast/low-light enhancement 0.55, other restoration 0.44
+band   : exact 39/40 (kappa 0.84-1.00)
+synthetic degradation: agreement 0.85, kappa 0.66
+NR metrics: 0.97, kappa 0.79 ; code available: 1.00, kappa 1.00
+task-based evaluation: 0.88, kappa 0.38 (keyword rule missed detector-based evaluation, e.g. 2415; false positive 2477)
+real data: 0.35, kappa 0.00 -- first author marked all 40 as real (real thermal images used), keyword rule required an explicit
+         real-world/captured statement (14/40). Definition mismatch + keyword false negatives (5036, 4020, 833, 1526 build real systems).
+Decision: report family/task(SR, denoising, NUC, deblurring)/band/synthetic/NR/code counts; do NOT report 'real data' share;
+         report task-based evaluation only as a lower bound with the agreement caveat, or recode manually.
+UPDATE 2026-11-11: task_eval re-coded manually for all included studies (keyword pre-filter on title+abstract, 193+ flagged, matching
+sentences read; T only if a downstream task is actually evaluated). Result: 45/532 + 6/68 new = 51/600 (8.5 %). supp3/task_eval_manual.json.
+Agreement of the manual re-code with the first author's 40-study sample: 92.5 %, kappa 0.63 (was 0.38 for the keyword rule);
+disagreements 5036, 716, 1401 (first author T). Keyword rule vs manual on the 532: only 21 of 44/45 in common -> keyword rule discarded.

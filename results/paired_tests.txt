@@ -1,0 +1,421 @@
+Calibrated paired tests on the 84 external pairs (replaces the percentile cluster bootstrap, which had a false-positive rate of 0.077 at alpha 0.05 with 23 clusters; claim_controls C5).
+
+== Fine-tuning loss: VGG - L1 (IKEA-free models)  (n pairs 84, 23 clusters; p = cluster sign-flip, Holm within family; 95% CI = inverted sign-flip test, unadjusted)
+  paper models, mode A: VGG - L1 (mean of 16 archs) +0.001 [-0.143,+0.039]  p 0.9390  p_holm 1.0000     44/84 pairs >0
+  paper models, mode C: VGG - L1 (mean of 14 archs) +0.005 [-0.050,+0.023]  p 0.6299  p_holm 1.0000     55/84 pairs >0
+  LOSO fold_ikea, mode A: VGG - L1 (5 archs)       -0.005 [-0.071,+0.034]  p 0.7949  p_holm 1.0000     44/84 pairs >0
+  LOSO fold_ikea, mode C: VGG - L1 (5 archs)       -0.026 [-0.085,-0.013]  p 0.0007  p_holm 0.0037  *  43/84 pairs >0
+  LOSO fold_ikea, mode G5: VGG - L1 (5 archs)      -0.041 [-0.113,+0.004]  p 0.1163  p_holm 0.4652     35/84 pairs >0
+  LOSO fold_ikea, mode R: VGG - L1 (5 archs)       -0.066 [-0.157,-0.034]  p 0.0001  p_holm 0.0006  *  15/84 pairs >0
+
+== Pre-training noise mode after fine-tuning  (n pairs 84, 23 clusters; p = cluster sign-flip, Holm within family; 95% CI = inverted sign-flip test, unadjusted)
+  after FT (L1): C - A (5 archs)                   +0.019 [-0.080,+0.065]  p 0.5042  p_holm 1.0000     51/84 pairs >0
+  after FT (L1): G5 - A (5 archs)                  +0.043 [+0.007,+0.088]  p 0.0245  p_holm 0.1960     62/84 pairs >0
+  after FT (L1): R - A (5 archs)                   +0.033 [-0.141,+0.109]  p 0.5609  p_holm 1.0000     48/84 pairs >0
+  after FT (VGG): C - A (5 archs)                  -0.002 [-0.100,+0.026]  p 0.8969  p_holm 1.0000     47/84 pairs >0
+  after FT (VGG): G5 - A (5 archs)                 +0.008 [-0.039,+0.044]  p 0.6951  p_holm 1.0000     50/84 pairs >0
+  after FT (VGG): R - A (5 archs)                  -0.029 [-0.241,+0.026]  p 0.3541  p_holm 1.0000     37/84 pairs >0
+  paper models (paperL1): C - A (16 archs)         -0.007 [-0.145,+0.020]  p 0.7084  p_holm 1.0000     38/84 pairs >0
+  paper models (paperVGG): C - A (14 archs)        -0.009 [-0.084,+0.013]  p 0.4379  p_holm 1.0000     41/84 pairs >0
+
+== Pre-training noise mode without fine-tuning  (n pairs 84, 23 clusters; p = cluster sign-flip, Holm within family; 95% CI = inverted sign-flip test, unadjusted)
+  zero-shot: G5 - A (5 archs)                      +0.443 [-0.080,+0.743]  p 0.0810  p_holm 0.2430     69/84 pairs >0
+  zero-shot: C - A (5 archs)                       +0.209 [-0.454,+0.516]  p 0.3442  p_holm 0.3812     57/84 pairs >0
+  zero-shot: C - G5 (5 archs)                      -0.235 [-0.393,-0.136]  p 0.0000  p_holm 0.0002  *  10/84 pairs >0
+  zero-shot: F5 - G5 (5 archs)                     -0.490 [-0.708,-0.233]  p 0.0000  p_holm 0.0002  *  4/84 pairs >0
+  zero-shot: R - A (5 archs)                       +0.372 [-0.515,+0.781]  p 0.1906  p_holm 0.3812     65/84 pairs >0
+
+== PRE-SPECIFIED main table (mode A, L1, paper models; 16 archs) vs tuned Gaussian blur (classical__GaussBlur_s0.5__calib5, +0.254)  (n pairs 84, 23 clusters; p = cluster sign-flip, Holm within family; 95% CI = inverted sign-flip test, unadjusted)
+  hetsrwgan__A__paperL1 - blur                     +0.235 [+0.110,+0.426]  p 0.0000  p_holm 0.0008  *  71/84 pairs >0
+  swinir_small__A__paperL1 - blur                  +0.230 [+0.105,+0.457]  p 0.0000  p_holm 0.0008  *  64/84 pairs >0
+  restormer__A__paperL1 - blur                     +0.212 [+0.036,+0.522]  p 0.0130  p_holm 0.0913     60/84 pairs >0
+  n2v_unet__A__paperL1 - blur                      +0.203 [+0.084,+0.377]  p 0.0000  p_holm 0.0008  *  63/84 pairs >0
+  ffdnet__A__paperL1 - blur                        +0.192 [+0.065,+0.388]  p 0.0002  p_holm 0.0025  *  58/84 pairs >0
+  restormer_small__A__paperL1 - blur               +0.190 [+0.049,+0.416]  p 0.0022  p_holm 0.0176  *  62/84 pairs >0
+  srgan_small__A__paperL1 - blur                   +0.187 [+0.069,+0.395]  p 0.0001  p_holm 0.0013  *  60/84 pairs >0
+  dncnn_small__A__paperL1 - blur                   +0.166 [+0.066,+0.320]  p 0.0001  p_holm 0.0013  *  68/84 pairs >0
+  dncnn__A__paperL1 - blur                         +0.163 [+0.050,+0.316]  p 0.0003  p_holm 0.0031  *  58/84 pairs >0
+  hetsrwgan_small__A__paperL1 - blur               +0.152 [+0.053,+0.375]  p 0.0002  p_holm 0.0022  *  64/84 pairs >0
+  srgan__A__paperL1 - blur                         +0.150 [+0.008,+0.396]  p 0.0313  p_holm 0.1878     49/84 pairs >0
+  nafnet_small__A__paperL1 - blur                  +0.075 [-0.045,+0.219]  p 0.1516  p_holm 0.6066     48/84 pairs >0
+  swinir_large__A__paperL1 - blur                  +0.029 [-0.100,+0.345]  p 0.6267  p_holm 1.0000     46/84 pairs >0
+  rrdbnet_small__A__paperL1 - blur                 -0.044 [-0.245,+0.291]  p 0.7802  p_holm 1.0000     44/84 pairs >0
+  rrdbnet__A__paperL1 - blur                       -0.063 [-0.198,+0.492]  p 0.5382  p_holm 1.0000     29/84 pairs >0
+  nafnet__A__paperL1 - blur                        -0.134 [-0.345,+0.023]  p 0.0757  p_holm 0.3785     40/84 pairs >0
+
+== PRE-SPECIFIED main table vs BM3D (calib5)  (n pairs 84, 23 clusters; p = cluster sign-flip, Holm within family; 95% CI = inverted sign-flip test, unadjusted)
+  hetsrwgan__A__paperL1 - BM3D                     +0.177 [+0.105,+0.426]  p 0.0000  p_holm 0.0008  *  65/84 pairs >0
+  swinir_small__A__paperL1 - BM3D                  +0.171 [+0.100,+0.489]  p 0.0001  p_holm 0.0014  *  63/84 pairs >0
+  restormer__A__paperL1 - BM3D                     +0.154 [+0.031,+0.561]  p 0.0203  p_holm 0.1624     61/84 pairs >0
+  n2v_unet__A__paperL1 - BM3D                      +0.144 [+0.079,+0.390]  p 0.0000  p_holm 0.0008  *  61/84 pairs >0
+  ffdnet__A__paperL1 - BM3D                        +0.133 [+0.059,+0.410]  p 0.0005  p_holm 0.0060  *  59/84 pairs >0
+  restormer_small__A__paperL1 - BM3D               +0.131 [+0.038,+0.459]  p 0.0063  p_holm 0.0571     63/84 pairs >0
+  srgan_small__A__paperL1 - BM3D                   +0.129 [+0.064,+0.422]  p 0.0001  p_holm 0.0019  *  57/84 pairs >0
+  dncnn_small__A__paperL1 - BM3D                   +0.107 [+0.038,+0.355]  p 0.0001  p_holm 0.0019  *  63/84 pairs >0
+  dncnn__A__paperL1 - BM3D                         +0.104 [+0.044,+0.311]  p 0.0014  p_holm 0.0145  *  59/84 pairs >0
+  hetsrwgan_small__A__paperL1 - BM3D               +0.094 [+0.002,+0.409]  p 0.0438  p_holm 0.2723     57/84 pairs >0
+  srgan__A__paperL1 - BM3D                         +0.092 [+0.005,+0.423]  p 0.0389  p_holm 0.2723     45/84 pairs >0
+  nafnet_small__A__paperL1 - BM3D                  +0.016 [-0.133,+0.254]  p 0.8557  p_holm 1.0000     44/84 pairs >0
+  swinir_large__A__paperL1 - BM3D                  -0.030 [-0.135,+0.381]  p 0.7713  p_holm 1.0000     39/84 pairs >0
+  rrdbnet_small__A__paperL1 - BM3D                 -0.103 [-0.410,+0.320]  p 0.7376  p_holm 1.0000     41/84 pairs >0
+  rrdbnet__A__paperL1 - BM3D                       -0.121 [-0.345,+0.531]  p 0.4600  p_holm 1.0000     25/84 pairs >0
+  nafnet__A__paperL1 - BM3D                        -0.193 [-0.399,+0.040]  p 0.0833  p_holm 0.4165     38/84 pairs >0
+
+== Other methods (Real-ESRGAN, DEAL re-implementation) vs tuned Gaussian blur (classical__GaussBlur_s0.5__calib5)  (n pairs 84, 23 clusters; p = cluster sign-flip, Holm within family; 95% CI = inverted sign-flip test, unadjusted)
+  deal__A__faithful_paperL1 - blur                 +0.171 [+0.041,+0.354]  p 0.0020  p_holm 0.0143  *  55/84 pairs >0
+  deal__A__faithful_zeroshot - blur                -0.428 [-0.791,+0.387]  p 0.1363  p_holm 0.4090     15/84 pairs >0
+  deal__C__zs_sigin - blur                         +0.005 [-0.115,+0.114]  p 0.9802  p_holm 0.9802     36/84 pairs >0
+  realesrgan__A__zeroshot - blur                   +0.062 [-0.046,+0.387]  p 0.2275  p_holm 0.4550     45/84 pairs >0
+  realesrgan__C__zeroshot - blur                   -0.069 [-0.118,-0.013]  p 0.0045  p_holm 0.0225  *  18/84 pairs >0
+  realesrgan__A__clean5 - blur                     -0.190 [-0.286,-0.085]  p 0.0138  p_holm 0.0552     16/84 pairs >0
+  realesrgan__C__clean5 - blur                     -0.221 [-0.342,-0.125]  p 0.0022  p_holm 0.0143  *  16/84 pairs >0
+  realesrgan__C__paperFT - blur                    -0.153 [-0.340,-0.054]  p 0.0008  p_holm 0.0068  *  22/84 pairs >0
+
+== Other methods vs best pre-specified model (hetsrwgan__A__paperL1, +0.490)  (n pairs 84, 23 clusters; p = cluster sign-flip, Holm within family; 95% CI = inverted sign-flip test, unadjusted)
+  deal__A__faithful_paperL1 - hetsrwgan__A__paperL1 -0.065 [-0.096,-0.047]  p 0.0001  p_holm 0.0006  *  9/84 pairs >0
+  deal__A__faithful_zeroshot - hetsrwgan__A__paperL1 -0.663 [-1.124,-0.002]  p 0.0394  p_holm 0.0788     11/84 pairs >0
+  deal__C__zs_sigin - hetsrwgan__A__paperL1        -0.231 [-0.473,-0.168]  p 0.0000  p_holm 0.0004  *  8/84 pairs >0
+  realesrgan__A__zeroshot - hetsrwgan__A__paperL1  -0.173 [-0.300,+0.008]  p 0.0516  p_holm 0.0788     20/84 pairs >0
+  realesrgan__C__zeroshot - hetsrwgan__A__paperL1  -0.305 [-0.505,-0.182]  p 0.0000  p_holm 0.0004  *  1/84 pairs >0
+  realesrgan__A__clean5 - hetsrwgan__A__paperL1    -0.425 [-0.672,-0.256]  p 0.0003  p_holm 0.0010  *  4/84 pairs >0
+  realesrgan__C__clean5 - hetsrwgan__A__paperL1    -0.457 [-0.657,-0.324]  p 0.0001  p_holm 0.0005  *  5/84 pairs >0
+  realesrgan__C__paperFT - hetsrwgan__A__paperL1   -0.389 [-0.671,-0.306]  p 0.0000  p_holm 0.0004  *  8/84 pairs >0
+
+== Pre-training data source (FLIR thermal vs natural vs mixed), mode A  (n pairs 84, 23 clusters; p = cluster sign-flip, Holm within family; 95% CI = inverted sign-flip test, unadjusted)
+  zero-shot: FLIR-only - mixed (3 archs)           -0.067 [-0.170,+0.033]  p 0.1181  p_holm 0.5905     45/84 pairs >0
+  zero-shot: natural-only - mixed (3 archs)        -0.025 [-0.074,-0.014]  p 0.0005  p_holm 0.0035  *  30/84 pairs >0
+  FT L1: FLIR-only - mixed (3 archs)               +0.022 [-0.037,+0.045]  p 0.4009  p_holm 1.0000     57/84 pairs >0
+  FT L1: natural-only - mixed (3 archs)            -0.016 [-0.066,+0.019]  p 0.5336  p_holm 1.0000     52/84 pairs >0
+  FT L1: FLIR-only - natural-only (3 archs)        +0.037 [-0.031,+0.104]  p 0.3609  p_holm 1.0000     54/84 pairs >0
+  FT VGG: FLIR-only - mixed (3 archs)              +0.058 [+0.001,+0.128]  p 0.0385  p_holm 0.2313     57/84 pairs >0
+  FT VGG: natural-only - mixed (3 archs)           +0.032 [-0.024,+0.061]  p 0.2831  p_holm 1.0000     62/84 pairs >0
+
+== Fine-tuning target: 150K temporal mean vs single 150K frame  (n pairs 84, 23 clusters; p = cluster sign-flip, Holm within family; 95% CI = inverted sign-flip test, unadjusted)
+  L1: mean target - single frame (5 archs)         +0.007 [-0.009,+0.033]  p 0.3196  p_holm 0.3196     41/84 pairs >0
+  VGG: mean target - single frame (5 archs)        +0.032 [+0.023,+0.057]  p 0.0001  p_holm 0.0003  *  76/84 pairs >0
+
+== Every IKEA-free model vs the best (hetsrwgan__A__paperL1, +0.490)  (n pairs 84, 23 clusters; p = cluster sign-flip, Holm within family; 95% CI = inverted sign-flip test, unadjusted)
+  swinir_small__A__paperL1 - hetsrwgan__A__paperL1 -0.006 [-0.019,+0.066]  p 0.6346  p_holm 1.0000     34/84 pairs >0
+  restormer__A__paperL1 - hetsrwgan__A__paperL1    -0.023 [-0.083,+0.136]  p 0.5028  p_holm 1.0000     22/84 pairs >0
+  rrdbnet_small__R__L1__ikea - hetsrwgan__A__paperL1 -0.026 [-0.074,+0.008]  p 0.1222  p_holm 1.0000     31/84 pairs >0
+  swinir_small__C__paperL1 - hetsrwgan__A__paperL1 -0.026 [-0.095,-0.010]  p 0.0031  p_holm 0.1827     28/84 pairs >0
+  hetsrwgan_small__G5__L1__ikea - hetsrwgan__A__paperL1 -0.030 [-0.067,-0.006]  p 0.0087  p_holm 0.3850     21/84 pairs >0
+  n2v_unet__A__VGG_mT__ikea - hetsrwgan__A__paperL1 -0.031 [-0.091,-0.015]  p 0.0095  p_holm 0.3895     23/84 pairs >0
+  n2v_unet__A__paperL1 - hetsrwgan__A__paperL1     -0.032 [-0.053,-0.007]  p 0.0186  p_holm 0.5595     23/84 pairs >0
+  rrdbnet_small__G5__VGG__ikea - hetsrwgan__A__paperL1 -0.033 [-0.097,+0.029]  p 0.2149  p_holm 1.0000     26/84 pairs >0
+  n2v_unet__A__L1_mT__ikea - hetsrwgan__A__paperL1 -0.034 [-0.061,+0.026]  p 0.1491  p_holm 1.0000     16/84 pairs >0
+  n2v_unet__A__L1_s2__ikea - hetsrwgan__A__paperL1 -0.034 [-0.062,-0.003]  p 0.0281  p_holm 0.7319     28/84 pairs >0
+  hetsrwgan_small__R__L1__ikea - hetsrwgan__A__paperL1 -0.034 [-0.166,+0.005]  p 0.1057  p_holm 1.0000     37/84 pairs >0
+  hetsrwgan__C__paperL1 - hetsrwgan__A__paperL1    -0.037 [-0.084,-0.014]  p 0.0040  p_holm 0.2187     21/84 pairs >0
+  dncnn_small__A__VGG_mT__ikea - hetsrwgan__A__paperL1 -0.038 [-0.108,+0.005]  p 0.1303  p_holm 1.0000     37/84 pairs >0
+  n2v_unet__G5__L1__ikea - hetsrwgan__A__paperL1   -0.041 [-0.066,+0.045]  p 0.1314  p_holm 1.0000     13/84 pairs >0
+  ffdnet__A__paperVGG - hetsrwgan__A__paperL1      -0.042 [-0.119,-0.012]  p 0.0045  p_holm 0.2411     29/84 pairs >0
+  dncnn_small__G5__VGG__ikea - hetsrwgan__A__paperL1 -0.042 [-0.153,+0.002]  p 0.0699  p_holm 1.0000     32/84 pairs >0
+  ffdnet__A__paperL1 - hetsrwgan__A__paperL1       -0.043 [-0.064,-0.000]  p 0.0410  p_holm 0.9441     16/84 pairs >0
+  n2v_unet__A__paperVGG - hetsrwgan__A__paperL1    -0.045 [-0.106,-0.012]  p 0.0147  p_holm 0.4865     23/84 pairs >0
+  n2v_unet__A__VGG__ikea - hetsrwgan__A__paperL1   -0.045 [-0.094,-0.021]  p 0.0062  p_holm 0.3062     20/84 pairs >0
+  restormer_small__A__paperL1 - hetsrwgan__A__paperL1 -0.046 [-0.100,+0.036]  p 0.2246  p_holm 1.0000     24/84 pairs >0
+  dncnn_small__A__L1_s2__ikea - hetsrwgan__A__paperL1 -0.046 [-0.079,-0.008]  p 0.0052  p_holm 0.2625     27/84 pairs >0
+  rrdbnet_small__A__VGG_mT__ikea - hetsrwgan__A__paperL1 -0.046 [-0.117,+0.087]  p 0.2184  p_holm 1.0000     23/84 pairs >0
+  dncnn_small__C__L1_s2__ikea - hetsrwgan__A__paperL1 -0.048 [-0.094,-0.007]  p 0.0092  p_holm 0.3891     23/84 pairs >0
+  srgan_small__A__paperL1 - hetsrwgan__A__paperL1  -0.048 [-0.061,+0.013]  p 0.1130  p_holm 1.0000     14/84 pairs >0
+  dncnn_small__A__paperVGG - hetsrwgan__A__paperL1 -0.050 [-0.111,-0.005]  p 0.0161  p_holm 0.4991     28/84 pairs >0
+  dncnn_small__R__L1__ikea - hetsrwgan__A__paperL1 -0.051 [-0.183,-0.013]  p 0.0029  p_holm 0.1799     29/84 pairs >0
+  ffdnet__C__paperL1 - hetsrwgan__A__paperL1       -0.053 [-0.135,-0.016]  p 0.0000  p_holm 0.0080  *  19/84 pairs >0
+  n2v_unet__A__VGG_s2__ikea - hetsrwgan__A__paperL1 -0.054 [-0.116,-0.024]  p 0.0066  p_holm 0.3144     14/84 pairs >0
+  dncnn_small__A__VGG__ikea - hetsrwgan__A__paperL1 -0.055 [-0.131,-0.013]  p 0.0006  p_holm 0.0507     29/84 pairs >0
+  n2v_unet__C__paperVGG - hetsrwgan__A__paperL1    -0.055 [-0.166,-0.017]  p 0.0016  p_holm 0.1024     22/84 pairs >0
+  hetsrwgan__A__paperVGG - hetsrwgan__A__paperL1   -0.055 [-0.126,-0.006]  p 0.0142  p_holm 0.4865     25/84 pairs >0
+  dncnn_small__A__VGG_s1__ikea - hetsrwgan__A__paperL1 -0.056 [-0.129,-0.015]  p 0.0002  p_holm 0.0174  *  29/84 pairs >0
+  restormer__C__paperL1 - hetsrwgan__A__paperL1    -0.056 [-0.134,+0.025]  p 0.2631  p_holm 1.0000     21/84 pairs >0
+  n2v_unet__A__VGG_s1__ikea - hetsrwgan__A__paperL1 -0.057 [-0.105,-0.024]  p 0.0139  p_holm 0.4865     10/84 pairs >0
+  hetsrwgan_small__A__VGG_mT__ikea - hetsrwgan__A__paperL1 -0.057 [-0.118,-0.013]  p 0.0030  p_holm 0.1800     37/84 pairs >0
+  dncnn_small__A__L1_s1__ikea - hetsrwgan__A__paperL1 -0.058 [-0.103,-0.011]  p 0.0189  p_holm 0.5595     16/84 pairs >0
+  srgan_small__A__paperVGG - hetsrwgan__A__paperL1 -0.059 [-0.127,-0.009]  p 0.0085  p_holm 0.3847     25/84 pairs >0
+  dncnn__C__paperL1 - hetsrwgan__A__paperL1        -0.059 [-0.160,-0.022]  p 0.0000  p_holm 0.0080  *  14/84 pairs >0
+  dncnn_small__G5__L1__ikea - hetsrwgan__A__paperL1 -0.060 [-0.104,-0.023]  p 0.0035  p_holm 0.1952     10/84 pairs >0
+  n2v_unet__A__L1__ikea - hetsrwgan__A__paperL1    -0.061 [-0.082,-0.031]  p 0.0003  p_holm 0.0258  *  15/84 pairs >0
+  rrdbnet_small__C__L1__ikea - hetsrwgan__A__paperL1 -0.061 [-0.117,+0.002]  p 0.0542  p_holm 1.0000     22/84 pairs >0
+  hetsrwgan_small__C__L1_s2__ikea - hetsrwgan__A__paperL1 -0.062 [-0.113,-0.021]  p 0.0000  p_holm 0.0080  *  18/84 pairs >0
+  hetsrwgan_small__A__L1_s1__ikea - hetsrwgan__A__paperL1 -0.063 [-0.104,-0.012]  p 0.0032  p_holm 0.1827     26/84 pairs >0
+  hetsrwgan_small__C__L1__ikea - hetsrwgan__A__paperL1 -0.063 [-0.109,-0.030]  p 0.0000  p_holm 0.0080  *  13/84 pairs >0
+  hetsrwgan_small__G5__VGG__ikea - hetsrwgan__A__paperL1 -0.064 [-0.132,-0.021]  p 0.0006  p_holm 0.0507     22/84 pairs >0
+  n2v_unet__C__VGG_s1__ikea - hetsrwgan__A__paperL1 -0.064 [-0.170,-0.023]  p 0.0010  p_holm 0.0703     17/84 pairs >0
+  deal__A__faithful_paperL1 - hetsrwgan__A__paperL1 -0.065 [-0.096,-0.047]  p 0.0001  p_holm 0.0138  *  9/84 pairs >0
+  dncnn_small__C__VGG_s2__ikea - hetsrwgan__A__paperL1 -0.066 [-0.155,-0.024]  p 0.0000  p_holm 0.0080  *  24/84 pairs >0
+  dncnn_small__A__L1__ikea - hetsrwgan__A__paperL1 -0.067 [-0.106,-0.024]  p 0.0071  p_holm 0.3289     13/84 pairs >0
+  dncnn_small__C__VGG__ikea - hetsrwgan__A__paperL1 -0.067 [-0.164,-0.020]  p 0.0000  p_holm 0.0080  *  23/84 pairs >0
+  srgan_small__C__paperL1 - hetsrwgan__A__paperL1  -0.067 [-0.117,-0.031]  p 0.0006  p_holm 0.0507     11/84 pairs >0
+  dncnn__C__paperVGG - hetsrwgan__A__paperL1       -0.067 [-0.204,-0.029]  p 0.0001  p_holm 0.0099  *  21/84 pairs >0
+  dncnn_small__A__VGG_s2__ikea - hetsrwgan__A__paperL1 -0.068 [-0.148,-0.024]  p 0.0001  p_holm 0.0099  *  24/84 pairs >0
+  ffdnet__C__paperVGG - hetsrwgan__A__paperL1      -0.068 [-0.212,-0.027]  p 0.0001  p_holm 0.0099  *  23/84 pairs >0
+  hetsrwgan_small__C__VGG_s1__ikea - hetsrwgan__A__paperL1 -0.069 [-0.143,-0.025]  p 0.0007  p_holm 0.0525     22/84 pairs >0
+  dncnn__A__paperVGG - hetsrwgan__A__paperL1       -0.069 [-0.164,-0.024]  p 0.0097  p_holm 0.3900     14/84 pairs >0
+  dncnn_small__A__paperL1 - hetsrwgan__A__paperL1  -0.069 [-0.130,-0.017]  p 0.0090  p_holm 0.3891     14/84 pairs >0
+  dncnn_small__C__paperVGG - hetsrwgan__A__paperL1 -0.071 [-0.160,-0.024]  p 0.0000  p_holm 0.0080  *  28/84 pairs >0
+  dncnn_small__C__VGG_s1__ikea - hetsrwgan__A__paperL1 -0.072 [-0.177,-0.030]  p 0.0000  p_holm 0.0080  *  20/84 pairs >0
+  dncnn_small__A__L1_mT__ikea - hetsrwgan__A__paperL1 -0.072 [-0.113,-0.024]  p 0.0009  p_holm 0.0621     13/84 pairs >0
+  dncnn__A__paperL1 - hetsrwgan__A__paperL1        -0.072 [-0.121,-0.036]  p 0.0003  p_holm 0.0258  *  9/84 pairs >0
+  hetsrwgan_small__A__VGG_s1__ikea - hetsrwgan__A__paperL1 -0.073 [-0.127,-0.035]  p 0.0000  p_holm 0.0080  *  23/84 pairs >0
+  rrdbnet_small__C__VGG_s2__ikea - hetsrwgan__A__paperL1 -0.073 [-0.133,-0.041]  p 0.0000  p_holm 0.0080  *  20/84 pairs >0
+  srgan_small__C__paperVGG - hetsrwgan__A__paperL1 -0.074 [-0.164,-0.027]  p 0.0015  p_holm 0.1007     15/84 pairs >0
+  dncnn_small__C__L1__ikea - hetsrwgan__A__paperL1 -0.074 [-0.133,-0.027]  p 0.0008  p_holm 0.0603     13/84 pairs >0
+  hetsrwgan_small__A__VGG_s2__ikea - hetsrwgan__A__paperL1 -0.076 [-0.141,-0.031]  p 0.0000  p_holm 0.0080  *  27/84 pairs >0
+  dncnn_small__C__L1_s1__ikea - hetsrwgan__A__paperL1 -0.076 [-0.149,-0.023]  p 0.0030  p_holm 0.1800     23/84 pairs >0
+  rrdbnet_small__C__VGG_s1__ikea - hetsrwgan__A__paperL1 -0.076 [-0.133,-0.039]  p 0.0003  p_holm 0.0294  *  15/84 pairs >0
+  n2v_unet__G5__VGG__ikea - hetsrwgan__A__paperL1  -0.077 [-0.166,-0.044]  p 0.0029  p_holm 0.1798     9/84 pairs >0
+  n2v_unet__C__VGG_s2__ikea - hetsrwgan__A__paperL1 -0.077 [-0.199,-0.041]  p 0.0004  p_holm 0.0369  *  16/84 pairs >0
+  rrdbnet_small__C__VGG__ikea - hetsrwgan__A__paperL1 -0.078 [-0.133,-0.045]  p 0.0000  p_holm 0.0080  *  12/84 pairs >0
+  hetsrwgan_small__A__VGG__ikea - hetsrwgan__A__paperL1 -0.079 [-0.142,-0.038]  p 0.0000  p_holm 0.0080  *  26/84 pairs >0
+  hetsrwgan_small__C__VGG__ikea - hetsrwgan__A__paperL1 -0.080 [-0.150,-0.036]  p 0.0001  p_holm 0.0138  *  15/84 pairs >0
+  hetsrwgan_small__C__paperVGG - hetsrwgan__A__paperL1 -0.080 [-0.156,-0.034]  p 0.0000  p_holm 0.0080  *  26/84 pairs >0
+  rrdbnet__C__paperVGG - hetsrwgan__A__paperL1     -0.081 [-0.160,-0.057]  p 0.0000  p_holm 0.0080  *  16/84 pairs >0
+  hetsrwgan_small__R__VGG__ikea - hetsrwgan__A__paperL1 -0.081 [-0.220,-0.031]  p 0.0007  p_holm 0.0525     21/84 pairs >0
+  swinir_small__A__paperVGG - hetsrwgan__A__paperL1 -0.082 [-0.211,-0.044]  p 0.0018  p_holm 0.1134     18/84 pairs >0
+  hetsrwgan_small__C__VGG_s2__ikea - hetsrwgan__A__paperL1 -0.082 [-0.157,-0.035]  p 0.0001  p_holm 0.0099  *  24/84 pairs >0
+  rrdbnet_small__C__paperVGG - hetsrwgan__A__paperL1 -0.082 [-0.153,-0.035]  p 0.0001  p_holm 0.0138  *  19/84 pairs >0
+  hetsrwgan_small__A__paperL1 - hetsrwgan__A__paperL1 -0.083 [-0.159,-0.005]  p 0.0301  p_holm 0.7350     33/84 pairs >0
+  rrdbnet_small__A__VGG__ikea - hetsrwgan__A__paperL1 -0.084 [-0.140,-0.014]  p 0.0294  p_holm 0.7350     12/84 pairs >0
+  hetsrwgan__C__paperVGG - hetsrwgan__A__paperL1   -0.084 [-0.172,-0.033]  p 0.0003  p_holm 0.0294  *  23/84 pairs >0
+  hetsrwgan_small__C__paperL1 - hetsrwgan__A__paperL1 -0.084 [-0.159,-0.034]  p 0.0000  p_holm 0.0080  *  18/84 pairs >0
+  srgan__A__paperL1 - hetsrwgan__A__paperL1        -0.085 [-0.110,+0.005]  p 0.0500  p_holm 1.0000     9/84 pairs >0
+  hetsrwgan_small__A__L1_s2__ikea - hetsrwgan__A__paperL1 -0.086 [-0.157,-0.013]  p 0.0105  p_holm 0.3990     24/84 pairs >0
+  hetsrwgan_small__C__L1_s1__ikea - hetsrwgan__A__paperL1 -0.087 [-0.158,-0.033]  p 0.0005  p_holm 0.0440  *  17/84 pairs >0
+  n2v_unet__C__VGG__ikea - hetsrwgan__A__paperL1   -0.088 [-0.212,-0.047]  p 0.0007  p_holm 0.0540     15/84 pairs >0
+  hetsrwgan_small__A__paperVGG - hetsrwgan__A__paperL1 -0.089 [-0.154,-0.040]  p 0.0001  p_holm 0.0138  *  25/84 pairs >0
+  rrdbnet_small__G5__L1__ikea - hetsrwgan__A__paperL1 -0.090 [-0.178,+0.128]  p 0.1556  p_holm 1.0000     16/84 pairs >0
+  rrdbnet_small__R__VGG__ikea - hetsrwgan__A__paperL1 -0.090 [-0.246,-0.055]  p 0.0000  p_holm 0.0080  *  20/84 pairs >0
+  dncnn_small__R__VGG__ikea - hetsrwgan__A__paperL1 -0.092 [-0.276,-0.039]  p 0.0000  p_holm 0.0080  *  29/84 pairs >0
+  rrdbnet_small__A__VGG_s1__ikea - hetsrwgan__A__paperL1 -0.094 [-0.164,-0.025]  p 0.0209  p_holm 0.5852     15/84 pairs >0
+  n2v_unet__A__L1_s1__ikea - hetsrwgan__A__paperL1 -0.096 [-0.140,-0.048]  p 0.0013  p_holm 0.0891     8/84 pairs >0
+  n2v_unet__R__L1__ikea - hetsrwgan__A__paperL1    -0.097 [-0.255,-0.038]  p 0.0034  p_holm 0.1932     21/84 pairs >0
+  srgan__A__paperVGG - hetsrwgan__A__paperL1       -0.099 [-0.169,-0.057]  p 0.0006  p_holm 0.0474  *  12/84 pairs >0
+  restormer_small__A__paperVGG - hetsrwgan__A__paperL1 -0.102 [-0.313,-0.056]  p 0.0009  p_holm 0.0621     28/84 pairs >0
+  dncnn_small__C__paperL1 - hetsrwgan__A__paperL1  -0.104 [-0.165,-0.054]  p 0.0000  p_holm 0.0080  *  8/84 pairs >0
+  srgan__C__paperL1 - hetsrwgan__A__paperL1        -0.104 [-0.174,-0.080]  p 0.0001  p_holm 0.0099  *  12/84 pairs >0
+  rrdbnet_small__A__VGG_s2__ikea - hetsrwgan__A__paperL1 -0.104 [-0.184,-0.033]  p 0.0139  p_holm 0.4865     16/84 pairs >0
+  hetsrwgan_small__A__L1__ikea - hetsrwgan__A__paperL1 -0.106 [-0.149,-0.055]  p 0.0000  p_holm 0.0080  *  8/84 pairs >0
+  rrdbnet_small__A__L1_s2__ikea - hetsrwgan__A__paperL1 -0.107 [-0.227,+0.065]  p 0.0964  p_holm 1.0000     24/84 pairs >0
+  hetsrwgan_small__A__L1_mT__ikea - hetsrwgan__A__paperL1 -0.109 [-0.183,-0.015]  p 0.0122  p_holm 0.4532     16/84 pairs >0
+  rrdbnet_small__A__paperVGG - hetsrwgan__A__paperL1 -0.109 [-0.178,-0.064]  p 0.0000  p_holm 0.0080  *  12/84 pairs >0
+  swinir_large__A__paperVGG - hetsrwgan__A__paperL1 -0.116 [-0.177,-0.069]  p 0.0007  p_holm 0.0525     14/84 pairs >0
+  n2v_unet__C__L1_s2__ikea - hetsrwgan__A__paperL1 -0.116 [-0.270,-0.060]  p 0.0000  p_holm 0.0080  *  5/84 pairs >0
+  n2v_unet__C__paperL1 - hetsrwgan__A__paperL1     -0.125 [-0.256,-0.076]  p 0.0000  p_holm 0.0080  *  5/84 pairs >0
+  restormer_small__C__paperL1 - hetsrwgan__A__paperL1 -0.129 [-0.301,-0.057]  p 0.0000  p_holm 0.0080  *  18/84 pairs >0
+  rrdbnet__A__paperVGG - hetsrwgan__A__paperL1     -0.131 [-0.195,-0.049]  p 0.0101  p_holm 0.3958     13/84 pairs >0
+  swinir_small__C__paperVGG - hetsrwgan__A__paperL1 -0.133 [-0.329,-0.076]  p 0.0008  p_holm 0.0603     16/84 pairs >0
+  srgan__C__paperVGG - hetsrwgan__A__paperL1       -0.134 [-0.289,-0.087]  p 0.0000  p_holm 0.0080  *  8/84 pairs >0
+  nafnet_small__A__L1__ikea - hetsrwgan__A__paperL1 -0.138 [-0.272,-0.029]  p 0.0000  p_holm 0.0080  *  18/84 pairs >0
+  n2v_unet__C__L1__ikea - hetsrwgan__A__paperL1    -0.138 [-0.262,-0.088]  p 0.0000  p_holm 0.0080  *  6/84 pairs >0
+  n2v_unet__C__L1_s1__ikea - hetsrwgan__A__paperL1 -0.140 [-0.220,-0.095]  p 0.0000  p_holm 0.0080  *  3/84 pairs >0
+  restormer__A__paperVGG - hetsrwgan__A__paperL1   -0.149 [-0.468,-0.083]  p 0.0000  p_holm 0.0080  *  17/84 pairs >0
+  rrdbnet_small__C__paperL1 - hetsrwgan__A__paperL1 -0.159 [-0.388,-0.046]  p 0.0048  p_holm 0.2448     23/84 pairs >0
+  nafnet_small__A__paperL1 - hetsrwgan__A__paperL1 -0.161 [-0.302,-0.052]  p 0.0000  p_holm 0.0080  *  16/84 pairs >0
+  nafnet_small__G5__L1__ikea - hetsrwgan__A__paperL1 -0.162 [-0.294,-0.075]  p 0.0000  p_holm 0.0080  *  8/84 pairs >0
+  rrdbnet_small__A__L1_mT__ikea - hetsrwgan__A__paperL1 -0.163 [-0.299,+0.034]  p 0.0552  p_holm 1.0000     9/84 pairs >0
+  rrdbnet__C__paperL1 - hetsrwgan__A__paperL1      -0.166 [-0.303,+0.077]  p 0.1022  p_holm 1.0000     8/84 pairs >0
+  nafnet_small__C__L1__ikea - hetsrwgan__A__paperL1 -0.167 [-0.284,-0.074]  p 0.0000  p_holm 0.0080  *  17/84 pairs >0
+  n2v_unet__R__VGG__ikea - hetsrwgan__A__paperL1   -0.172 [-0.436,-0.101]  p 0.0005  p_holm 0.0405  *  15/84 pairs >0
+  nafnet_small__A__L1_s2__ikea - hetsrwgan__A__paperL1 -0.175 [-0.348,-0.040]  p 0.0001  p_holm 0.0099  *  19/84 pairs >0
+  nafnet_small__C__paperL1 - hetsrwgan__A__paperL1 -0.175 [-0.294,-0.071]  p 0.0000  p_holm 0.0080  *  15/84 pairs >0
+  classical__BM3D_s0.02__calib5 - hetsrwgan__A__paperL1 -0.177 [-0.426,-0.105]  p 0.0000  p_holm 0.0080  *  19/84 pairs >0
+  nafnet_small__C__L1_s2__ikea - hetsrwgan__A__paperL1 -0.185 [-0.291,-0.085]  p 0.0000  p_holm 0.0080  *  17/84 pairs >0
+  rrdbnet_small__A__L1_s1__ikea - hetsrwgan__A__paperL1 -0.186 [-0.323,+0.008]  p 0.0516  p_holm 1.0000     15/84 pairs >0
+  rrdbnet_small__C__L1_s2__ikea - hetsrwgan__A__paperL1 -0.187 [-0.447,-0.033]  p 0.0065  p_holm 0.3144     24/84 pairs >0
+  nafnet_small__A__L1_mT__ikea - hetsrwgan__A__paperL1 -0.188 [-0.345,-0.063]  p 0.0000  p_holm 0.0080  *  16/84 pairs >0
+  nafnet_small__A__L1_s1__ikea - hetsrwgan__A__paperL1 -0.193 [-0.343,-0.066]  p 0.0000  p_holm 0.0080  *  16/84 pairs >0
+  swinir_large__C__paperL1 - hetsrwgan__A__paperL1 -0.194 [-0.288,-0.131]  p 0.0000  p_holm 0.0080  *  18/84 pairs >0
+  swinir_large__A__paperL1 - hetsrwgan__A__paperL1 -0.207 [-0.284,-0.035]  p 0.0234  p_holm 0.6331     12/84 pairs >0
+  nafnet_small__C__L1_s1__ikea - hetsrwgan__A__paperL1 -0.212 [-0.324,-0.101]  p 0.0000  p_holm 0.0080  *  15/84 pairs >0
+  nafnet_small__C__paperVGG - hetsrwgan__A__paperL1 -0.217 [-0.389,-0.122]  p 0.0000  p_holm 0.0080  *  14/84 pairs >0
+  nafnet_small__R__L1__ikea - hetsrwgan__A__paperL1 -0.228 [-0.462,-0.142]  p 0.0000  p_holm 0.0080  *  6/84 pairs >0
+  rrdbnet_small__A__L1__ikea - hetsrwgan__A__paperL1 -0.230 [-0.425,-0.003]  p 0.0457  p_holm 1.0000     10/84 pairs >0
+  classical__GaussBlur_s0.5__calib5 - hetsrwgan__A__paperL1 -0.235 [-0.426,-0.110]  p 0.0000  p_holm 0.0080  *  13/84 pairs >0
+  swinir_large__C__paperVGG - hetsrwgan__A__paperL1 -0.253 [-0.462,-0.108]  p 0.0001  p_holm 0.0138  *  8/84 pairs >0
+  nafnet__C__paperVGG - hetsrwgan__A__paperL1      -0.279 [-0.591,-0.104]  p 0.0000  p_holm 0.0080  *  10/84 pairs >0
+  rrdbnet_small__A__paperL1 - hetsrwgan__A__paperL1 -0.280 [-0.595,-0.065]  p 0.0046  p_holm 0.2411     17/84 pairs >0
+  rrdbnet_small__C__L1_s1__ikea - hetsrwgan__A__paperL1 -0.283 [-0.668,-0.044]  p 0.0129  p_holm 0.4662     18/84 pairs >0
+  nafnet_small__A__paperVGG - hetsrwgan__A__paperL1 -0.287 [-0.436,-0.136]  p 0.0000  p_holm 0.0080  *  14/84 pairs >0
+  nafnet_small__A__VGG_mT__ikea - hetsrwgan__A__paperL1 -0.291 [-0.432,-0.094]  p 0.0001  p_holm 0.0099  *  18/84 pairs >0
+  nafnet_small__C__VGG_s1__ikea - hetsrwgan__A__paperL1 -0.297 [-0.606,-0.187]  p 0.0000  p_holm 0.0080  *  14/84 pairs >0
+  rrdbnet__A__paperL1 - hetsrwgan__A__paperL1      -0.298 [-0.510,+0.109]  p 0.1005  p_holm 1.0000     9/84 pairs >0
+  classical__MedianGauss_k3_s0.5__calib5 - hetsrwgan__A__paperL1 -0.302 [-0.530,-0.136]  p 0.0000  p_holm 0.0080  *  20/84 pairs >0
+  nafnet_small__C__VGG_s2__ikea - hetsrwgan__A__paperL1 -0.304 [-0.602,-0.190]  p 0.0000  p_holm 0.0080  *  13/84 pairs >0
+  nafnet_small__A__VGG_s2__ikea - hetsrwgan__A__paperL1 -0.312 [-0.443,-0.137]  p 0.0000  p_holm 0.0080  *  14/84 pairs >0
+  nafnet__A__paperVGG - hetsrwgan__A__paperL1      -0.321 [-0.525,-0.218]  p 0.0000  p_holm 0.0080  *  19/84 pairs >0
+  nafnet_small__C__VGG__ikea - hetsrwgan__A__paperL1 -0.321 [-0.598,-0.196]  p 0.0000  p_holm 0.0080  *  15/84 pairs >0
+  nafnet_small__A__VGG_s1__ikea - hetsrwgan__A__paperL1 -0.329 [-0.465,-0.148]  p 0.0000  p_holm 0.0080  *  13/84 pairs >0
+  nafnet_small__R__VGG__ikea - hetsrwgan__A__paperL1 -0.332 [-0.691,-0.232]  p 0.0000  p_holm 0.0080  *  14/84 pairs >0
+  classical__WienerFFT_s0.01__calib5 - hetsrwgan__A__paperL1 -0.335 [-0.569,-0.173]  p 0.0000  p_holm 0.0080  *  9/84 pairs >0
+  classical__WienerSpatial_k3_nv0.00025__calib5 - hetsrwgan__A__paperL1 -0.355 [-0.561,-0.213]  p 0.0000  p_holm 0.0080  *  2/84 pairs >0
+  nafnet_small__A__VGG__ikea - hetsrwgan__A__paperL1 -0.363 [-0.515,-0.163]  p 0.0000  p_holm 0.0080  *  11/84 pairs >0
+  classical__Median_k3__calib5 - hetsrwgan__A__paperL1 -0.366 [-0.559,-0.234]  p 0.0000  p_holm 0.0080  *  6/84 pairs >0
+  nafnet__A__paperL1 - hetsrwgan__A__paperL1       -0.370 [-0.574,-0.224]  p 0.0000  p_holm 0.0080  *  16/84 pairs >0
+  nafnet_small__G5__VGG__ikea - hetsrwgan__A__paperL1 -0.370 [-0.641,-0.114]  p 0.0000  p_holm 0.0080  *  10/84 pairs >0
+  nafnet__C__paperL1 - hetsrwgan__A__paperL1       -0.398 [-0.724,-0.201]  p 0.0000  p_holm 0.0080  *  9/84 pairs >0
+  classical__NLM_h3__calib5 - hetsrwgan__A__paperL1 -0.416 [-0.651,-0.217]  p 0.0000  p_holm 0.0080  *  2/84 pairs >0
+  classical__Bilateral_sc0.01_ss9__calib5 - hetsrwgan__A__paperL1 -0.457 [-0.695,-0.262]  p 0.0000  p_holm 0.0080  *  0/84 pairs >0
+  -> 78 of 160 models not significantly different from the best (Holm 0.05)
+
+== Every IKEA-free model vs tuned Gaussian blur (classical__GaussBlur_s0.5__calib5, +0.254)  (n pairs 84, 23 clusters; p = cluster sign-flip, Holm within family; 95% CI = inverted sign-flip test, unadjusted)
+  hetsrwgan__A__paperL1 - classical__GaussBlur_s0.5__calib5 +0.235 [+0.110,+0.426]  p 0.0000  p_holm 0.0080  *  71/84 pairs >0
+  swinir_small__A__paperL1 - classical__GaussBlur_s0.5__calib5 +0.230 [+0.105,+0.457]  p 0.0000  p_holm 0.0080  *  64/84 pairs >0
+  restormer__A__paperL1 - classical__GaussBlur_s0.5__calib5 +0.212 [+0.036,+0.522]  p 0.0130  p_holm 0.8221     60/84 pairs >0
+  rrdbnet_small__R__L1__ikea - classical__GaussBlur_s0.5__calib5 +0.209 [+0.056,+0.414]  p 0.0003  p_holm 0.0315  *  65/84 pairs >0
+  swinir_small__C__paperL1 - classical__GaussBlur_s0.5__calib5 +0.209 [+0.090,+0.373]  p 0.0000  p_holm 0.0080  *  66/84 pairs >0
+  hetsrwgan_small__G5__L1__ikea - classical__GaussBlur_s0.5__calib5 +0.205 [+0.064,+0.379]  p 0.0002  p_holm 0.0196  *  61/84 pairs >0
+  n2v_unet__A__VGG_mT__ikea - classical__GaussBlur_s0.5__calib5 +0.204 [+0.087,+0.373]  p 0.0001  p_holm 0.0122  *  69/84 pairs >0
+  n2v_unet__A__paperL1 - classical__GaussBlur_s0.5__calib5 +0.203 [+0.084,+0.377]  p 0.0000  p_holm 0.0080  *  63/84 pairs >0
+  rrdbnet_small__G5__VGG__ikea - classical__GaussBlur_s0.5__calib5 +0.202 [+0.054,+0.418]  p 0.0047  p_holm 0.3243     66/84 pairs >0
+  n2v_unet__A__L1_mT__ikea - classical__GaussBlur_s0.5__calib5 +0.202 [+0.057,+0.433]  p 0.0007  p_holm 0.0581     57/84 pairs >0
+  n2v_unet__A__L1_s2__ikea - classical__GaussBlur_s0.5__calib5 +0.201 [+0.085,+0.372]  p 0.0001  p_holm 0.0122  *  69/84 pairs >0
+  hetsrwgan_small__R__L1__ikea - classical__GaussBlur_s0.5__calib5 +0.201 [+0.103,+0.332]  p 0.0000  p_holm 0.0080  *  74/84 pairs >0
+  hetsrwgan__C__paperL1 - classical__GaussBlur_s0.5__calib5 +0.198 [+0.091,+0.350]  p 0.0000  p_holm 0.0080  *  67/84 pairs >0
+  dncnn_small__A__VGG_mT__ikea - classical__GaussBlur_s0.5__calib5 +0.197 [+0.093,+0.322]  p 0.0000  p_holm 0.0080  *  76/84 pairs >0
+  n2v_unet__G5__L1__ikea - classical__GaussBlur_s0.5__calib5 +0.194 [+0.068,+0.435]  p 0.0001  p_holm 0.0153  *  60/84 pairs >0
+  ffdnet__A__paperVGG - classical__GaussBlur_s0.5__calib5 +0.194 [+0.088,+0.333]  p 0.0000  p_holm 0.0080  *  71/84 pairs >0
+  dncnn_small__G5__VGG__ikea - classical__GaussBlur_s0.5__calib5 +0.193 [+0.083,+0.306]  p 0.0000  p_holm 0.0080  *  76/84 pairs >0
+  ffdnet__A__paperL1 - classical__GaussBlur_s0.5__calib5 +0.192 [+0.065,+0.388]  p 0.0002  p_holm 0.0235  *  58/84 pairs >0
+  n2v_unet__A__paperVGG - classical__GaussBlur_s0.5__calib5 +0.191 [+0.096,+0.337]  p 0.0000  p_holm 0.0080  *  68/84 pairs >0
+  n2v_unet__A__VGG__ikea - classical__GaussBlur_s0.5__calib5 +0.191 [+0.087,+0.348]  p 0.0001  p_holm 0.0122  *  66/84 pairs >0
+  restormer_small__A__paperL1 - classical__GaussBlur_s0.5__calib5 +0.190 [+0.049,+0.416]  p 0.0022  p_holm 0.1584     62/84 pairs >0
+  dncnn_small__A__L1_s2__ikea - classical__GaussBlur_s0.5__calib5 +0.189 [+0.066,+0.352]  p 0.0001  p_holm 0.0122  *  65/84 pairs >0
+  rrdbnet_small__A__VGG_mT__ikea - classical__GaussBlur_s0.5__calib5 +0.189 [+0.019,+0.475]  p 0.0222  p_holm 1.0000     56/84 pairs >0
+  dncnn_small__C__L1_s2__ikea - classical__GaussBlur_s0.5__calib5 +0.187 [+0.067,+0.334]  p 0.0000  p_holm 0.0080  *  69/84 pairs >0
+  srgan_small__A__paperL1 - classical__GaussBlur_s0.5__calib5 +0.187 [+0.069,+0.395]  p 0.0001  p_holm 0.0122  *  60/84 pairs >0
+  dncnn_small__A__paperVGG - classical__GaussBlur_s0.5__calib5 +0.185 [+0.072,+0.319]  p 0.0000  p_holm 0.0080  *  70/84 pairs >0
+  dncnn_small__R__L1__ikea - classical__GaussBlur_s0.5__calib5 +0.185 [+0.071,+0.313]  p 0.0001  p_holm 0.0122  *  68/84 pairs >0
+  ffdnet__C__paperL1 - classical__GaussBlur_s0.5__calib5 +0.182 [+0.063,+0.323]  p 0.0002  p_holm 0.0196  *  62/84 pairs >0
+  n2v_unet__A__VGG_s2__ikea - classical__GaussBlur_s0.5__calib5 +0.182 [+0.081,+0.333]  p 0.0001  p_holm 0.0122  *  64/84 pairs >0
+  dncnn_small__A__VGG__ikea - classical__GaussBlur_s0.5__calib5 +0.181 [+0.079,+0.300]  p 0.0000  p_holm 0.0080  *  76/84 pairs >0
+  n2v_unet__C__paperVGG - classical__GaussBlur_s0.5__calib5 +0.181 [+0.087,+0.304]  p 0.0000  p_holm 0.0080  *  71/84 pairs >0
+  hetsrwgan__A__paperVGG - classical__GaussBlur_s0.5__calib5 +0.180 [+0.102,+0.302]  p 0.0000  p_holm 0.0080  *  69/84 pairs >0
+  dncnn_small__A__VGG_s1__ikea - classical__GaussBlur_s0.5__calib5 +0.179 [+0.071,+0.303]  p 0.0000  p_holm 0.0080  *  72/84 pairs >0
+  restormer__C__paperL1 - classical__GaussBlur_s0.5__calib5 +0.179 [+0.050,+0.355]  p 0.0006  p_holm 0.0546     63/84 pairs >0
+  n2v_unet__A__VGG_s1__ikea - classical__GaussBlur_s0.5__calib5 +0.178 [+0.074,+0.342]  p 0.0001  p_holm 0.0122  *  61/84 pairs >0
+  hetsrwgan_small__A__VGG_mT__ikea - classical__GaussBlur_s0.5__calib5 +0.178 [+0.070,+0.335]  p 0.0000  p_holm 0.0080  *  67/84 pairs >0
+  dncnn_small__A__L1_s1__ikea - classical__GaussBlur_s0.5__calib5 +0.177 [+0.070,+0.339]  p 0.0001  p_holm 0.0122  *  64/84 pairs >0
+  srgan_small__A__paperVGG - classical__GaussBlur_s0.5__calib5 +0.176 [+0.099,+0.305]  p 0.0000  p_holm 0.0080  *  67/84 pairs >0
+  dncnn__C__paperL1 - classical__GaussBlur_s0.5__calib5 +0.176 [+0.059,+0.313]  p 0.0001  p_holm 0.0153  *  61/84 pairs >0
+  dncnn_small__G5__L1__ikea - classical__GaussBlur_s0.5__calib5 +0.175 [+0.054,+0.334]  p 0.0001  p_holm 0.0122  *  60/84 pairs >0
+  n2v_unet__A__L1__ikea - classical__GaussBlur_s0.5__calib5 +0.174 [+0.044,+0.361]  p 0.0017  p_holm 0.1258     57/84 pairs >0
+  rrdbnet_small__C__L1__ikea - classical__GaussBlur_s0.5__calib5 +0.174 [+0.069,+0.371]  p 0.0000  p_holm 0.0080  *  61/84 pairs >0
+  hetsrwgan_small__C__L1_s2__ikea - classical__GaussBlur_s0.5__calib5 +0.174 [+0.059,+0.329]  p 0.0000  p_holm 0.0080  *  64/84 pairs >0
+  hetsrwgan_small__A__L1_s1__ikea - classical__GaussBlur_s0.5__calib5 +0.173 [+0.041,+0.350]  p 0.0004  p_holm 0.0387  *  63/84 pairs >0
+  hetsrwgan_small__C__L1__ikea - classical__GaussBlur_s0.5__calib5 +0.173 [+0.053,+0.323]  p 0.0000  p_holm 0.0080  *  63/84 pairs >0
+  hetsrwgan_small__G5__VGG__ikea - classical__GaussBlur_s0.5__calib5 +0.172 [+0.082,+0.304]  p 0.0000  p_holm 0.0080  *  68/84 pairs >0
+  n2v_unet__C__VGG_s1__ikea - classical__GaussBlur_s0.5__calib5 +0.172 [+0.084,+0.298]  p 0.0001  p_holm 0.0122  *  63/84 pairs >0
+  deal__A__faithful_paperL1 - classical__GaussBlur_s0.5__calib5 +0.171 [+0.041,+0.354]  p 0.0020  p_holm 0.1496     55/84 pairs >0
+  dncnn_small__C__VGG_s2__ikea - classical__GaussBlur_s0.5__calib5 +0.169 [+0.071,+0.284]  p 0.0000  p_holm 0.0080  *  68/84 pairs >0
+  dncnn_small__A__L1__ikea - classical__GaussBlur_s0.5__calib5 +0.169 [+0.054,+0.329]  p 0.0001  p_holm 0.0122  *  64/84 pairs >0
+  dncnn_small__C__VGG__ikea - classical__GaussBlur_s0.5__calib5 +0.168 [+0.071,+0.274]  p 0.0000  p_holm 0.0080  *  74/84 pairs >0
+  srgan_small__C__paperL1 - classical__GaussBlur_s0.5__calib5 +0.168 [+0.050,+0.323]  p 0.0006  p_holm 0.0510     59/84 pairs >0
+  dncnn__C__paperVGG - classical__GaussBlur_s0.5__calib5 +0.168 [+0.073,+0.290]  p 0.0000  p_holm 0.0080  *  66/84 pairs >0
+  dncnn_small__A__VGG_s2__ikea - classical__GaussBlur_s0.5__calib5 +0.168 [+0.074,+0.283]  p 0.0000  p_holm 0.0080  *  72/84 pairs >0
+  ffdnet__C__paperVGG - classical__GaussBlur_s0.5__calib5 +0.168 [+0.074,+0.286]  p 0.0001  p_holm 0.0122  *  67/84 pairs >0
+  hetsrwgan_small__C__VGG_s1__ikea - classical__GaussBlur_s0.5__calib5 +0.166 [+0.080,+0.286]  p 0.0000  p_holm 0.0080  *  64/84 pairs >0
+  dncnn__A__paperVGG - classical__GaussBlur_s0.5__calib5 +0.166 [+0.083,+0.290]  p 0.0001  p_holm 0.0122  *  64/84 pairs >0
+  dncnn_small__A__paperL1 - classical__GaussBlur_s0.5__calib5 +0.166 [+0.066,+0.320]  p 0.0001  p_holm 0.0122  *  68/84 pairs >0
+  dncnn_small__C__paperVGG - classical__GaussBlur_s0.5__calib5 +0.165 [+0.066,+0.274]  p 0.0000  p_holm 0.0080  *  73/84 pairs >0
+  dncnn_small__C__VGG_s1__ikea - classical__GaussBlur_s0.5__calib5 +0.163 [+0.069,+0.278]  p 0.0000  p_holm 0.0080  *  66/84 pairs >0
+  dncnn_small__A__L1_mT__ikea - classical__GaussBlur_s0.5__calib5 +0.163 [+0.041,+0.336]  p 0.0001  p_holm 0.0122  *  60/84 pairs >0
+  dncnn__A__paperL1 - classical__GaussBlur_s0.5__calib5 +0.163 [+0.050,+0.316]  p 0.0003  p_holm 0.0315  *  58/84 pairs >0
+  hetsrwgan_small__A__VGG_s1__ikea - classical__GaussBlur_s0.5__calib5 +0.163 [+0.041,+0.311]  p 0.0014  p_holm 0.1102     64/84 pairs >0
+  rrdbnet_small__C__VGG_s2__ikea - classical__GaussBlur_s0.5__calib5 +0.162 [+0.050,+0.304]  p 0.0003  p_holm 0.0279  *  66/84 pairs >0
+  srgan_small__C__paperVGG - classical__GaussBlur_s0.5__calib5 +0.161 [+0.081,+0.273]  p 0.0000  p_holm 0.0080  *  61/84 pairs >0
+  dncnn_small__C__L1__ikea - classical__GaussBlur_s0.5__calib5 +0.161 [+0.057,+0.294]  p 0.0000  p_holm 0.0080  *  66/84 pairs >0
+  hetsrwgan_small__A__VGG_s2__ikea - classical__GaussBlur_s0.5__calib5 +0.160 [+0.047,+0.304]  p 0.0014  p_holm 0.1078     66/84 pairs >0
+  dncnn_small__C__L1_s1__ikea - classical__GaussBlur_s0.5__calib5 +0.160 [+0.069,+0.281]  p 0.0000  p_holm 0.0080  *  64/84 pairs >0
+  rrdbnet_small__C__VGG_s1__ikea - classical__GaussBlur_s0.5__calib5 +0.160 [+0.056,+0.299]  p 0.0001  p_holm 0.0122  *  63/84 pairs >0
+  n2v_unet__G5__VGG__ikea - classical__GaussBlur_s0.5__calib5 +0.158 [+0.058,+0.304]  p 0.0004  p_holm 0.0348  *  61/84 pairs >0
+  n2v_unet__C__VGG_s2__ikea - classical__GaussBlur_s0.5__calib5 +0.158 [+0.062,+0.286]  p 0.0011  p_holm 0.0869     58/84 pairs >0
+  rrdbnet_small__C__VGG__ikea - classical__GaussBlur_s0.5__calib5 +0.157 [+0.048,+0.299]  p 0.0001  p_holm 0.0153  *  62/84 pairs >0
+  hetsrwgan_small__A__VGG__ikea - classical__GaussBlur_s0.5__calib5 +0.156 [+0.050,+0.296]  p 0.0007  p_holm 0.0615     66/84 pairs >0
+  hetsrwgan_small__C__VGG__ikea - classical__GaussBlur_s0.5__calib5 +0.155 [+0.072,+0.277]  p 0.0000  p_holm 0.0080  *  65/84 pairs >0
+  hetsrwgan_small__C__paperVGG - classical__GaussBlur_s0.5__calib5 +0.155 [+0.067,+0.280]  p 0.0001  p_holm 0.0122  *  64/84 pairs >0
+  rrdbnet__C__paperVGG - classical__GaussBlur_s0.5__calib5 +0.155 [+0.027,+0.327]  p 0.0080  p_holm 0.5200     57/84 pairs >0
+  hetsrwgan_small__R__VGG__ikea - classical__GaussBlur_s0.5__calib5 +0.154 [+0.072,+0.259]  p 0.0001  p_holm 0.0122  *  66/84 pairs >0
+  swinir_small__A__paperVGG - classical__GaussBlur_s0.5__calib5 +0.154 [+0.056,+0.288]  p 0.0013  p_holm 0.1014     60/84 pairs >0
+  hetsrwgan_small__C__VGG_s2__ikea - classical__GaussBlur_s0.5__calib5 +0.154 [+0.071,+0.279]  p 0.0000  p_holm 0.0080  *  64/84 pairs >0
+  rrdbnet_small__C__paperVGG - classical__GaussBlur_s0.5__calib5 +0.153 [+0.052,+0.293]  p 0.0003  p_holm 0.0279  *  65/84 pairs >0
+  hetsrwgan_small__A__paperL1 - classical__GaussBlur_s0.5__calib5 +0.152 [+0.053,+0.375]  p 0.0002  p_holm 0.0196  *  64/84 pairs >0
+  rrdbnet_small__A__VGG__ikea - classical__GaussBlur_s0.5__calib5 +0.152 [-0.002,+0.377]  p 0.0590  p_holm 1.0000     53/84 pairs >0
+  hetsrwgan__C__paperVGG - classical__GaussBlur_s0.5__calib5 +0.152 [+0.074,+0.259]  p 0.0001  p_holm 0.0153  *  63/84 pairs >0
+  hetsrwgan_small__C__paperL1 - classical__GaussBlur_s0.5__calib5 +0.151 [+0.054,+0.300]  p 0.0000  p_holm 0.0080  *  58/84 pairs >0
+  srgan__A__paperL1 - classical__GaussBlur_s0.5__calib5 +0.150 [+0.008,+0.396]  p 0.0313  p_holm 1.0000     49/84 pairs >0
+  hetsrwgan_small__A__L1_s2__ikea - classical__GaussBlur_s0.5__calib5 +0.150 [+0.043,+0.376]  p 0.0003  p_holm 0.0315  *  56/84 pairs >0
+  hetsrwgan_small__C__L1_s1__ikea - classical__GaussBlur_s0.5__calib5 +0.149 [+0.056,+0.287]  p 0.0001  p_holm 0.0122  *  58/84 pairs >0
+  n2v_unet__C__VGG__ikea - classical__GaussBlur_s0.5__calib5 +0.148 [+0.056,+0.276]  p 0.0008  p_holm 0.0640     57/84 pairs >0
+  hetsrwgan_small__A__paperVGG - classical__GaussBlur_s0.5__calib5 +0.147 [+0.033,+0.307]  p 0.0027  p_holm 0.1952     59/84 pairs >0
+  rrdbnet_small__G5__L1__ikea - classical__GaussBlur_s0.5__calib5 +0.145 [-0.020,+0.518]  p 0.0978  p_holm 1.0000     46/84 pairs >0
+  rrdbnet_small__R__VGG__ikea - classical__GaussBlur_s0.5__calib5 +0.145 [+0.038,+0.278]  p 0.0016  p_holm 0.1200     63/84 pairs >0
+  dncnn_small__R__VGG__ikea - classical__GaussBlur_s0.5__calib5 +0.143 [+0.051,+0.251]  p 0.0002  p_holm 0.0196  *  66/84 pairs >0
+  rrdbnet_small__A__VGG_s1__ikea - classical__GaussBlur_s0.5__calib5 +0.141 [-0.000,+0.361]  p 0.0574  p_holm 1.0000     53/84 pairs >0
+  n2v_unet__A__L1_s1__ikea - classical__GaussBlur_s0.5__calib5 +0.139 [+0.010,+0.313]  p 0.0312  p_holm 1.0000     53/84 pairs >0
+  n2v_unet__R__L1__ikea - classical__GaussBlur_s0.5__calib5 +0.139 [-0.009,+0.319]  p 0.0874  p_holm 1.0000     50/84 pairs >0
+  srgan__A__paperVGG - classical__GaussBlur_s0.5__calib5 +0.136 [+0.041,+0.274]  p 0.0029  p_holm 0.2065     56/84 pairs >0
+  restormer_small__A__paperVGG - classical__GaussBlur_s0.5__calib5 +0.133 [+0.019,+0.283]  p 0.0104  p_holm 0.6656     62/84 pairs >0
+  dncnn_small__C__paperL1 - classical__GaussBlur_s0.5__calib5 +0.132 [+0.028,+0.266]  p 0.0003  p_holm 0.0279  *  60/84 pairs >0
+  srgan__C__paperL1 - classical__GaussBlur_s0.5__calib5 +0.131 [-0.005,+0.307]  p 0.0609  p_holm 1.0000     51/84 pairs >0
+  rrdbnet_small__A__VGG_s2__ikea - classical__GaussBlur_s0.5__calib5 +0.131 [-0.007,+0.347]  p 0.0753  p_holm 1.0000     51/84 pairs >0
+  hetsrwgan_small__A__L1__ikea - classical__GaussBlur_s0.5__calib5 +0.130 [+0.003,+0.321]  p 0.0441  p_holm 1.0000     53/84 pairs >0
+  rrdbnet_small__A__L1_s2__ikea - classical__GaussBlur_s0.5__calib5 +0.128 [-0.018,+0.446]  p 0.0860  p_holm 1.0000     49/84 pairs >0
+  hetsrwgan_small__A__L1_mT__ikea - classical__GaussBlur_s0.5__calib5 +0.127 [+0.022,+0.376]  p 0.0054  p_holm 0.3584     53/84 pairs >0
+  rrdbnet_small__A__paperVGG - classical__GaussBlur_s0.5__calib5 +0.127 [+0.011,+0.282]  p 0.0241  p_holm 1.0000     51/84 pairs >0
+  swinir_large__A__paperVGG - classical__GaussBlur_s0.5__calib5 +0.120 [+0.032,+0.263]  p 0.0051  p_holm 0.3468     53/84 pairs >0
+  n2v_unet__C__L1_s2__ikea - classical__GaussBlur_s0.5__calib5 +0.119 [+0.016,+0.233]  p 0.0053  p_holm 0.3584     58/84 pairs >0
+  n2v_unet__C__paperL1 - classical__GaussBlur_s0.5__calib5 +0.110 [-0.003,+0.237]  p 0.0632  p_holm 1.0000     56/84 pairs >0
+  restormer_small__C__paperL1 - classical__GaussBlur_s0.5__calib5 +0.106 [-0.002,+0.185]  p 0.0561  p_holm 1.0000     55/84 pairs >0
+  rrdbnet__A__paperVGG - classical__GaussBlur_s0.5__calib5 +0.104 [-0.020,+0.300]  p 0.1062  p_holm 1.0000     48/84 pairs >0
+  swinir_small__C__paperVGG - classical__GaussBlur_s0.5__calib5 +0.102 [-0.001,+0.230]  p 0.0578  p_holm 1.0000     54/84 pairs >0
+  srgan__C__paperVGG - classical__GaussBlur_s0.5__calib5 +0.101 [+0.002,+0.222]  p 0.0435  p_holm 1.0000     52/84 pairs >0
+  nafnet_small__A__L1__ikea - classical__GaussBlur_s0.5__calib5 +0.097 [-0.018,+0.271]  p 0.0933  p_holm 1.0000     51/84 pairs >0
+  n2v_unet__C__L1__ikea - classical__GaussBlur_s0.5__calib5 +0.097 [-0.023,+0.236]  p 0.1470  p_holm 1.0000     52/84 pairs >0
+  n2v_unet__C__L1_s1__ikea - classical__GaussBlur_s0.5__calib5 +0.095 [-0.023,+0.241]  p 0.1333  p_holm 1.0000     51/84 pairs >0
+  restormer__A__paperVGG - classical__GaussBlur_s0.5__calib5 +0.087 [-0.148,+0.229]  p 0.4508  p_holm 1.0000     55/84 pairs >0
+  rrdbnet_small__C__paperL1 - classical__GaussBlur_s0.5__calib5 +0.076 [-0.011,+0.123]  p 0.0684  p_holm 1.0000     57/84 pairs >0
+  nafnet_small__A__paperL1 - classical__GaussBlur_s0.5__calib5 +0.075 [-0.045,+0.219]  p 0.1516  p_holm 1.0000     48/84 pairs >0
+  nafnet_small__G5__L1__ikea - classical__GaussBlur_s0.5__calib5 +0.074 [-0.087,+0.202]  p 0.2922  p_holm 1.0000     50/84 pairs >0
+  rrdbnet_small__A__L1_mT__ikea - classical__GaussBlur_s0.5__calib5 +0.073 [-0.079,+0.409]  p 0.3116  p_holm 1.0000     44/84 pairs >0
+  rrdbnet__C__paperL1 - classical__GaussBlur_s0.5__calib5 +0.069 [-0.061,+0.460]  p 0.2916  p_holm 1.0000     35/84 pairs >0
+  nafnet_small__C__L1__ikea - classical__GaussBlur_s0.5__calib5 +0.068 [-0.072,+0.167]  p 0.3079  p_holm 1.0000     49/84 pairs >0
+  n2v_unet__R__VGG__ikea - classical__GaussBlur_s0.5__calib5 +0.063 [-0.059,+0.200]  p 0.5287  p_holm 1.0000     49/84 pairs >0
+  nafnet_small__A__L1_s2__ikea - classical__GaussBlur_s0.5__calib5 +0.061 [-0.060,+0.249]  p 0.3103  p_holm 1.0000     43/84 pairs >0
+  nafnet_small__C__paperL1 - classical__GaussBlur_s0.5__calib5 +0.060 [-0.057,+0.164]  p 0.2467  p_holm 1.0000     50/84 pairs >0
+  classical__BM3D_s0.02__calib5 - classical__GaussBlur_s0.5__calib5 +0.059 [-0.046,+0.175]  p 0.5004  p_holm 1.0000     49/84 pairs >0
+  nafnet_small__C__L1_s2__ikea - classical__GaussBlur_s0.5__calib5 +0.050 [-0.111,+0.164]  p 0.4446  p_holm 1.0000     45/84 pairs >0
+  rrdbnet_small__A__L1_s1__ikea - classical__GaussBlur_s0.5__calib5 +0.050 [-0.077,+0.391]  p 0.5175  p_holm 1.0000     39/84 pairs >0
+  rrdbnet_small__C__L1_s2__ikea - classical__GaussBlur_s0.5__calib5 +0.048 [-0.053,+0.103]  p 0.1922  p_holm 1.0000     59/84 pairs >0
+  nafnet_small__A__L1_mT__ikea - classical__GaussBlur_s0.5__calib5 +0.047 [-0.082,+0.190]  p 0.3986  p_holm 1.0000     45/84 pairs >0
+  nafnet_small__A__L1_s1__ikea - classical__GaussBlur_s0.5__calib5 +0.042 [-0.103,+0.182]  p 0.4685  p_holm 1.0000     43/84 pairs >0
+  swinir_large__C__paperL1 - classical__GaussBlur_s0.5__calib5 +0.041 [-0.110,+0.199]  p 0.5745  p_holm 1.0000     42/84 pairs >0
+  swinir_large__A__paperL1 - classical__GaussBlur_s0.5__calib5 +0.029 [-0.100,+0.345]  p 0.6267  p_holm 1.0000     46/84 pairs >0
+  nafnet_small__C__L1_s1__ikea - classical__GaussBlur_s0.5__calib5 +0.023 [-0.142,+0.136]  p 0.7338  p_holm 1.0000     42/84 pairs >0
+  nafnet_small__C__paperVGG - classical__GaussBlur_s0.5__calib5 +0.018 [-0.158,+0.130]  p 0.7647  p_holm 1.0000     49/84 pairs >0
+  nafnet_small__R__L1__ikea - classical__GaussBlur_s0.5__calib5 +0.007 [-0.155,+0.106]  p 0.9091  p_holm 1.0000     44/84 pairs >0
+  rrdbnet_small__A__L1__ikea - classical__GaussBlur_s0.5__calib5 +0.006 [-0.122,+0.354]  p 0.9898  p_holm 1.0000     36/84 pairs >0
+  swinir_large__C__paperVGG - classical__GaussBlur_s0.5__calib5 -0.017 [-0.112,+0.051]  p 0.6643  p_holm 1.0000     34/84 pairs >0
+  nafnet__C__paperVGG - classical__GaussBlur_s0.5__calib5 -0.043 [-0.222,+0.057]  p 0.4306  p_holm 1.0000     39/84 pairs >0
+  rrdbnet_small__A__paperL1 - classical__GaussBlur_s0.5__calib5 -0.044 [-0.245,+0.291]  p 0.7802  p_holm 1.0000     44/84 pairs >0
+  rrdbnet_small__C__L1_s1__ikea - classical__GaussBlur_s0.5__calib5 -0.048 [-0.262,+0.077]  p 0.4408  p_holm 1.0000     52/84 pairs >0
+  nafnet_small__A__paperVGG - classical__GaussBlur_s0.5__calib5 -0.051 [-0.275,+0.117]  p 0.6173  p_holm 1.0000     42/84 pairs >0
+  nafnet_small__A__VGG_mT__ikea - classical__GaussBlur_s0.5__calib5 -0.056 [-0.274,+0.196]  p 0.6995  p_holm 1.0000     44/84 pairs >0
+  nafnet_small__C__VGG_s1__ikea - classical__GaussBlur_s0.5__calib5 -0.062 [-0.339,+0.081]  p 0.4611  p_holm 1.0000     46/84 pairs >0
+  rrdbnet__A__paperL1 - classical__GaussBlur_s0.5__calib5 -0.063 [-0.198,+0.492]  p 0.5382  p_holm 1.0000     29/84 pairs >0
+  classical__MedianGauss_k3_s0.5__calib5 - classical__GaussBlur_s0.5__calib5 -0.066 [-0.181,+0.182]  p 0.3684  p_holm 1.0000     33/84 pairs >0
+  nafnet_small__C__VGG_s2__ikea - classical__GaussBlur_s0.5__calib5 -0.069 [-0.342,+0.074]  p 0.4178  p_holm 1.0000     45/84 pairs >0
+  nafnet_small__A__VGG_s2__ikea - classical__GaussBlur_s0.5__calib5 -0.077 [-0.305,+0.152]  p 0.6209  p_holm 1.0000     36/84 pairs >0
+  nafnet__A__paperVGG - classical__GaussBlur_s0.5__calib5 -0.086 [-0.312,+0.068]  p 0.2363  p_holm 1.0000     42/84 pairs >0
+  nafnet_small__C__VGG__ikea - classical__GaussBlur_s0.5__calib5 -0.086 [-0.344,+0.059]  p 0.3378  p_holm 1.0000     42/84 pairs >0
+  nafnet_small__A__VGG_s1__ikea - classical__GaussBlur_s0.5__calib5 -0.094 [-0.325,+0.127]  p 0.4819  p_holm 1.0000     37/84 pairs >0
+  nafnet_small__R__VGG__ikea - classical__GaussBlur_s0.5__calib5 -0.096 [-0.337,+0.020]  p 0.1455  p_holm 1.0000     31/84 pairs >0
+  classical__WienerFFT_s0.01__calib5 - classical__GaussBlur_s0.5__calib5 -0.100 [-0.173,-0.045]  p 0.0007  p_holm 0.0615     21/84 pairs >0
+  classical__WienerSpatial_k3_nv0.00025__calib5 - classical__GaussBlur_s0.5__calib5 -0.119 [-0.162,-0.077]  p 0.0000  p_holm 0.0080  *  9/84 pairs >0
+  nafnet_small__A__VGG__ikea - classical__GaussBlur_s0.5__calib5 -0.127 [-0.381,+0.114]  p 0.3317  p_holm 1.0000     32/84 pairs >0
+  classical__Median_k3__calib5 - classical__GaussBlur_s0.5__calib5 -0.131 [-0.206,+0.059]  p 0.0872  p_holm 1.0000     20/84 pairs >0
+  nafnet__A__paperL1 - classical__GaussBlur_s0.5__calib5 -0.134 [-0.345,+0.023]  p 0.0757  p_holm 1.0000     40/84 pairs >0
+  nafnet_small__G5__VGG__ikea - classical__GaussBlur_s0.5__calib5 -0.135 [-0.294,+0.110]  p 0.3332  p_holm 1.0000     38/84 pairs >0
+  nafnet__C__paperL1 - classical__GaussBlur_s0.5__calib5 -0.162 [-0.398,-0.032]  p 0.0145  p_holm 0.8990     25/84 pairs >0
+  classical__NLM_h3__calib5 - classical__GaussBlur_s0.5__calib5 -0.181 [-0.260,-0.103]  p 0.0000  p_holm 0.0080  *  8/84 pairs >0
+  classical__Bilateral_sc0.01_ss9__calib5 - classical__GaussBlur_s0.5__calib5 -0.222 [-0.273,-0.148]  p 0.0000  p_holm 0.0080  *  1/84 pairs >0
+  -> significantly better than blur: 72; not different: 85; significantly worse: 3  (of 160)
